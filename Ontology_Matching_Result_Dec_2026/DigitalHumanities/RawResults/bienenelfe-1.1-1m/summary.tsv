@@ -1,0 +1,49 @@
+case	setting	repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	second_opinions	pairs_raw	pairs_turned
+arch1_defc-pactols	judge-off	1	bienenelfe-1.1-1m	finished	a-5444b561ae	6	32	1371245	80441	537	r-9b968c7df5		6	0
+arch1_defc-pactols	judge-off	2	bienenelfe-1.1-1m	finished	a-a34e18e056	6	29	1345704	95236	612	r-82e1b332de		6	0
+arch1_defc-pactols	judge-off	3	bienenelfe-1.1-1m	finished	a-25988c2976	7	29	1259346	101075	627	r-abd30a2c35		7	0
+arch1_defc-pactols	judge-on	1	bienenelfe-1.1-1m	finished	a-ee1e6f9f28	5	35	1850995	100371	810	r-e50aabcead	10 of 20 questions asked; 5 pairs kept, 5 rest on a judgment, 0 of them against it.	5	0
+arch1_defc-pactols	judge-on	2	bienenelfe-1.1-1m	finished	a-51646a96e9	5	43	3029559	125490	929	r-808b55f172	7 of 20 questions asked; 5 pairs kept, 5 rest on a judgment, 0 of them against it.	5	0
+arch1_defc-pactols	judge-on	3	bienenelfe-1.1-1m	finished	a-deff5e500f	7	37	2534685	137906	903	r-1e768c6304	0 of 20 questions asked; 7 pairs kept, 0 rest on a judgment, 0 of them against it.	7	0
+arch2_idai-pactols	judge-off	1	bienenelfe-1.1-1m	finished	a-adea176209	13	27	1990488	110562	851	r-a3ce680471		13	0
+arch2_idai-pactols	judge-off	2	bienenelfe-1.1-1m	finished	a-a024ced4c3	5	32	2260396	147525	1034	r-6d6b8bc8b1		5	0
+arch2_idai-pactols	judge-off	3	bienenelfe-1.1-1m	finished	a-9cf5e1b1ed	9	40	3145376	138126	1037	r-283e0e2c71		9	0
+arch2_idai-pactols	judge-on	1	bienenelfe-1.1-1m	finished	a-dd6a9a1e2a	8	53	4170720	134582	1499	r-057cd3ce34	20 of 20 questions asked; 8 pairs kept, 8 rest on a judgment, 0 of them against it.	8	0
+arch2_idai-pactols	judge-on	2	bienenelfe-1.1-1m	finished	a-f30419d2e9	9	31	2166875	118706	877	r-c3d65d6a21	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+arch2_idai-pactols	judge-on	3	bienenelfe-1.1-1m	finished	a-1e0ef85b06	7	42	2508316	122338	1207	r-382c5f572f	10 of 20 questions asked; 7 pairs kept, 7 rest on a judgment, 0 of them against it.	7	0
+arch3_ironagedanube-pactols	judge-off	1	bienenelfe-1.1-1m	finished	a-97b728e843	7	20	921225	106719	644	r-b667720c3a		7	0
+arch3_ironagedanube-pactols	judge-off	2	bienenelfe-1.1-1m	finished	a-46f818861c	6	20	619608	86722	509	r-d76b3fdd53		6	0
+arch3_ironagedanube-pactols	judge-off	3	bienenelfe-1.1-1m	finished	a-665c9fd317	5	17	501202	54049	332	r-74dac21854		5	0
+arch3_ironagedanube-pactols	judge-on	1	bienenelfe-1.1-1m	finished	a-7885e48cf6	3	17	756073	56920	525	r-f409b5ca65	14 of 20 questions asked; 3 pairs kept, 3 rest on a judgment, 0 of them against it.	3	0
+arch3_ironagedanube-pactols	judge-on	2	bienenelfe-1.1-1m	finished	a-a9291a4c63	1	23	799448	113376	883	r-7aae480014	12 of 20 questions asked; 1 pair kept, 1 rest on a judgment, 0 of them against it.	1	0
+arch3_ironagedanube-pactols	judge-on	3	bienenelfe-1.1-1m	finished	a-5c3e7bcc30	2	21	619023	76186	517	r-bf1b1c411e	7 of 20 questions asked; 2 pairs kept, 2 rest on a judgment, 0 of them against it.	2	0
+arch4_pactols-parthenos	judge-off	1	bienenelfe-1.1-1m	finished	a-331211c151	11	22	793166	63152	420	r-50f2ff9850		11	0
+arch4_pactols-parthenos	judge-off	2	bienenelfe-1.1-1m	finished	a-461beca5d5	12	27	1175193	93128	592	r-64cbdb1402		12	0
+arch4_pactols-parthenos	judge-off	3	bienenelfe-1.1-1m	finished	a-c1c83ed664	10	30	1177245	84278	549	r-cada1a52f7		10	0
+arch4_pactols-parthenos	judge-on	1	bienenelfe-1.1-1m	finished	a-33d3e7e9ee	8	26	1077863	57717	397	r-e6247e5266	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0
+arch4_pactols-parthenos	judge-on	2	bienenelfe-1.1-1m	finished	a-227137a7c0	6	22	983207	76954	574	r-7bff61b456	10 of 20 questions asked; 6 pairs kept, 2 rest on a judgment, 0 of them against it.	6	0
+arch4_pactols-parthenos	judge-on	3	bienenelfe-1.1-1m	finished	a-5985c441b8	9	15	357323	24879	176	r-237b60853b	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+cult1_idai-parthenos	judge-off	1	bienenelfe-1.1-1m	finished	a-d6e404f1f8	23	31	1434151	159443	934	r-578c003b0f		23	0
+cult1_idai-parthenos	judge-off	2	bienenelfe-1.1-1m	finished	a-1cf4b9977e	28	15	458565	39939	239	r-8dab8b319d		28	0
+cult1_idai-parthenos	judge-off	3	bienenelfe-1.1-1m	finished	a-596a5fc58d	9	36	1809373	108125	688	r-3d7082d159		9	0
+cult1_idai-parthenos	judge-on	1	bienenelfe-1.1-1m	finished	a-304fa19d1a	9	21	1071040	73338	461	r-fcf9c36f88	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+cult1_idai-parthenos	judge-on	2	bienenelfe-1.1-1m	finished	a-d6fbe0822a	15	30	1795948	64798	518	r-0ba95d6595	11 of 20 questions asked; 15 pairs kept, 7 rest on a judgment, 0 of them against it.	15	0
+cult1_idai-parthenos	judge-on	3	bienenelfe-1.1-1m	finished	a-0ed34eebfe	8	29	1227529	89816	553	r-bb72342761	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0
+cult2_oeai-parthenos	judge-off	1	bienenelfe-1.1-1m	finished	a-cf857bee9e	22	24	966701	90635	558	r-89f3ad2898		22	0
+cult2_oeai-parthenos	judge-off	2	bienenelfe-1.1-1m	finished	a-ec38cfc014	14	24	933986	88553	543	r-b5cededebf		14	0
+cult2_oeai-parthenos	judge-off	3	bienenelfe-1.1-1m	finished	a-eb580630ba	26	28	1504730	93813	597	r-e88b3961b0		26	0
+cult2_oeai-parthenos	judge-on	1	bienenelfe-1.1-1m	finished	a-351c3a22ee	26	22	826069	64318	411	r-f49e8e8305	0 of 20 questions asked; 26 pairs kept, 0 rest on a judgment, 0 of them against it.	26	0
+cult2_oeai-parthenos	judge-on	2	bienenelfe-1.1-1m	finished	a-91a7ad8a42	31	30	1312137	106906	839	r-bfb2604d5c	14 of 20 questions asked; 31 pairs kept, 8 rest on a judgment, 0 of them against it.	31	0
+cult2_oeai-parthenos	judge-on	3	bienenelfe-1.1-1m	finished	a-c1101dbd81	27	33	1481616	127974	934	r-0a82a1e343	16 of 20 questions asked; 27 pairs kept, 14 rest on a judgment, 0 of them against it.	27	0
+dhcs1_dha-unesco	judge-off	1	bienenelfe-1.1-1m	finished	a-e785e14cbf	5	41	2345960	88811	643	r-4ed84878c0		5	0
+dhcs1_dha-unesco	judge-off	2	bienenelfe-1.1-1m	finished	a-f9dd02eb27	7	44	2217401	83513	606	r-bb35a16b6c		7	0
+dhcs1_dha-unesco	judge-off	3	bienenelfe-1.1-1m	finished	a-5fa7b832d7	9	36	1260106	110450	712	r-39be735a09		9	0
+dhcs1_dha-unesco	judge-on	1	bienenelfe-1.1-1m	finished	a-4995747a93	6	43	1766395	97852	807	r-4ee97a772c	18 of 20 questions asked; 6 pairs kept, 6 rest on a judgment, 0 of them against it.	6	0
+dhcs1_dha-unesco	judge-on	2	bienenelfe-1.1-1m	finished	a-84ebda2e48	6	33	1398706	83137	586	r-1fcee0ee3a	5 of 20 questions asked; 6 pairs kept, 5 rest on a judgment, 0 of them against it.	6	0
+dhcs1_dha-unesco	judge-on	3	bienenelfe-1.1-1m	finished	a-56360814b5	5	57	3222085	124365	1078	r-25c625892a	17 of 20 questions asked; 5 pairs kept, 5 rest on a judgment, 0 of them against it.	5	0
+dhcs2_tadirah-unesco	judge-off	1	bienenelfe-1.1-1m	finished	a-4ece6e73d0	8	27	850417	104962	649	r-bfa73adbf2		8	0
+dhcs2_tadirah-unesco	judge-off	2	bienenelfe-1.1-1m	finished	a-d6d229c219	5	29	1103979	109636	681	r-0e2670476f		5	0
+dhcs2_tadirah-unesco	judge-off	3	bienenelfe-1.1-1m	finished	a-e3657ce1c1	6	24	911311	119204	725	r-19e2be01c3		6	0
+dhcs2_tadirah-unesco	judge-on	1	bienenelfe-1.1-1m	finished	a-8cdecc1762	6	28	708307	67552	742	r-53f406640a	20 of 20 questions asked; 6 pairs kept, 6 rest on a judgment, 0 of them against it.	6	0
+dhcs2_tadirah-unesco	judge-on	2	bienenelfe-1.1-1m	finished	a-24a696e245	3	33	1074737	74125	526	r-4fefee17cb	6 of 20 questions asked; 3 pairs kept, 2 rest on a judgment, 0 of them against it.	3	0
+dhcs2_tadirah-unesco	judge-on	3	bienenelfe-1.1-1m	finished	a-a8503897cc	6	27	1219441	103068	848	r-4975887a06	16 of 20 questions asked; 6 pairs kept, 6 rest on a judgment, 0 of them against it.	6	0

@@ -1,0 +1,2 @@
+repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	judging_requests	pairs_not_sure	second_opinions	pairs_raw	pairs_turned	tokens_cached	judging_tokens_in	judging_tokens_out
+1	claude-opus-5.5-medium	finished	a-92fcd226e7	1496	18	584200	8821	2140	r-2297d466b0	299	55	0 of 20 questions asked; 1496 pairs kept, 536 rest on a judgment, 0 of them against it.	1496	0	495519	1636242	231683

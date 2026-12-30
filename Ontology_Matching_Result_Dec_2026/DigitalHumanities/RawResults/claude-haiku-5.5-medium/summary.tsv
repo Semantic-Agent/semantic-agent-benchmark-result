@@ -1,0 +1,49 @@
+case	setting	repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	second_opinions	pairs_raw	pairs_turned	tokens_cached	judging_tokens_in	judging_tokens_out
+arch1_defc-pactols	judge-off	1	claude-haiku-5.5-medium	finished	a-fd814d3ef1	9	8	177425	8844	56	r-2499d77725		9	0	146594		
+arch1_defc-pactols	judge-off	2	claude-haiku-5.5-medium	finished	a-16d796578a	9	5	172081	9221	49	r-580137cd99		9	0	126492		
+arch1_defc-pactols	judge-off	3	claude-haiku-5.5-medium	finished	a-6a8ca5559b	5	6	116337	7912	52	r-23a8de3b79		5	0	89961		
+arch1_defc-pactols	judge-on	1	claude-haiku-5.5-medium	finished	a-af5bde99b4	7	5	97847	5712	45	r-9116d7cf01	4 of 20 questions asked; 7 pairs kept, 0 rest on a judgment, 0 of them against it.	7	0	71939	5792	2608
+arch1_defc-pactols	judge-on	2	claude-haiku-5.5-medium	finished	a-2c345ae886	5	8	285515	7878	56	r-75d077fb38	3 of 20 questions asked; 5 pairs kept, 1 rest on a judgment, 0 of them against it.	5	0	241952	4479	1650
+arch1_defc-pactols	judge-on	3	claude-haiku-5.5-medium	finished	a-238561a40f	7	8	191977	7701	53	r-e8a01a81d0	2 of 20 questions asked; 7 pairs kept, 0 rest on a judgment, 0 of them against it.	7	0	160314	2915	1113
+arch2_idai-pactols	judge-off	1	claude-haiku-5.5-medium	finished	a-28461e1fc8	16	10	239658	14492	147	r-3f3a572759		16	0	202262		
+arch2_idai-pactols	judge-off	2	claude-haiku-5.5-medium	finished	a-bfecadfcd2	23	6	160197	14580	148	r-4b94f0a767		23	0	120405		
+arch2_idai-pactols	judge-off	3	claude-haiku-5.5-medium	finished	a-81a65233e6	26	6	163713	12893	122	r-4523a026ad		26	0	125040		
+arch2_idai-pactols	judge-on	1	claude-haiku-5.5-medium	finished	a-707f667bf8	12	8	185940	11593	134	r-217499a5ee	0 of 20 questions asked; 12 pairs kept, 0 rest on a judgment, 0 of them against it.	12	0	152634		
+arch2_idai-pactols	judge-on	2	claude-haiku-5.5-medium	finished	a-405dd6f0ab	20	10	277878	12493	139	r-8017e93b95	4 of 20 questions asked; 20 pairs kept, 0 rest on a judgment, 0 of them against it.	20	0	240386	5938	2986
+arch2_idai-pactols	judge-on	3	claude-haiku-5.5-medium	finished	a-86b6d3d84e	23	8	225544	14512	140	r-f97da011c9	5 of 20 questions asked; 23 pairs kept, 0 rest on a judgment, 0 of them against it.	23	0	185474	7321	2516
+arch3_ironagedanube-pactols	judge-off	1	claude-haiku-5.5-medium	finished	a-5afb6496ea	4	4	73260	5360	30	r-da5e9b9314		4	0	49946		
+arch3_ironagedanube-pactols	judge-off	2	claude-haiku-5.5-medium	finished	a-e8ad2466cc	4	6	125584	6693	36	r-902f3141b5		4	0	98727		
+arch3_ironagedanube-pactols	judge-off	3	claude-haiku-5.5-medium	finished	a-459dbf3532	5	4	92761	5546	30	r-41dd6abdca		5	0	62986		
+arch3_ironagedanube-pactols	judge-on	1	claude-haiku-5.5-medium	finished	a-3c7b43dd95	6	5	120912	6044	42	r-b3dbca4ce6	4 of 20 questions asked; 6 pairs kept, 2 rest on a judgment, 0 of them against it.	6	0	90850	5702	2049
+arch3_ironagedanube-pactols	judge-on	2	claude-haiku-5.5-medium	finished	a-e20e5e0fbc	2	6	102785	5248	36	r-60846d3925	2 of 20 questions asked; 2 pairs kept, 0 rest on a judgment, 0 of them against it.	2	0	82465	2820	1210
+arch3_ironagedanube-pactols	judge-on	3	claude-haiku-5.5-medium	finished	a-36413e694a	4	4	101198	4233	39	r-2bae1727bc	7 of 20 questions asked; 4 pairs kept, 0 rest on a judgment, 0 of them against it.	4	0	69663	9768	2856
+arch4_pactols-parthenos	judge-off	1	claude-haiku-5.5-medium	finished	a-a1c93673fd	8	5	88699	5913	46	r-f9d2f9470b		8	0	64741		
+arch4_pactols-parthenos	judge-off	2	claude-haiku-5.5-medium	finished	a-5d8d1963e9	7	7	132117	6295	48	r-44a4780e08		7	0	106006		
+arch4_pactols-parthenos	judge-off	3	claude-haiku-5.5-medium	finished	a-56e02ebe55	9	11	174693	6089	46	r-d72772f93f		9	0	148785		
+arch4_pactols-parthenos	judge-on	1	claude-haiku-5.5-medium	finished	a-b9e543f57c	9	6	126416	4524	43	r-97a8415687	5 of 20 questions asked; 9 pairs kept, 1 rest on a judgment, 0 of them against it.	9	0	98998	7095	2536
+arch4_pactols-parthenos	judge-on	2	claude-haiku-5.5-medium	finished	a-97bdc64ca5	9	5	124132	5948	42	r-8d5f7973e0	3 of 20 questions asked; 9 pairs kept, 1 rest on a judgment, 0 of them against it.	9	0	92874	4167	1358
+arch4_pactols-parthenos	judge-on	3	claude-haiku-5.5-medium	finished	a-930e1a0ba2	9	7	136915	5742	50	r-d125f316f4	4 of 20 questions asked; 9 pairs kept, 2 rest on a judgment, 0 of them against it.	9	0	111782	5749	1879
+cult1_idai-parthenos	judge-off	1	claude-haiku-5.5-medium	finished	a-f7489e8f6c	56	5	142243	15280	61	r-43286f7d78		56	0	95323		
+cult1_idai-parthenos	judge-off	2	claude-haiku-5.5-medium	finished	a-db09f58e15	56	7	202812	14591	62	r-d152947268		56	0	158898		
+cult1_idai-parthenos	judge-off	3	claude-haiku-5.5-medium	finished	a-a99632fb67	52	4	103285	14123	57	r-7fa212918b		52	0	66546		
+cult1_idai-parthenos	judge-on	1	claude-haiku-5.5-medium	finished	a-91355e2c9f	36	7	218898	13359	84	r-7117868bcb	8 of 20 questions asked; 36 pairs kept, 3 rest on a judgment, 0 of them against it.	36	0	174620	11314	4522
+cult1_idai-parthenos	judge-on	2	claude-haiku-5.5-medium	finished	a-3c1255b7e8	52	5	142572	13719	90	r-68ca33babd	10 of 20 questions asked; 52 pairs kept, 4 rest on a judgment, 0 of them against it.	52	0	98366	14287	6192
+cult1_idai-parthenos	judge-on	3	claude-haiku-5.5-medium	finished	a-ec79654a33	53	5	117150	13237	78	r-dd31fcb598	7 of 20 questions asked; 53 pairs kept, 2 rest on a judgment, 0 of them against it.	53	0	83638	9758	4867
+cult2_oeai-parthenos	judge-off	1	claude-haiku-5.5-medium	finished	a-2dfbc4e256	36	4	108639	8539	37	r-125f31a39c		36	0	64319		
+cult2_oeai-parthenos	judge-off	2	claude-haiku-5.5-medium	finished	a-e539b518bf	36	5	149963	7916	36	r-82460478ff		36	0	105603		
+cult2_oeai-parthenos	judge-off	3	claude-haiku-5.5-medium	finished	a-bf163d4583	36	6	195845	9550	41	r-29b9f7881f		36	0	149553		
+cult2_oeai-parthenos	judge-on	1	claude-haiku-5.5-medium	finished	a-2053471b51	28	5	152145	6454	49	r-48448ccfa6	7 of 20 questions asked; 28 pairs kept, 2 rest on a judgment, 0 of them against it.	28	0	108152	10707	3520
+cult2_oeai-parthenos	judge-on	2	claude-haiku-5.5-medium	finished	a-f77cfa9403	30	5	156728	8120	61	r-df3e53d9aa	8 of 20 questions asked; 30 pairs kept, 2 rest on a judgment, 0 of them against it.	30	0	110946	10217	4149
+cult2_oeai-parthenos	judge-on	3	claude-haiku-5.5-medium	finished	a-368ecf7875	31	5	156809	8612	64	r-c8009d7770	10 of 20 questions asked; 31 pairs kept, 4 rest on a judgment, 0 of them against it.	31	0	110208	13229	5017
+dhcs1_dha-unesco	judge-off	1	claude-haiku-5.5-medium	finished	a-4f6dc62718	8	6	129946	6285	40	r-00228c1f0d		8	0	101278		
+dhcs1_dha-unesco	judge-off	2	claude-haiku-5.5-medium	finished	a-3dcbe8e971	5	7	140583	5601	40	r-43eeb8aa04		5	0	115140		
+dhcs1_dha-unesco	judge-off	3	claude-haiku-5.5-medium	finished	a-d30d2c2994	7	6	142000	7167	44	r-93b5d6f646		7	0	110310		
+dhcs1_dha-unesco	judge-on	1	claude-haiku-5.5-medium	finished	a-f764b5cd97	6	7	156518	6808	55	r-bb92559462	3 of 20 questions asked; 6 pairs kept, 1 rest on a judgment, 0 of them against it.	6	0	127922	3866	1292
+dhcs1_dha-unesco	judge-on	2	claude-haiku-5.5-medium	finished	a-bc5e4f095a	7	7	169284	7157	46	r-778d187ef9	0 of 20 questions asked; 7 pairs kept, 0 rest on a judgment, 0 of them against it.	7	0	136352		
+dhcs1_dha-unesco	judge-on	3	claude-haiku-5.5-medium	finished	a-f6bfdb49bb	9	9	242408	10461	65	r-90ca1d668e	1 of 20 questions asked; 9 pairs kept, 1 rest on a judgment, 0 of them against it.	9	0	205725	1417	385
+dhcs2_tadirah-unesco	judge-off	1	claude-haiku-5.5-medium	finished	a-06eed2ee19	6	6	115076	5938	39	r-9a5654c67a		6	0	91217		
+dhcs2_tadirah-unesco	judge-off	2	claude-haiku-5.5-medium	finished	a-3f3d7aceed	9	7	144325	7625	48	r-0af2e9302d		9	0	117778		
+dhcs2_tadirah-unesco	judge-off	3	claude-haiku-5.5-medium	finished	a-dbbb2b4877	7	8	179920	7545	48	r-91e550f7bc		7	0	151756		
+dhcs2_tadirah-unesco	judge-on	1	claude-haiku-5.5-medium	finished	a-11c8ecd958	4	9	198719	7693	67	r-d3cb3bcd2a	5 of 20 questions asked; 4 pairs kept, 1 rest on a judgment, 0 of them against it.	4	0	169848	7010	2958
+dhcs2_tadirah-unesco	judge-on	2	claude-haiku-5.5-medium	finished	a-f6554161c0	4	7	154503	6054	62	r-f079388fe8	6 of 20 questions asked; 4 pairs kept, 2 rest on a judgment, 0 of them against it.	4	0	126680	8151	3671
+dhcs2_tadirah-unesco	judge-on	3	claude-haiku-5.5-medium	finished	a-f7c770ef63	7	7	162997	7097	63	r-2cab8776da	6 of 20 questions asked; 7 pairs kept, 1 rest on a judgment, 0 of them against it.	7	0	132735	8251	3425

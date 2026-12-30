@@ -1,0 +1,4 @@
+model	repeat	outcome	pairs	right	wrong	missed	precision	recall	f1	recall_plus	notes
+claude-haiku-5.5-medium	rep1	finished	1467	1404	63	112	0.957	0.926	0.941	0.818	
+claude-opus-5.5-medium	rep1	finished	1495	1438	57	78	0.962	0.949	0.955	0.874	1 part_of = part_of, left out
+gpt-5.5-medium	rep1	finished	1464	1421	43	95	0.971	0.937	0.954	0.848	1 part_of = part_of, left out

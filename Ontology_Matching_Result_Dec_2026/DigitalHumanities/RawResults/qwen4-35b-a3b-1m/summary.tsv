@@ -1,0 +1,49 @@
+case	setting	repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	second_opinions	pairs_raw	pairs_turned
+arch1_defc-pactols	judge-off	1	qwen4-35b-a3b-1m	finished	a-adbbed5d3e	8	11	222682	6305	53	r-6a7209fbc2		8	0
+arch1_defc-pactols	judge-off	2	qwen4-35b-a3b-1m	finished	a-d9648ff295	6	8	204726	4370	38	r-1a972c002e		6	0
+arch1_defc-pactols	judge-off	3	qwen4-35b-a3b-1m	finished	a-8cc3d7739a	5	10	234329	6747	45	r-f8f87b3c62		5	0
+arch1_defc-pactols	judge-on	1	qwen4-35b-a3b-1m	finished	a-37190d68b7	7	14	373800	8701	63	r-26dfb767fd	4 of 20 questions asked; 7 pairs kept, 1 rest on a judgment, 0 of them against it.	7	0
+arch1_defc-pactols	judge-on	2	qwen4-35b-a3b-1m	finished	a-ee7b6a527a	7	30	795070	11366	95	r-5456559878	2 of 20 questions asked; 7 pairs kept, 1 rest on a judgment, 0 of them against it.	7	0
+arch1_defc-pactols	judge-on	3	qwen4-35b-a3b-1m	finished	a-ffd574f74a	5	21	651264	9824	86	r-ccfc58028c	8 of 20 questions asked; 5 pairs kept, 3 rest on a judgment, 0 of them against it.	5	0
+arch2_idai-pactols	judge-off	1	qwen4-35b-a3b-1m	finished	a-62843c7756	11	13	280183	15258	153	r-7345b6c72c		11	0
+arch2_idai-pactols	judge-off	2	qwen4-35b-a3b-1m	finished	a-e2b41a4d4b	16	12	229672	10852	148	r-685b7452cc		16	0
+arch2_idai-pactols	judge-off	3	qwen4-35b-a3b-1m	finished	a-65c4efd7e3	15	23	552276	17385	197	r-a23aa8b673		15	0
+arch2_idai-pactols	judge-on	1	qwen4-35b-a3b-1m	finished	a-81104c63ab	13	32	829981	11801	204	r-99046cd62f	10 of 20 questions asked; 13 pairs kept, 0 rest on a judgment, 0 of them against it.	13	0
+arch2_idai-pactols	judge-on	2	qwen4-35b-a3b-1m	finished	a-f652dfd219	14	37	989605	18652	237	r-2278f24e70	8 of 20 questions asked; 14 pairs kept, 0 rest on a judgment, 0 of them against it.	14	0
+arch2_idai-pactols	judge-on	3	qwen4-35b-a3b-1m	finished	a-e2a570143b	13	24	551278	18513	234	r-7fe7df7e34	16 of 20 questions asked; 13 pairs kept, 0 rest on a judgment, 0 of them against it.	13	0
+arch3_ironagedanube-pactols	judge-off	1	qwen4-35b-a3b-1m	finished	a-ac4f72eed6	4	8	158390	8234	43	r-4c904760bf		4	0
+arch3_ironagedanube-pactols	judge-off	2	qwen4-35b-a3b-1m	finished	a-396f3afe5b	5	7	126244	8157	40	r-91a35b8625		5	0
+arch3_ironagedanube-pactols	judge-off	3	qwen4-35b-a3b-1m	finished	a-6e3a535728	2	10	251727	8081	51	r-9ad0119921		2	0
+arch3_ironagedanube-pactols	judge-on	1	qwen4-35b-a3b-1m	finished	a-5fbd781fc8	5	7	143298	6364	40	r-22ae999e84	3 of 20 questions asked; 5 pairs kept, 1 rest on a judgment, 0 of them against it.	5	0
+arch3_ironagedanube-pactols	judge-on	2	qwen4-35b-a3b-1m	finished	a-67b46902ac	4	8	184735	4110	28	r-6902674eb9	0 of 20 questions asked; 4 pairs kept, 0 rest on a judgment, 0 of them against it.	4	0
+arch3_ironagedanube-pactols	judge-on	3	qwen4-35b-a3b-1m	finished	a-f1e6cb4b1f	4	11	293230	7655	46	r-c0dfc524d4	0 of 20 questions asked; 4 pairs kept, 0 rest on a judgment, 0 of them against it.	4	0
+arch4_pactols-parthenos	judge-off	1	qwen4-35b-a3b-1m	finished	a-f900532499	10	6	135646	5866	39	r-f59ff9500f		10	0
+arch4_pactols-parthenos	judge-off	2	qwen4-35b-a3b-1m	finished	a-7fee5c064f	9	7	132098	4179	31	r-f1bb3e6f76		9	0
+arch4_pactols-parthenos	judge-off	3	qwen4-35b-a3b-1m	finished	a-92457376ed	10	13	309011	11628	69	r-43d25b57bd		10	0
+arch4_pactols-parthenos	judge-on	1	qwen4-35b-a3b-1m	finished	a-4583939467	8	7	131745	5437	35	r-4768a8f9b8	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0
+arch4_pactols-parthenos	judge-on	2	qwen4-35b-a3b-1m	finished	a-7d6be6162d	9	7	177532	7901	55	r-3403d52e72	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+arch4_pactols-parthenos	judge-on	3	qwen4-35b-a3b-1m	finished	a-2da1e46c94	12	8	186555	9595	64	r-43b3c0ba90	4 of 20 questions asked; 12 pairs kept, 4 rest on a judgment, 0 of them against it.	12	0
+cult1_idai-parthenos	judge-off	1	qwen4-35b-a3b-1m	finished	a-abea509108	53	8	192514	21085	130	r-98400df95d		53	0
+cult1_idai-parthenos	judge-off	2	qwen4-35b-a3b-1m	finished	a-5278ed0799	51	8	133680	17810	79	r-cbab06e8b0		51	0
+cult1_idai-parthenos	judge-off	3	qwen4-35b-a3b-1m	finished	a-c0b2f8d5f3	56	7	145483	29842	123	r-ad8cc80195		56	0
+cult1_idai-parthenos	judge-on	1	qwen4-35b-a3b-1m	finished	a-1d13c55edd	48	9	151169	16366	98	r-a48941950d	3 of 20 questions asked; 48 pairs kept, 2 rest on a judgment, 0 of them against it.	48	0
+cult1_idai-parthenos	judge-on	2	qwen4-35b-a3b-1m	finished	a-2aff0faef7	47	16	361146	28501	141	r-0abcbc58e7	1 of 20 questions asked; 47 pairs kept, 1 rest on a judgment, 0 of them against it.	47	0
+cult1_idai-parthenos	judge-on	3	qwen4-35b-a3b-1m	finished	a-47ea2730ac	33	9	228106	16897	78	r-08f4594888	0 of 20 questions asked; 33 pairs kept, 0 rest on a judgment, 0 of them against it.	33	0
+cult2_oeai-parthenos	judge-off	1	qwen4-35b-a3b-1m	finished	a-d41f567583	32	7	106085	7557	63	r-ccba7c15ec		32	0
+cult2_oeai-parthenos	judge-off	2	qwen4-35b-a3b-1m	finished	a-06f7a8d3ae	34	7	219620	12601	61	r-48ba328c35		34	0
+cult2_oeai-parthenos	judge-off	3	qwen4-35b-a3b-1m	finished	a-2dd72455e1	33	11	406324	18643	124	r-bfe877c40f		34	0
+cult2_oeai-parthenos	judge-on	1	qwen4-35b-a3b-1m	finished	a-bc6e029e4a	28	16	624587	18345	101	r-ff44643e96	4 of 20 questions asked; 28 pairs kept, 4 rest on a judgment, 0 of them against it.	28	0
+cult2_oeai-parthenos	judge-on	2	qwen4-35b-a3b-1m	finished	a-567a51330f	23	12	392418	15105	82	r-227d0e1848	8 of 20 questions asked; 23 pairs kept, 6 rest on a judgment, 0 of them against it.	23	0
+cult2_oeai-parthenos	judge-on	3	qwen4-35b-a3b-1m	finished	a-dc2a773db9	32	18	767673	13195	95	r-ab5936ffb9	0 of 20 questions asked; 32 pairs kept, 0 rest on a judgment, 0 of them against it.	32	0
+dhcs1_dha-unesco	judge-off	1	qwen4-35b-a3b-1m	finished	a-3a545ef8af	10	18	336458	7926	65	r-2048d13365		10	0
+dhcs1_dha-unesco	judge-off	2	qwen4-35b-a3b-1m	finished	a-ef9da574e0	10	24	515321	8528	84	r-5201423f02		10	0
+dhcs1_dha-unesco	judge-off	3	qwen4-35b-a3b-1m	finished	a-3b6a167787	8	39	847534	10162	126	r-d72dea3626		8	0
+dhcs1_dha-unesco	judge-on	1	qwen4-35b-a3b-1m	finished	a-f3b9f15fca	10	11	253543	7348	52	r-b4bd6aaba4	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0
+dhcs1_dha-unesco	judge-on	2	qwen4-35b-a3b-1m	finished	a-dfa66ab9a7	6	15	298114	4588	46	r-06d1f29e37	0 of 20 questions asked; 6 pairs kept, 0 rest on a judgment, 0 of them against it.	6	0
+dhcs1_dha-unesco	judge-on	3	qwen4-35b-a3b-1m	finished	a-516ec38a41	8	28	660953	7044	92	r-13575c9f2d	6 of 20 questions asked; 8 pairs kept, 4 rest on a judgment, 0 of them against it.	8	0
+dhcs2_tadirah-unesco	judge-off	1	qwen4-35b-a3b-1m	finished	a-b39dc21611	7	8	113949	5471	45	r-01fb225268		7	0
+dhcs2_tadirah-unesco	judge-off	2	qwen4-35b-a3b-1m	finished	a-b997c07e18	9	18	385412	10299	72	r-cc8b328d7c		9	0
+dhcs2_tadirah-unesco	judge-off	3	qwen4-35b-a3b-1m	finished	a-cf21f8790a	3	8	112324	5426	43	r-446f8edf42		3	0
+dhcs2_tadirah-unesco	judge-on	1	qwen4-35b-a3b-1m	finished	a-4c8104fc65	5	15	290493	9982	80	r-fe2f529051	4 of 20 questions asked; 5 pairs kept, 1 rest on a judgment, 0 of them against it.	5	0
+dhcs2_tadirah-unesco	judge-on	2	qwen4-35b-a3b-1m	finished	a-90b2ec6ca0	5	13	225781	7625	58	r-f292a15adf	0 of 20 questions asked; 5 pairs kept, 0 rest on a judgment, 0 of them against it.	5	0
+dhcs2_tadirah-unesco	judge-on	3	qwen4-35b-a3b-1m	finished	a-f03f097b30	10	13	238223	15203	98	r-ad118503c4	8 of 20 questions asked; 10 pairs kept, 6 rest on a judgment, 0 of them against it.	10	0

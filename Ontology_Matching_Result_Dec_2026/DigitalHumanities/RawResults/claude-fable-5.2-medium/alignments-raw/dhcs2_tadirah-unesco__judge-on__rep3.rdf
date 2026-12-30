@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns="http://knowledgeweb.semanticweb.org/heterogeneity/alignment"
+         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+<Alignment>
+  <xml>yes</xml>
+  <level>0</level>
+  <type>??</type>
+  <onto1>
+    <Ontology rdf:about="https://vocabs.dariah.eu/tadirah/">
+      <location>https://vocabs.dariah.eu/tadirah/</location>
+    </Ontology>
+  </onto1>
+  <onto2>
+    <Ontology rdf:about="http://vocabularies.unesco.org/thesaurus">
+      <location>http://vocabularies.unesco.org/thesaurus</location>
+    </Ontology>
+  </onto2>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/communicating"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept460"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/encoding"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept5530"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/informationRetrieval"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept514"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/patternRecognition"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept3054"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/publishing"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept3810"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/writing"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept5829"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/programming"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept521"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/cataloging"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept3799"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/eMailing"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept6661"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+  <map>
+    <Cell>
+      <entity1 rdf:resource="https://vocabs.dariah.eu/tadirah/opticalCharacterRecognition"/>
+      <entity2 rdf:resource="http://vocabularies.unesco.org/thesaurus/concept4954"/>
+      <measure rdf:datatype="xsd:float">0.5</measure>
+      <relation>=</relation>
+    </Cell>
+  </map>
+</Alignment>
+</rdf:RDF>

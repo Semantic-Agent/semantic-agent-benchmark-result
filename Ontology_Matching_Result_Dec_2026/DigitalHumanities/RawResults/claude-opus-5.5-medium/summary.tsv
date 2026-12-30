@@ -1,0 +1,49 @@
+case	setting	repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	second_opinions	pairs_raw	pairs_turned	tokens_cached	judging_tokens_in	judging_tokens_out
+arch1_defc-pactols	judge-off	1	claude-opus-5.5-medium	finished	a-39ba9ed617	9	6	104204	4215	47	r-ab556befb7		9	0	91643		
+arch1_defc-pactols	judge-off	2	claude-opus-5.5-medium	finished	a-59c1d8f67e	8	7	120210	3412	42	r-f85fe9272f		8	0	98726		
+arch1_defc-pactols	judge-off	3	claude-opus-5.5-medium	finished	a-a83125defe	7	7	126082	3874	50	r-1c511d41b1		7	0	103547		
+arch1_defc-pactols	judge-on	1	claude-opus-5.5-medium	finished	a-0eac4ec333	8	7	129834	3789	41	r-ef703056e8	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0	117190		
+arch1_defc-pactols	judge-on	2	claude-opus-5.5-medium	finished	a-db3005aa35	8	10	222221	4673	56	r-c370e7c540	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0	193112		
+arch1_defc-pactols	judge-on	3	claude-opus-5.5-medium	finished	a-550679efd0	9	9	181696	4951	57	r-fbb940ee31	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0	155101		
+arch2_idai-pactols	judge-off	1	claude-opus-5.5-medium	finished	a-1b9f2f371d	18	10	257517	8909	140	r-91940e8747		18	0	220037		
+arch2_idai-pactols	judge-off	2	claude-opus-5.5-medium	finished	a-6eaa8984ab	23	11	236528	8631	144	r-dae2723d51		23	0	207764		
+arch2_idai-pactols	judge-off	3	claude-opus-5.5-medium	finished	a-1a40cc2a9b	19	14	430121	11598	182	r-0a1b983a41		19	0	382659		
+arch2_idai-pactols	judge-on	1	claude-opus-5.5-medium	finished	a-59eb5ef32b	21	9	242345	11970	202	r-94efc2fe67	0 of 20 questions asked; 21 pairs kept, 0 rest on a judgment, 0 of them against it.	21	0	203452		
+arch2_idai-pactols	judge-on	2	claude-opus-5.5-medium	finished	a-0f434d300f	21	13	400009	11940	191	r-5c2bd25ead	0 of 20 questions asked; 21 pairs kept, 0 rest on a judgment, 0 of them against it.	21	0	351333		
+arch2_idai-pactols	judge-on	3	claude-opus-5.5-medium	finished	a-1de75f4160	20	12	362194	10552	194	r-fe8218b17f	9 of 20 questions asked; 20 pairs kept, 0 rest on a judgment, 0 of them against it.	20	0	316599	13833	3567
+arch3_ironagedanube-pactols	judge-off	1	claude-opus-5.5-medium	finished	a-0c81da9a6c	7	6	138859	3905	38	r-f0bc046ac7		7	0	110353		
+arch3_ironagedanube-pactols	judge-off	2	claude-opus-5.5-medium	finished	a-91949b4865	6	7	162552	3826	40	r-5e9eb6ef1f		6	0	134764		
+arch3_ironagedanube-pactols	judge-off	3	claude-opus-5.5-medium	finished	a-d9127c1c99	6	6	137793	3888	40	r-0731e40ff3		6	0	109882		
+arch3_ironagedanube-pactols	judge-on	1	claude-opus-5.5-medium	finished	a-05a57afc55	5	5	111650	2914	30	r-cc7d8d10d3	0 of 20 questions asked; 5 pairs kept, 0 rest on a judgment, 0 of them against it.	5	0	84737		
+arch3_ironagedanube-pactols	judge-on	2	claude-opus-5.5-medium	finished	a-1c0c8f130e	4	7	167826	3455	50	r-162a60af11	4 of 20 questions asked; 4 pairs kept, 1 rest on a judgment, 0 of them against it.	4	0	139355	5466	1207
+arch3_ironagedanube-pactols	judge-on	3	claude-opus-5.5-medium	finished	a-d306821de1	4	5	112837	2916	31	r-5c02ec570a	0 of 20 questions asked; 4 pairs kept, 0 rest on a judgment, 0 of them against it.	4	0	85756		
+arch4_pactols-parthenos	judge-off	1	claude-opus-5.5-medium	finished	a-4a4df137b9	9	6	92451	4093	47	r-3892c03968		9	0	72563		
+arch4_pactols-parthenos	judge-off	2	claude-opus-5.5-medium	finished	a-9b91dadf05	11	7	129771	3524	42	r-68eb2bd62f		11	0	103061		
+arch4_pactols-parthenos	judge-off	3	claude-opus-5.5-medium	finished	a-ea19de88e9	8	7	115040	3185	41	r-7ebd8c7eac		8	0	93679		
+arch4_pactols-parthenos	judge-on	1	claude-opus-5.5-medium	finished	a-814818005d	11	7	125302	3907	47	r-037537d099	0 of 20 questions asked; 11 pairs kept, 0 rest on a judgment, 0 of them against it.	11	0	101256		
+arch4_pactols-parthenos	judge-on	2	claude-opus-5.5-medium	finished	a-8da33c3949	10	6	121714	3424	39	r-f9a8f53b5a	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0	95451		
+arch4_pactols-parthenos	judge-on	3	claude-opus-5.5-medium	finished	a-d3db0d520e	9	9	153314	4281	63	r-127ce9b99a	3 of 20 questions asked; 9 pairs kept, 2 rest on a judgment, 0 of them against it.	9	0	131119	4343	955
+cult1_idai-parthenos	judge-off	1	claude-opus-5.5-medium	finished	a-24690e76c5	58	7	171620	8383	70	r-17bc136937		58	0	134413		
+cult1_idai-parthenos	judge-off	2	claude-opus-5.5-medium	finished	a-a4d97ebd27	56	6	148176	8210	70	r-8220a9fd86		56	0	114716		
+cult1_idai-parthenos	judge-off	3	claude-opus-5.5-medium	finished	a-f7235d0f0a	56	7	188977	9042	75	r-1c56d25ae5		56	0	150598		
+cult1_idai-parthenos	judge-on	1	claude-opus-5.5-medium	finished	a-80b733f45a	55	7	185718	8170	70	r-1c4e0fa777	0 of 20 questions asked; 55 pairs kept, 0 rest on a judgment, 0 of them against it.	55	0	149836		
+cult1_idai-parthenos	judge-on	2	claude-opus-5.5-medium	finished	a-a0a8009b6d	57	8	211138	8247	71	r-7be3976a7b	0 of 20 questions asked; 57 pairs kept, 0 rest on a judgment, 0 of them against it.	57	0	176375		
+cult1_idai-parthenos	judge-on	3	claude-opus-5.5-medium	finished	a-1458ff895a	54	6	152281	8154	69	r-67632257a4	0 of 20 questions asked; 54 pairs kept, 0 rest on a judgment, 0 of them against it.	54	0	118558		
+cult2_oeai-parthenos	judge-off	1	claude-opus-5.5-medium	finished	a-9f9ef9b4d3	36	6	180829	4672	44	r-f152c906f4		36	0	142667		
+cult2_oeai-parthenos	judge-off	2	claude-opus-5.5-medium	finished	a-16ad05c389	35	5	118467	3988	38	r-c497af304c		35	0	83890		
+cult2_oeai-parthenos	judge-off	3	claude-opus-5.5-medium	finished	a-3f1f52bab5	36	4	105417	3565	34	r-55ff8ed2b4		36	0	71414		
+cult2_oeai-parthenos	judge-on	1	claude-opus-5.5-medium	finished	a-94e357048a	38	4	109228	4697	46	r-3091b8c7c2	0 of 20 questions asked; 38 pairs kept, 0 rest on a judgment, 0 of them against it.	38	0	73877		
+cult2_oeai-parthenos	judge-on	2	claude-opus-5.5-medium	finished	a-78be0af346	33	5	142616	4083	44	r-d4527042b2	0 of 20 questions asked; 33 pairs kept, 0 rest on a judgment, 0 of them against it.	33	0	107449		
+cult2_oeai-parthenos	judge-on	3	claude-opus-5.5-medium	finished	a-8e8360128d	35	4	108834	4451	46	r-557e66dd62	0 of 20 questions asked; 35 pairs kept, 0 rest on a judgment, 0 of them against it.	35	0	73805		
+dhcs1_dha-unesco	judge-off	1	claude-opus-5.5-medium	finished	a-2a9f8e5ad4	9	8	209467	3806	42	r-c34eed4e2b		9	0	175226		
+dhcs1_dha-unesco	judge-off	2	claude-opus-5.5-medium	finished	a-0446d5f471	10	8	164915	4123	49	r-40b2820d03		10	0	139538		
+dhcs1_dha-unesco	judge-off	3	claude-opus-5.5-medium	finished	a-fb5b87a578	8	7	142819	4543	55	r-8be86bdea8		8	0	115605		
+dhcs1_dha-unesco	judge-on	1	claude-opus-5.5-medium	finished	a-3043a40756	9	8	164061	4041	48	r-80f72c9faa	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0	138506		
+dhcs1_dha-unesco	judge-on	2	claude-opus-5.5-medium	finished	a-5b5c6b7cb1	7	6	112073	3135	37	r-19cadfa667	0 of 20 questions asked; 7 pairs kept, 0 rest on a judgment, 0 of them against it.	7	0	89515		
+dhcs1_dha-unesco	judge-on	3	claude-opus-5.5-medium	finished	a-bad2b8b420	7	8	171337	4833	68	r-e7310858db	3 of 20 questions asked; 7 pairs kept, 1 rest on a judgment, 0 of them against it.	7	0	144394	3903	832
+dhcs2_tadirah-unesco	judge-off	1	claude-opus-5.5-medium	finished	a-ab74c18928	10	10	201255	5042	58	r-4f07f766b3		10	0	175442		
+dhcs2_tadirah-unesco	judge-off	2	claude-opus-5.5-medium	finished	a-2ac784b25d	12	8	170652	4175	46	r-e29c875471		12	0	140846		
+dhcs2_tadirah-unesco	judge-off	3	claude-opus-5.5-medium	finished	a-d031590c25	11	7	148700	4370	47	r-3dd801baf3		11	0	119503		
+dhcs2_tadirah-unesco	judge-on	1	claude-opus-5.5-medium	finished	a-cb11ff8644	9	8	162607	5049	54	r-043343f9ee	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0	136590		
+dhcs2_tadirah-unesco	judge-on	2	claude-opus-5.5-medium	finished	a-6bf770abb3	12	7	154806	4492	47	r-f73b781a83	0 of 20 questions asked; 12 pairs kept, 0 rest on a judgment, 0 of them against it.	12	0	124629		
+dhcs2_tadirah-unesco	judge-on	3	claude-opus-5.5-medium	finished	a-ec0c03dec1	10	11	244583	5382	63	r-80284229fb	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0	215444		

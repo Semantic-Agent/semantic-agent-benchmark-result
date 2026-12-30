@@ -1,0 +1,49 @@
+case	setting	repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	second_opinions	pairs_raw	pairs_turned
+arch1_defc-pactols	judge-off	1	inkling-2-mini-1m	finished	a-96987f7d40	7	91	4226626	76694	539	r-2de9d5d5a6		7	0
+arch1_defc-pactols	judge-off	2	inkling-2-mini-1m	finished	a-485160be65	11	63	2595491	49721	343	r-c482843461		11	0
+arch1_defc-pactols	judge-off	3	inkling-2-mini-1m	finished	a-38f7d84d8e	9	62	1689908	29028	221	r-5006afe848		9	0
+arch1_defc-pactols	judge-on	1	inkling-2-mini-1m	finished	a-bc48c42a69	9	65	2638401	33403	265	r-0b6e35ef27	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+arch1_defc-pactols	judge-on	2	inkling-2-mini-1m	finished	a-e410659f2a	8	62	2464996	32054	258	r-966b031fe9	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0
+arch1_defc-pactols	judge-on	3	inkling-2-mini-1m	finished	a-a562ac284a	8	63	2559054	41245	298	r-d47dca004e	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0
+arch2_idai-pactols	judge-off	1	inkling-2-mini-1m	finished	a-da90ef7ba8	10	104	4943658	51607	672	r-226932b5cd		10	0
+arch2_idai-pactols	judge-off	2	inkling-2-mini-1m	finished	a-7940cbddbb	21	106	4181561	97228	857	r-5a74d99eba		21	0
+arch2_idai-pactols	judge-off	3	inkling-2-mini-1m	finished	a-548461a0b8	16	65	2588279	43093	508	r-4c03542d94		16	0
+arch2_idai-pactols	judge-on	1	inkling-2-mini-1m	finished	a-579a7d5d6b	15	68	2454399	71139	675	r-c0e2647f38	0 of 20 questions asked; 15 pairs kept, 0 rest on a judgment, 0 of them against it.	15	0
+arch2_idai-pactols	judge-on	2	inkling-2-mini-1m	finished	a-7403f3418f	19	65	2688708	87051	859	r-21b4c126c4	10 of 20 questions asked; 19 pairs kept, 0 rest on a judgment, 0 of them against it.	19	0
+arch2_idai-pactols	judge-on	3	inkling-2-mini-1m	finished	a-33c654a74b	13	70	2556863	50816	508	r-f4d6692882	0 of 20 questions asked; 13 pairs kept, 0 rest on a judgment, 0 of them against it.	13	0
+arch3_ironagedanube-pactols	judge-off	1	inkling-2-mini-1m	finished	a-1955b5420d	5	26	784278	44311	292	r-8dd242024f		5	0
+arch3_ironagedanube-pactols	judge-off	2	inkling-2-mini-1m	finished	a-afd41c16d8	5	53	2197453	84042	550	r-44f8d05da3		5	0
+arch3_ironagedanube-pactols	judge-off	3	inkling-2-mini-1m	finished	a-059436516a	5	11	266924	32736	209	r-fa6a71e024		5	0
+arch3_ironagedanube-pactols	judge-on	1	inkling-2-mini-1m	finished	a-66d719beeb	5	19	606421	53295	365	r-9fe9464f10	6 of 20 questions asked; 5 pairs kept, 1 rest on a judgment, 0 of them against it.	5	0
+arch3_ironagedanube-pactols	judge-on	2	inkling-2-mini-1m	finished	a-b67510ee61	5	28	1105045	70054	453	r-29d0b79974	0 of 20 questions asked; 5 pairs kept, 0 rest on a judgment, 0 of them against it.	5	0
+arch3_ironagedanube-pactols	judge-on	3	inkling-2-mini-1m	finished	a-2ac6bea74f	5	24	888770	47531	321	r-a8841374df	0 of 20 questions asked; 5 pairs kept, 0 rest on a judgment, 0 of them against it.	5	0
+arch4_pactols-parthenos	judge-off	1	inkling-2-mini-1m	finished	a-7acc42ba2b	12	35	1080863	69189	494	r-757a46d240		12	0
+arch4_pactols-parthenos	judge-off	2	inkling-2-mini-1m	finished	a-ecb79936b2	12	62	1566175	26510	219	r-e1bd6b491f		12	0
+arch4_pactols-parthenos	judge-off	3	inkling-2-mini-1m	finished	a-616db48ec6	11	102	4406126	44172	408	r-18c57d5199		11	0
+arch4_pactols-parthenos	judge-on	1	inkling-2-mini-1m	finished	a-a40d7c8905	11	62	2049133	45374	486	r-d258cd84aa	17 of 20 questions asked; 11 pairs kept, 6 rest on a judgment, 0 of them against it.	11	0
+arch4_pactols-parthenos	judge-on	2	inkling-2-mini-1m	finished	a-127b4d2505	11	63	2406077	52005	440	r-eeffa7410b	18 of 20 questions asked; 11 pairs kept, 6 rest on a judgment, 0 of them against it.	11	0
+arch4_pactols-parthenos	judge-on	3	inkling-2-mini-1m	finished	a-94788b1271	13	66	2376612	66428	477	r-c9542544e9	4 of 20 questions asked; 13 pairs kept, 4 rest on a judgment, 0 of them against it.	13	0
+cult1_idai-parthenos	judge-off	1	inkling-2-mini-1m	finished	a-7f502cf93f	50	66	2967467	72632	512	r-d49e9b40ba		50	0
+cult1_idai-parthenos	judge-off	2	inkling-2-mini-1m	finished	a-c820668ece	53	21	727462	182266	1120	r-b18aa7a377		53	0
+cult1_idai-parthenos	judge-off	3	inkling-2-mini-1m	finished	a-63440f1244	27	37	1290710	142797	880	r-bf3c289b6e		27	0
+cult1_idai-parthenos	judge-on	1	inkling-2-mini-1m	finished	a-eea7f57f5f	51	74	3829703	72760	494	r-5381aa77ba	0 of 20 questions asked; 51 pairs kept, 0 rest on a judgment, 0 of them against it.	51	0
+cult1_idai-parthenos	judge-on	2	inkling-2-mini-1m	finished	a-a564e4cf94	50	65	3075406	81328	531	r-789fb12592	0 of 20 questions asked; 50 pairs kept, 0 rest on a judgment, 0 of them against it.	50	0
+cult1_idai-parthenos	judge-on	3	inkling-2-mini-1m	finished	a-4762d44a87	55	26	1031359	125261	860	r-ababa98371	20 of 20 questions asked; 55 pairs kept, 19 rest on a judgment, 0 of them against it.	55	0
+cult2_oeai-parthenos	judge-off	1	inkling-2-mini-1m	finished	a-5f8117e719	40	46	2126460	84525	583	r-028c6c2742		40	0
+cult2_oeai-parthenos	judge-off	2	inkling-2-mini-1m	finished	a-020daeff49	34	65	2964229	71053	495	r-7364fe5aed		34	0
+cult2_oeai-parthenos	judge-off	3	inkling-2-mini-1m	finished	a-1363786f33	34	63	4174418	115749	795	r-da1b612a37		34	0
+cult2_oeai-parthenos	judge-on	1	inkling-2-mini-1m	finished	a-82db76a540	38	69	3258282	69008	493	r-b4f42b6b2c	5 of 20 questions asked; 38 pairs kept, 5 rest on a judgment, 0 of them against it.	38	0
+cult2_oeai-parthenos	judge-on	2	inkling-2-mini-1m	finished	a-01ca2dde90	36	102	7139635	110468	843	r-22999babce	9 of 20 questions asked; 36 pairs kept, 5 rest on a judgment, 0 of them against it.	36	0
+cult2_oeai-parthenos	judge-on	3	inkling-2-mini-1m	finished	a-c01b35c9be	40	26	1065417	92743	616	r-35d81708a1	16 of 20 questions asked; 40 pairs kept, 12 rest on a judgment, 0 of them against it.	40	0
+dhcs1_dha-unesco	judge-off	1	inkling-2-mini-1m	finished	a-f02d3887d8	9	102	3287657	37512	355	r-7f6126c465		9	0
+dhcs1_dha-unesco	judge-off	2	inkling-2-mini-1m	finished	a-3ac35029cd	11	72	2298235	50825	384	r-4f5e7356b7		11	0
+dhcs1_dha-unesco	judge-off	3	inkling-2-mini-1m	finished	a-949591be37	11	65	2228014	44516	369	r-6bff075bcc		11	0
+dhcs1_dha-unesco	judge-on	1	inkling-2-mini-1m	finished	a-75853d6264	10	65	1703965	32650	310	r-e95bffa782	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0
+dhcs1_dha-unesco	judge-on	2	inkling-2-mini-1m	finished	a-420286170c	10	63	2017003	51515	421	r-4ea6968cc3	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0
+dhcs1_dha-unesco	judge-on	3	inkling-2-mini-1m	finished	a-007c676cf8	9	64	2194484	42026	361	r-e6dbe13080	1 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+dhcs2_tadirah-unesco	judge-off	1	inkling-2-mini-1m	finished	a-3461dcad10	9	46	1617928	156752	1009	r-d1373f4db1		9	0
+dhcs2_tadirah-unesco	judge-off	2	inkling-2-mini-1m	finished	a-b8161a1357	10	65	2307568	78012	579	r-e3b42e030d		10	0
+dhcs2_tadirah-unesco	judge-off	3	inkling-2-mini-1m	finished	a-93d6fcb934	11	63	2426061	113409	762	r-a5ee6cc70c		11	0
+dhcs2_tadirah-unesco	judge-on	1	inkling-2-mini-1m	finished	a-14ee9da495	10	64	2889229	125488	940	r-4f3a9174f5	20 of 20 questions asked; 10 pairs kept, 10 rest on a judgment, 0 of them against it.	10	0
+dhcs2_tadirah-unesco	judge-on	2	inkling-2-mini-1m	finished	a-6678089560	7	68	1669798	79216	614	r-58024a96ff	12 of 20 questions asked; 7 pairs kept, 7 rest on a judgment, 0 of them against it.	7	0
+dhcs2_tadirah-unesco	judge-on	3	inkling-2-mini-1m	finished	a-1bbfe017a7	10	63	1986748	110808	748	r-b294c0f879	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0

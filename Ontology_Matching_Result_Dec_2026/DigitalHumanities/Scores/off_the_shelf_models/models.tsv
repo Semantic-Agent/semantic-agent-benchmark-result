@@ -1,0 +1,9 @@
+model	setting	runs	no_alignment	cases	precision	recall	f1	micro_precision	micro_recall	micro_f1
+claude-fable-5.2-medium	judge-off	24	0	8 of 8	0.8147	0.8149	0.8056	0.7574	0.8115	0.7835
+claude-fable-5.2-medium	judge-on	24	0	8 of 8	0.8057	0.8093	0.7995	0.7906	0.8016	0.7961
+claude-haiku-5.5-medium	judge-off	24	0	8 of 8	0.8594	0.6617	0.7314	0.7927	0.6905	0.7381
+claude-haiku-5.5-medium	judge-on	24	0	8 of 8	0.8739	0.6088	0.6952	0.8158	0.6151	0.7014
+claude-opus-5.5-medium	judge-off	24	0	8 of 8	0.8526	0.7781	0.804	0.8248	0.7659	0.7942
+claude-opus-5.5-medium	judge-on	24	0	8 of 8	0.8737	0.7478	0.799	0.8289	0.75	0.7875
+gpt-6-luna-medium	judge-off	24	0	8 of 8	0.8976	0.4702	0.5897	0.8865	0.496	0.6361
+gpt-6-luna-medium	judge-on	24	0	8 of 8	0.8392	0.4828	0.594	0.8303	0.5437	0.6571

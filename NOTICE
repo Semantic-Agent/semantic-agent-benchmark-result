@@ -1,0 +1,37 @@
+Semantic-Agent benchmark results, December 2026
+
+The results in this repository are under the Apache License 2.0 (LICENSE).
+
+DATA FROM OTHER ONTOLOGIES IS NOT COVERED BY THAT LICENCE
+
+Some files contain material from ontologies and vocabularies made by others: ontology files, class
+names, labels, definitions and concept addresses. This material is not ours to license. The Apache
+License does not cover it, and it stays under the licence of its own source, listed here. To reuse it,
+follow that licence.
+
+Function_Evaluation_Result_Dec_2026/
+
+- Pizza ontology 2.0.0: CC BY 3.0
+  In the sets named *-pizza-*. Its ontology files are changed as each task says.
+  https://protege.stanford.edu/ontologies/pizza/pizza.owl
+- CIDOC-CRM 7.1.3, by the CIDOC CRM Special Interest Group; its files by FORTH-ICS: CC BY 4.0
+  Labels and definitions quoted in the sets named *-crm-*. The definitions are without their examples,
+  and that of E99 Product Type is cut short.
+  https://www.cidoc-crm.org/versions-of-the-cidoc-crm
+  https://gitlab.isl.ics.forth.gr/cidoc-crm/cidoc_crm_rdf/blob/master/LICENSE
+
+Ontology_Matching_Result_Dec_2026/Anatomy/
+
+- Adult Mouse Anatomy (Mouse Genome Informatics): CC BY 4.0
+- NCI Thesaurus (National Cancer Institute): CC BY 4.0
+
+Ontology_Matching_Result_Dec_2026/DigitalHumanities/
+
+- DEFC, iDAI.world, Iron-Age-Danube, PARTHENOS, OeAI, DHA Taxonomy: CC BY 4.0
+- PACTOLS: ODbL 1.0 according to the DH-benchmark; its file says CC BY 4.0
+- UNESCO Thesaurus: CC BY-SA 3.0 IGO
+- TaDiRAH: CC0 1.0
+
+The creators of these vocabularies, with links to the sources and licences, are in
+Ontology_Matching_Result_Dec_2026/README.md, under "Credits". The same section credits the Ontology
+Alignment Evaluation Initiative (OAEI) and the makers of its benchmarks.

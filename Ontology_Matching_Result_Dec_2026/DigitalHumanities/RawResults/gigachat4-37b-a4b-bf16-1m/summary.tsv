@@ -1,0 +1,49 @@
+case	setting	repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	second_opinions	pairs_raw	pairs_turned
+arch1_defc-pactols	judge-off	1	gigachat4-37b-a4b-bf16-1m	finished	a-6f039e13bc	8	18	1096897	20330	156	r-f428353809		8	0
+arch1_defc-pactols	judge-off	2	gigachat4-37b-a4b-bf16-1m	finished	a-cc3c95b62d	6	24	1349773	29119	190	r-25aa9ce519		6	0
+arch1_defc-pactols	judge-off	3	gigachat4-37b-a4b-bf16-1m	finished	a-5e4cd63e84	7	7	226083	15393	102	r-9f37aae267		7	0
+arch1_defc-pactols	judge-on	1	gigachat4-37b-a4b-bf16-1m	finished	a-402d10e821	6	13	473023	29955	194	r-48b78e8541	0 of 20 questions asked; 6 pairs kept, 0 rest on a judgment, 0 of them against it.	6	0
+arch1_defc-pactols	judge-on	2	gigachat4-37b-a4b-bf16-1m	finished	a-d809bb9342	6	23	1044521	36114	242	r-9bf92c3d35	0 of 20 questions asked; 6 pairs kept, 0 rest on a judgment, 0 of them against it.	6	0
+arch1_defc-pactols	judge-on	3	gigachat4-37b-a4b-bf16-1m	finished	a-4df9d411af	6	16	558536	19510	147	r-3aaa77e636	0 of 20 questions asked; 6 pairs kept, 0 rest on a judgment, 0 of them against it.	6	0
+arch2_idai-pactols	judge-off	1	gigachat4-37b-a4b-bf16-1m	finished	a-9f040d7b14	8	14	1101949	58829	384	r-eec22f4e7c		8	0
+arch2_idai-pactols	judge-off	2	gigachat4-37b-a4b-bf16-1m	finished	a-6cc04ccc22	8	28	3194199	80747	653	r-32ad2176ac		8	0
+arch2_idai-pactols	judge-off	3	gigachat4-37b-a4b-bf16-1m	finished	a-816ecd1963	4	22	1304934	80976	601	r-0c467d5da6		4	0
+arch2_idai-pactols	judge-on	1	gigachat4-37b-a4b-bf16-1m	finished	a-370553000b	8	24	2448592	84111	603	r-a8c0606b51	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0
+arch2_idai-pactols	judge-on	2	gigachat4-37b-a4b-bf16-1m	finished	a-58d0c1607d	11	21	1327641	95663	763	r-3794994ff1	0 of 20 questions asked; 11 pairs kept, 0 rest on a judgment, 0 of them against it.	11	0
+arch2_idai-pactols	judge-on	3	gigachat4-37b-a4b-bf16-1m	finished	a-75eb13e2c7	12	31	2241467	84014	679	r-ed0135237d	0 of 20 questions asked; 12 pairs kept, 0 rest on a judgment, 0 of them against it.	12	0
+arch3_ironagedanube-pactols	judge-off	1	gigachat4-37b-a4b-bf16-1m	finished	a-d52246191f	2	8	206647	24491	140	r-4d1223b3e2		2	0
+arch3_ironagedanube-pactols	judge-off	2	gigachat4-37b-a4b-bf16-1m	finished	a-770956ab58	5	13	390935	22053	132	r-acc6c0311e		5	0
+arch3_ironagedanube-pactols	judge-off	3	gigachat4-37b-a4b-bf16-1m	finished	a-e7a42c5d07	4	8	183041	15916	94	r-f02cfe058c		4	0
+arch3_ironagedanube-pactols	judge-on	1	gigachat4-37b-a4b-bf16-1m	finished	a-9b71f60fd5	4	16	487201	38615	221	r-ce775fa6b4	0 of 20 questions asked; 4 pairs kept, 0 rest on a judgment, 0 of them against it.	4	0
+arch3_ironagedanube-pactols	judge-on	2	gigachat4-37b-a4b-bf16-1m	finished	a-28cceac981	5	13	412148	32900	190	r-0122be3828	2 of 20 questions asked; 5 pairs kept, 1 rest on a judgment, 0 of them against it.	5	0
+arch3_ironagedanube-pactols	judge-on	3	gigachat4-37b-a4b-bf16-1m	finished	a-03344a8ad7	4	9	261507	26828	157	r-1e29e4bca1	0 of 20 questions asked; 4 pairs kept, 0 rest on a judgment, 0 of them against it.	4	0
+arch4_pactols-parthenos	judge-off	1	gigachat4-37b-a4b-bf16-1m	finished	a-a58ff1ab15	8	13	434455	52620	307	r-8a38ccd60c		8	0
+arch4_pactols-parthenos	judge-off	2	gigachat4-37b-a4b-bf16-1m	finished	a-ba5c831ce9	9	18	1050786	52405	314	r-993a76d1ee		9	0
+arch4_pactols-parthenos	judge-off	3	gigachat4-37b-a4b-bf16-1m	finished	a-e2993ee6ca	9	18	1128456	85448	531	r-359b963a7d		9	0
+arch4_pactols-parthenos	judge-on	1	gigachat4-37b-a4b-bf16-1m	finished	a-ac80c66694	9	26	1106787	55581	363	r-2efa2e4d57	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+arch4_pactols-parthenos	judge-on	2	gigachat4-37b-a4b-bf16-1m	finished	a-5f1e173e0a	9	23	1208866	62440	373	r-5189116a33	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+arch4_pactols-parthenos	judge-on	3	gigachat4-37b-a4b-bf16-1m	finished	a-906e6a9833	8	21	821120	66508	393	r-e5ee2f9a66	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0
+cult1_idai-parthenos	judge-off	1	gigachat4-37b-a4b-bf16-1m	finished	a-2e1c89f97c	10	10	361490	29164	161	r-a65f3e467a		10	0
+cult1_idai-parthenos	judge-off	2	gigachat4-37b-a4b-bf16-1m	finished	a-efbe7d160c	11	12	405135	66860	351	r-21c522b273		11	0
+cult1_idai-parthenos	judge-off	3	gigachat4-37b-a4b-bf16-1m	finished	a-0042bafdf5	9	12	578433	49800	294	r-ac2eb97efa		9	0
+cult1_idai-parthenos	judge-on	1	gigachat4-37b-a4b-bf16-1m	finished	a-aa96019bb7	14	14	430453	64986	368	r-f7faa14fe3	3 of 20 questions asked; 14 pairs kept, 3 rest on a judgment, 0 of them against it.	14	0
+cult1_idai-parthenos	judge-on	2	gigachat4-37b-a4b-bf16-1m	finished	a-10e45b6ab1	9	14	608458	31636	179	r-5f4b4318e3	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+cult1_idai-parthenos	judge-on	3	gigachat4-37b-a4b-bf16-1m	finished	a-5bc309ec48	13	14	473432	57396	309	r-848be4ed91	0 of 20 questions asked; 13 pairs kept, 0 rest on a judgment, 0 of them against it.	13	0
+cult2_oeai-parthenos	judge-off	1	gigachat4-37b-a4b-bf16-1m	finished	a-e95c0302b8	20	18	856396	59551	345	r-b129a7cca6		20	0
+cult2_oeai-parthenos	judge-off	2	gigachat4-37b-a4b-bf16-1m	finished	a-3573781517	26	18	1188745	35091	213	r-040f97af91		26	0
+cult2_oeai-parthenos	judge-off	3	gigachat4-37b-a4b-bf16-1m	finished	a-999e37a7ae	26	15	895943	48829	284	r-e48afd2692		26	0
+cult2_oeai-parthenos	judge-on	1	gigachat4-37b-a4b-bf16-1m	finished	a-3600d23682	26	24	1396840	73288	438	r-adfe54cd20	0 of 20 questions asked; 26 pairs kept, 0 rest on a judgment, 0 of them against it.	26	0
+cult2_oeai-parthenos	judge-on	2	gigachat4-37b-a4b-bf16-1m	finished	a-04d50b9c95	25	14	677376	59083	327	r-29f04aba75	0 of 20 questions asked; 25 pairs kept, 0 rest on a judgment, 0 of them against it.	25	0
+cult2_oeai-parthenos	judge-on	3	gigachat4-37b-a4b-bf16-1m	finished	a-83ccbb4e52	23	22	1656308	45629	279	r-6a1dd9283b	0 of 20 questions asked; 23 pairs kept, 0 rest on a judgment, 0 of them against it.	23	0
+dhcs1_dha-unesco	judge-off	1	gigachat4-37b-a4b-bf16-1m	finished	a-afa3e2786a	6	39	2270559	81615	554	r-c17d26d093		6	0
+dhcs1_dha-unesco	judge-off	2	gigachat4-37b-a4b-bf16-1m	finished	a-030577f48b	6	28	937857	47168	312	r-3e8d8fb1ca		6	0
+dhcs1_dha-unesco	judge-off	3	gigachat4-37b-a4b-bf16-1m	finished	a-8a886ffe57	3	32	1391654	38942	292	r-e4bc8ad403		3	0
+dhcs1_dha-unesco	judge-on	1	gigachat4-37b-a4b-bf16-1m	finished	a-9664c0943d	3	37	1823575	67226	516	r-0d5b4eccbd	0 of 20 questions asked; 3 pairs kept, 0 rest on a judgment, 0 of them against it.	3	0
+dhcs1_dha-unesco	judge-on	2	gigachat4-37b-a4b-bf16-1m	finished	a-0d194fc573	6	41	1924925	72855	505	r-ac40c8fe11	0 of 20 questions asked; 6 pairs kept, 0 rest on a judgment, 0 of them against it.	6	0
+dhcs1_dha-unesco	judge-on	3	gigachat4-37b-a4b-bf16-1m	finished	a-9180195bf6	1	21	990766	29040	229	r-475921aa88	0 of 20 questions asked; 1 pair kept, 0 rest on a judgment, 0 of them against it.	1	0
+dhcs2_tadirah-unesco	judge-off	1	gigachat4-37b-a4b-bf16-1m	finished	a-a9c8edc36b	9	12	321712	19717	138	r-9bf4e4f567		9	0
+dhcs2_tadirah-unesco	judge-off	2	gigachat4-37b-a4b-bf16-1m	finished	a-4742cd8f4c	7	20	754232	42589	273	r-ac7a201d94		7	0
+dhcs2_tadirah-unesco	judge-off	3	gigachat4-37b-a4b-bf16-1m	finished	a-362fb0da9c	7	19	641731	32483	215	r-086815a3bd		7	0
+dhcs2_tadirah-unesco	judge-on	1	gigachat4-37b-a4b-bf16-1m	finished	a-7036d2aa0d	9	21	555772	46634	290	r-8d5ba9685c	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+dhcs2_tadirah-unesco	judge-on	2	gigachat4-37b-a4b-bf16-1m	finished	a-0a0164ef91	7	26	1114797	72474	490	r-2f209eca7e	10 of 20 questions asked; 7 pairs kept, 6 rest on a judgment, 0 of them against it.	7	0
+dhcs2_tadirah-unesco	judge-on	3	gigachat4-37b-a4b-bf16-1m	finished	a-a7e7d0eba3	8	16	536014	24560	162	r-092ca49504	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0

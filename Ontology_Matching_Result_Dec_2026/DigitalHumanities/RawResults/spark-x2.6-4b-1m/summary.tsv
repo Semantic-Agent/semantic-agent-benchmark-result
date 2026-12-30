@@ -1,0 +1,49 @@
+case	setting	repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	second_opinions	pairs_raw	pairs_turned
+arch1_defc-pactols	judge-off	1	spark-x2.6-4b-1m	finished	a-f72c412125	6	15	386408	42643	238	r-e89c4a9e5d		6	0
+arch1_defc-pactols	judge-off	2	spark-x2.6-4b-1m	finished	a-cac30233a6	6	11	323626	41552	226	r-956a414c76		6	0
+arch1_defc-pactols	judge-off	3	spark-x2.6-4b-1m	finished	a-80b590187b	6	8	187592	24352	132	r-c75347da12		6	0
+arch1_defc-pactols	judge-on	1	spark-x2.6-4b-1m	finished	a-1041c71786	8	17	453597	53971	340	r-a544750ef1	3 of 20 questions asked; 8 pairs kept, 3 rest on a judgment, 0 of them against it.	8	0
+arch1_defc-pactols	judge-on	2	spark-x2.6-4b-1m	finished	a-58f63ae9f3	7	15	381704	65630	349	r-cf248e2f15	0 of 20 questions asked; 7 pairs kept, 0 rest on a judgment, 0 of them against it.	7	0
+arch1_defc-pactols	judge-on	3	spark-x2.6-4b-1m	finished	a-72231632ca	8	17	410756	77415	438	r-9d42f31481	1 of 20 questions asked; 8 pairs kept, 1 rest on a judgment, 0 of them against it.	8	0
+arch2_idai-pactols	judge-off	1	spark-x2.6-4b-1m	finished	a-54c5091fea	10	51	2876133	249635	1696	r-cba28d5a31		10	0
+arch2_idai-pactols	judge-off	2	spark-x2.6-4b-1m	finished	a-1135f352af	7	51	2756270	283749	1831	r-fb6596cf89		7	0
+arch2_idai-pactols	judge-off	3	spark-x2.6-4b-1m	finished	a-f7660eb7ff	15	17	682593	191214	1135	r-a469cba2ad		15	0
+arch2_idai-pactols	judge-on	1	spark-x2.6-4b-1m	finished	a-061eb272ad	4	32	1489828	154525	1279	r-9ec3822fa1	13 of 20 questions asked; 4 pairs kept, 4 rest on a judgment, 0 of them against it.	4	0
+arch2_idai-pactols	judge-on	2	spark-x2.6-4b-1m	finished	a-4e6e692deb	9	50	4057049	238249	1647	r-35610cafae	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+arch2_idai-pactols	judge-on	3	spark-x2.6-4b-1m	finished	a-cc8ff50df3	7	28	1105747	212988	1443	r-d418fbf868	10 of 20 questions asked; 7 pairs kept, 4 rest on a judgment, 0 of them against it.	7	0
+arch3_ironagedanube-pactols	judge-off	1	spark-x2.6-4b-1m	finished	a-7b87807320	5	23	594093	61844	325	r-2352e14304		5	0
+arch3_ironagedanube-pactols	judge-off	2	spark-x2.6-4b-1m	finished	a-b2f5a2b8bf	5	9	155901	11771	63	r-b6e827162a		5	0
+arch3_ironagedanube-pactols	judge-off	3	spark-x2.6-4b-1m	finished	a-87c34841e6	5	16	384063	34267	180	r-739e5ef3c6		5	0
+arch3_ironagedanube-pactols	judge-on	1	spark-x2.6-4b-1m	finished	a-c5eb6fd1d6	5	12	237912	14780	83	r-19d83aa37d	0 of 20 questions asked; 5 pairs kept, 0 rest on a judgment, 0 of them against it.	5	0
+arch3_ironagedanube-pactols	judge-on	2	spark-x2.6-4b-1m	finished	a-dacc8bef0b	5	15	421077	53569	282	r-bd0210058c	0 of 20 questions asked; 5 pairs kept, 0 rest on a judgment, 0 of them against it.	5	0
+arch3_ironagedanube-pactols	judge-on	3	spark-x2.6-4b-1m	finished	a-f3a3341841	4	5	90202	19919	111	r-ea5c2675b2	2 of 20 questions asked; 4 pairs kept, 1 rest on a judgment, 0 of them against it.	4	0
+arch4_pactols-parthenos	judge-off	1	spark-x2.6-4b-1m	finished	a-7e1fc17228	9	27	534781	127426	679	r-c34b2fb9d3		9	0
+arch4_pactols-parthenos	judge-off	2	spark-x2.6-4b-1m	finished	a-945c1a5b1f	8	23	962702	233054	1289	r-2c478dee40		8	0
+arch4_pactols-parthenos	judge-off	3	spark-x2.6-4b-1m	finished	a-eb6c85c134	10	34	1427633	135565	795	r-712188ced5		10	0
+arch4_pactols-parthenos	judge-on	1	spark-x2.6-4b-1m	finished	a-a7c695f16f	9	20	419640	107879	587	r-f546d488d6	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+arch4_pactols-parthenos	judge-on	2	spark-x2.6-4b-1m	finished	a-dc48665240	9	12	234355	54564	289	r-2e1371ef1c	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+arch4_pactols-parthenos	judge-on	3	spark-x2.6-4b-1m	finished	a-1df4f0e94e	10	26	428311	140558	834	r-fd73fcd095	4 of 20 questions asked; 10 pairs kept, 4 rest on a judgment, 0 of them against it.	10	0
+cult1_idai-parthenos	judge-off	1	spark-x2.6-4b-1m	finished	a-45d28e177d	8	7	164371	24548	132	r-6a3ca88e37		8	0
+cult1_idai-parthenos	judge-off	2	spark-x2.6-4b-1m	finished	a-8b1c5382d9	9	12	369743	82861	441	r-1575ae34ad		9	0
+cult1_idai-parthenos	judge-off	3	spark-x2.6-4b-1m	finished	a-7a407459e3	8	9	234532	29571	161	r-2187befcb8		8	0
+cult1_idai-parthenos	judge-on	1	spark-x2.6-4b-1m	finished	a-aab71108d1	8	13	388884	69621	366	r-327d2c65b9	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0
+cult1_idai-parthenos	judge-on	2	spark-x2.6-4b-1m	finished	a-5b55438f2f	9	16	354782	48394	248	r-22ed653c1b	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0
+cult1_idai-parthenos	judge-on	3	spark-x2.6-4b-1m	finished	a-3d4ffbd6fd	8	10	209855	25529	738	r-8641732861	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0
+cult2_oeai-parthenos	judge-off	1	spark-x2.6-4b-1m	finished	a-8d162ec26a	22	14	720097	62758	373	r-6494347aa6		22	0
+cult2_oeai-parthenos	judge-off	2	spark-x2.6-4b-1m	finished	a-65db1a3c60	22	25	1394973	141569	855	r-1a46d65a4a		22	0
+cult2_oeai-parthenos	judge-off	3	spark-x2.6-4b-1m	finished	a-1f1122aea1	25	13	464471	48013	265	r-0bcd5ece7d		25	0
+cult2_oeai-parthenos	judge-on	1	spark-x2.6-4b-1m	finished	a-e3b3fdb2de	22	20	671568	58138	397	r-13963e8c35	4 of 20 questions asked; 22 pairs kept, 2 rest on a judgment, 0 of them against it.	22	0
+cult2_oeai-parthenos	judge-on	2	spark-x2.6-4b-1m	finished	a-d88bd60d25	25	15	579438	88446	495	r-9b7a97f4b1	0 of 20 questions asked; 25 pairs kept, 0 rest on a judgment, 0 of them against it.	25	0
+cult2_oeai-parthenos	judge-on	3	spark-x2.6-4b-1m	finished	a-c9932ae316	22	22	490008	109164	588	r-318c923e32	0 of 20 questions asked; 22 pairs kept, 0 rest on a judgment, 0 of them against it.	22	0
+dhcs1_dha-unesco	judge-off	1	spark-x2.6-4b-1m	finished	a-abf4b6feb2	3	31	1061699	153766	854	r-9caa74e118		3	0
+dhcs1_dha-unesco	judge-off	2	spark-x2.6-4b-1m	finished	a-64092b51ea	5	23	579835	77697	434	r-b67b3670c1		5	0
+dhcs1_dha-unesco	judge-off	3	spark-x2.6-4b-1m	finished	a-eff80da425	5	49	1900356	181252	1635	r-b276809c48		5	0
+dhcs1_dha-unesco	judge-on	1	spark-x2.6-4b-1m	finished	a-37e1f8b895	2	28	846805	85753	497	r-43b05c76af	0 of 20 questions asked; 2 pairs kept, 0 rest on a judgment, 0 of them against it.	2	0
+dhcs1_dha-unesco	judge-on	2	spark-x2.6-4b-1m	finished	a-f804b2fa55	5	30	1702785	139232	831	r-cf2426c8da	0 of 20 questions asked; 5 pairs kept, 0 rest on a judgment, 0 of them against it.	5	0
+dhcs1_dha-unesco	judge-on	3	spark-x2.6-4b-1m	finished	a-8cfa3c2a70	8	63	2384382	215579	1282	r-e724d5fb0f	10 of 20 questions asked; 8 pairs kept, 7 rest on a judgment, 0 of them against it.	8	0
+dhcs2_tadirah-unesco	judge-off	1	spark-x2.6-4b-1m	finished	a-fc20a401bf	2	24	876309	103687	578	r-1897d5f0e6		2	0
+dhcs2_tadirah-unesco	judge-off	2	spark-x2.6-4b-1m	finished	a-f3cc104b81	8	23	531605	114093	612	r-f1d7e31f40		8	0
+dhcs2_tadirah-unesco	judge-off	3	spark-x2.6-4b-1m	finished	a-90a1d34660	6	16	206924	38807	207	r-cdbcce3157		6	0
+dhcs2_tadirah-unesco	judge-on	1	spark-x2.6-4b-1m	finished	a-bf4d93366c	4	16	243770	26285	775	r-32ba8ad239	4 of 20 questions asked; 4 pairs kept, 4 rest on a judgment, 0 of them against it.	4	0
+dhcs2_tadirah-unesco	judge-on	2	spark-x2.6-4b-1m	finished	a-04304d32c3	7	15	230780	22887	344	r-f4b7db510b	8 of 20 questions asked; 7 pairs kept, 7 rest on a judgment, 0 of them against it.	7	0
+dhcs2_tadirah-unesco	judge-on	3	spark-x2.6-4b-1m	finished	a-0088a255b6	7	17	338055	76451	413	r-70f6fbfdd5	0 of 20 questions asked; 7 pairs kept, 0 rest on a judgment, 0 of them against it.	7	0

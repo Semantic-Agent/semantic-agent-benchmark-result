@@ -1,0 +1,49 @@
+case	setting	repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	second_opinions	pairs_raw	pairs_turned	tokens_cached	judging_tokens_in	judging_tokens_out
+arch1_defc-pactols	judge-off	1	gpt-6-luna-medium	finished	a-789583b430	4	9	207517	6036	74	r-c3d10be35c		4	0	168029		
+arch1_defc-pactols	judge-off	2	gpt-6-luna-medium	finished	a-303e32fe07	4	13	310522	6107	81	r-b67acd55a9		4	0	276450		
+arch1_defc-pactols	judge-off	3	gpt-6-luna-medium	finished	a-6059fea512	6	10	252034	5681	69	r-b8cfeba5ab		6	0	222485		
+arch1_defc-pactols	judge-on	1	gpt-6-luna-medium	finished	a-84d7c10efe	4	9	296714	5357	59	r-cb8535b37b	0 of 20 questions asked; 4 pairs kept, 0 rest on a judgment, 0 of them against it.	4	0	245780		
+arch1_defc-pactols	judge-on	2	gpt-6-luna-medium	finished	a-4b6e220395	5	9	242474	6208	84	r-9c3a0376a1	4 of 20 questions asked; 5 pairs kept, 1 rest on a judgment, 0 of them against it.	5	0	199247	3070	1318
+arch1_defc-pactols	judge-on	3	gpt-6-luna-medium	finished	a-8538582d16	4	7	167771	5402	56	r-b79a609dd7	0 of 20 questions asked; 4 pairs kept, 0 rest on a judgment, 0 of them against it.	4	0	135247		
+arch2_idai-pactols	judge-off	1	gpt-6-luna-medium	finished	a-85c40bf124	4	10	360675	8077	157	r-7f960134d5		4	0	309179		
+arch2_idai-pactols	judge-off	2	gpt-6-luna-medium	finished	a-7ddbf32471	8	9	472785	9857	151	r-8ef406256a		8	0	394111		
+arch2_idai-pactols	judge-off	3	gpt-6-luna-medium	finished	a-e3f4432455	8	11	348439	6468	177	r-542e037e00		8	0	302168		
+arch2_idai-pactols	judge-on	1	gpt-6-luna-medium	finished	a-bce540f2ef	5	16	699305	11265	272	r-479a5b8a47	7 of 20 questions asked; 5 pairs kept, 3 rest on a judgment, 0 of them against it.	5	0	638474	6026	1844
+arch2_idai-pactols	judge-on	2	gpt-6-luna-medium	finished	a-6bc4924d7b	7	12	341736	8703	176	r-d65134675e	5 of 20 questions asked; 7 pairs kept, 2 rest on a judgment, 0 of them against it.	7	0	305112	4218	1584
+arch2_idai-pactols	judge-on	3	gpt-6-luna-medium	finished	a-802ede64ec	10	19	803868	18188	291	r-fc4c1b1b38	1 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0	742657	1219	373
+arch3_ironagedanube-pactols	judge-off	1	gpt-6-luna-medium	finished	a-672bfc0404	3	7	124788	4488	59	r-37ce24a16f		3	0	102861		
+arch3_ironagedanube-pactols	judge-off	2	gpt-6-luna-medium	finished	a-c48e832344	5	7	120108	3256	50	r-4bc30f14a4		5	0	99805		
+arch3_ironagedanube-pactols	judge-off	3	gpt-6-luna-medium	finished	a-ebc8e1f899	5	8	151158	4173	50	r-52db137cfe		5	0	132146		
+arch3_ironagedanube-pactols	judge-on	1	gpt-6-luna-medium	finished	a-fef9b8ca16	2	7	146794	3629	48	r-8132e6aa1a	3 of 20 questions asked; 2 pairs kept, 1 rest on a judgment, 0 of them against it.	2	0	122348	2136	1050
+arch3_ironagedanube-pactols	judge-on	2	gpt-6-luna-medium	finished	a-fa38e90bf8	4	6	101281	2718	28	r-a65c9ee146	0 of 20 questions asked; 4 pairs kept, 0 rest on a judgment, 0 of them against it.	4	0	84776		
+arch3_ironagedanube-pactols	judge-on	3	gpt-6-luna-medium	finished	a-2b9ee4a08f	3	7	125926	2458	27	r-64acb81bfe	0 of 20 questions asked; 3 pairs kept, 0 rest on a judgment, 0 of them against it.	3	0	105476		
+arch4_pactols-parthenos	judge-off	1	gpt-6-luna-medium	finished	a-85f98f57ed	8	9	137286	3901	58	r-f4b784eb97		8	0	115324		
+arch4_pactols-parthenos	judge-off	2	gpt-6-luna-medium	finished	a-06a210bb2d	7	8	98406	2422	43	r-79caa921c1		7	0	80214		
+arch4_pactols-parthenos	judge-off	3	gpt-6-luna-medium	finished	a-902d6740b6	6	7	110731	3181	41	r-634839b801		6	0	91227		
+arch4_pactols-parthenos	judge-on	1	gpt-6-luna-medium	finished	a-4f58eafcc2	9	10	220784	7519	88	r-35831729be	3 of 20 questions asked; 9 pairs kept, 1 rest on a judgment, 0 of them against it.	9	0	193373	2104	735
+arch4_pactols-parthenos	judge-on	2	gpt-6-luna-medium	finished	a-e03c3d06aa	7	11	226483	5626	85	r-964bbb5245	6 of 20 questions asked; 7 pairs kept, 4 rest on a judgment, 0 of them against it.	7	0	203168	3985	1286
+arch4_pactols-parthenos	judge-on	3	gpt-6-luna-medium	finished	a-91a8265e33	8	7	118434	3314	41	r-3659b7ff77	0 of 20 questions asked; 8 pairs kept, 0 rest on a judgment, 0 of them against it.	8	0	98362		
+cult1_idai-parthenos	judge-off	1	gpt-6-luna-medium	finished	a-49bd5cbfae	41	15	432049	11793	121	r-f99940c2a2		41	0	386764		
+cult1_idai-parthenos	judge-off	2	gpt-6-luna-medium	finished	a-44ead6874a	15	8	115462	4890	70	r-ad1b1994d0		15	0	98769		
+cult1_idai-parthenos	judge-off	3	gpt-6-luna-medium	finished	a-a51fb00fd3	41	10	223150	12055	113	r-56a8947cc2		41	0	189771		
+cult1_idai-parthenos	judge-on	1	gpt-6-luna-medium	finished	a-bf79b7c4ba	29	14	403115	10339	94	r-a9638606d3	1 of 20 questions asked; 29 pairs kept, 1 rest on a judgment, 0 of them against it.	29	0	365110	657	192
+cult1_idai-parthenos	judge-on	2	gpt-6-luna-medium	finished	a-cd968d4bbe	53	11	334887	17663	167	r-527e0e9f4a	20 of 20 questions asked; 53 pairs kept, 17 rest on a judgment, 0 of them against it.	53	0	288929	13312	3001
+cult1_idai-parthenos	judge-on	3	gpt-6-luna-medium	finished	a-579c380571	50	17	592585	23274	210	r-641f488e9f	8 of 20 questions asked; 50 pairs kept, 7 rest on a judgment, 0 of them against it.	50	0	541455	5490	1544
+cult2_oeai-parthenos	judge-off	1	gpt-6-luna-medium	finished	a-c94f8da4b3	34	11	280940	8282	96	r-635dcdb94b		34	0	246539		
+cult2_oeai-parthenos	judge-off	2	gpt-6-luna-medium	finished	a-4d708fdc0f	35	14	430182	8510	102	r-9e5d0b86c5		35	0	387385		
+cult2_oeai-parthenos	judge-off	3	gpt-6-luna-medium	finished	a-c9e37030f2	28	12	383725	8241	107	r-b9b7a14a3d		28	0	337653		
+cult2_oeai-parthenos	judge-on	1	gpt-6-luna-medium	finished	a-541d9e5f80	32	12	326223	8720	95	r-41a11a94e0	6 of 20 questions asked; 32 pairs kept, 3 rest on a judgment, 0 of them against it.	32	0	290594	3642	884
+cult2_oeai-parthenos	judge-on	2	gpt-6-luna-medium	finished	a-612305a69a	34	13	369589	11380	118	r-6efd84d92f	8 of 20 questions asked; 34 pairs kept, 8 rest on a judgment, 0 of them against it.	34	0	324050	4936	1048
+cult2_oeai-parthenos	judge-on	3	gpt-6-luna-medium	finished	a-2d1fda7d79	34	13	414884	12717	159	r-3ccfd0098b	4 of 20 questions asked; 34 pairs kept, 3 rest on a judgment, 0 of them against it.	34	0	369571	2549	764
+dhcs1_dha-unesco	judge-off	1	gpt-6-luna-medium	finished	a-eca60a4d08	4	8	161457	3690	59	r-4c127016cb		4	0	134372		
+dhcs1_dha-unesco	judge-off	2	gpt-6-luna-medium	finished	a-7b5cc7dee9	4	9	178003	4486	81	r-602f958dfc		4	0	153923		
+dhcs1_dha-unesco	judge-off	3	gpt-6-luna-medium	finished	a-64954db9c9	4	8	135394	4307	65	r-a3fa0da82f		4	0	117250		
+dhcs1_dha-unesco	judge-on	1	gpt-6-luna-medium	finished	a-83dfe03fd8	5	14	325747	7003	101	r-36c967b2dd	7 of 20 questions asked; 5 pairs kept, 4 rest on a judgment, 0 of them against it.	5	0	292893	4329	754
+dhcs1_dha-unesco	judge-on	2	gpt-6-luna-medium	finished	a-fdfe259ed7	7	10	277376	4508	64	r-6f974a27ab	0 of 20 questions asked; 7 pairs kept, 0 rest on a judgment, 0 of them against it.	7	0	244759		
+dhcs1_dha-unesco	judge-on	3	gpt-6-luna-medium	finished	a-3f2aa39d9a	7	12	287867	5910	88	r-8be88076c9	3 of 20 questions asked; 7 pairs kept, 2 rest on a judgment, 0 of them against it.	7	0	258951	1840	422
+dhcs2_tadirah-unesco	judge-off	1	gpt-6-luna-medium	finished	a-721e916af7	3	11	162722	4522	77	r-abc7509a03		3	0	143738		
+dhcs2_tadirah-unesco	judge-off	2	gpt-6-luna-medium	finished	a-258a1f6f91	2	7	85318	4162	55	r-046f5444b9		2	0	72465		
+dhcs2_tadirah-unesco	judge-off	3	gpt-6-luna-medium	finished	a-040355c81c	3	7	81933	2431	38	r-3b77758f2d		3	0	71696		
+dhcs2_tadirah-unesco	judge-on	1	gpt-6-luna-medium	finished	a-1406623a60	3	11	159294	4151	53	r-40d1bfc2c0	0 of 20 questions asked; 3 pairs kept, 0 rest on a judgment, 0 of them against it.	3	0	142508		
+dhcs2_tadirah-unesco	judge-on	2	gpt-6-luna-medium	finished	a-29a9d56d6b	3	8	103222	3184	72	r-e04c1d1858	8 of 20 questions asked; 3 pairs kept, 2 rest on a judgment, 0 of them against it.	3	0	92140	5404	2437
+dhcs2_tadirah-unesco	judge-on	3	gpt-6-luna-medium	finished	a-2267e5c10b	5	11	170093	4329	59	r-d89ade9a2e	2 of 20 questions asked; 5 pairs kept, 2 rest on a judgment, 0 of them against it.	5	0	152957	1334	186

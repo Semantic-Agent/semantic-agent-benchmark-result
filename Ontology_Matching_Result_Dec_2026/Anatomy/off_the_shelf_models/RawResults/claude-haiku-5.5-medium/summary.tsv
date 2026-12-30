@@ -1,0 +1,2 @@
+repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	judging_requests	pairs_not_sure	second_opinions	pairs_raw	pairs_turned	tokens_cached	judging_tokens_in	judging_tokens_out
+1	claude-haiku-5.5-medium	finished	a-7b8d9b5376	1467	14	510971	10281	2224	r-04cb30cec5	351	31	10 of 20 questions asked; 1467 pairs kept, 534 rest on a judgment, 0 of them against it.	1467	0	320468	2008489	515815

@@ -1,0 +1,2 @@
+repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	judging_requests	pairs_not_sure	second_opinions	pairs_raw	pairs_turned	tokens_cached	judging_tokens_in	judging_tokens_out
+1	gpt-5.5-medium	finished	a-6b4dacfa93	1465	40	916410	8497	6573	r-9ab33a811a	304	8	0 of 20 questions asked; 1465 pairs kept, 511 rest on a judgment, 0 of them against it.	1465	0	838144	1018391	503771

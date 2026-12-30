@@ -1,0 +1,49 @@
+case	setting	repeat	model	outcome	alignment	pairs	steps	tokens_in	tokens_out	seconds	run	second_opinions	pairs_raw	pairs_turned	tokens_cached	judging_tokens_in	judging_tokens_out
+arch1_defc-pactols	judge-off	1	claude-fable-5.2-medium	finished	a-19978cdebe	9	4	82741	5984	62	r-bb32c2e00b		9	0	54182		
+arch1_defc-pactols	judge-off	2	claude-fable-5.2-medium	finished	a-b9d244a5f4	8	5	106961	5830	62	r-c5ce2cbc7c		8	0	77908		
+arch1_defc-pactols	judge-off	3	claude-fable-5.2-medium	finished	a-7c8d7b87d3	10	6	135946	5849	64	r-556e27b121		10	0	106795		
+arch1_defc-pactols	judge-on	1	claude-fable-5.2-medium	finished	a-81c64b62b1	10	5	104859	4929	53	r-b48fbcc60e	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0	77895		
+arch1_defc-pactols	judge-on	2	claude-fable-5.2-medium	finished	a-383e38453a	12	5	106628	5467	58	r-ddf5aa384d	0 of 20 questions asked; 12 pairs kept, 0 rest on a judgment, 0 of them against it.	12	0	79052		
+arch1_defc-pactols	judge-on	3	claude-fable-5.2-medium	finished	a-9f865ac6bc	10	4	79938	4476	55	r-7b59eaa5af	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0	53850		
+arch2_idai-pactols	judge-off	1	claude-fable-5.2-medium	finished	a-9caac6d707	26	7	241915	15108	258	r-994e23e8f7		26	0	185534		
+arch2_idai-pactols	judge-off	2	claude-fable-5.2-medium	finished	a-5d30e361da	25	8	298795	16345	273	r-67e36ec218		25	0	241612		
+arch2_idai-pactols	judge-off	3	claude-fable-5.2-medium	finished	a-63fa88eced	22	8	264904	16230	296	r-cb9fb061a9		22	0	208386		
+arch2_idai-pactols	judge-on	1	claude-fable-5.2-medium	finished	a-754fb57cec	24	7	236215	14068	234	r-8b8639acca	0 of 20 questions asked; 24 pairs kept, 0 rest on a judgment, 0 of them against it.	24	0	182730		
+arch2_idai-pactols	judge-on	2	claude-fable-5.2-medium	finished	a-eefa10d482	20	7	247035	14511	285	r-d62612dd7d	10 of 20 questions asked; 20 pairs kept, 0 rest on a judgment, 0 of them against it.	20	0	192728	15523	4559
+arch2_idai-pactols	judge-on	3	claude-fable-5.2-medium	finished	a-e40d4a541b	23	8	291649	15186	260	r-731f6c6867	0 of 20 questions asked; 23 pairs kept, 0 rest on a judgment, 0 of them against it.	23	0	232927		
+arch3_ironagedanube-pactols	judge-off	1	claude-fable-5.2-medium	finished	a-138ab4a66e	5	4	89553	5075	49	r-8d1f0753c7		5	0	60013		
+arch3_ironagedanube-pactols	judge-off	2	claude-fable-5.2-medium	finished	a-277dfc0cbe	6	4	75901	4268	43	r-8e32513c0f		6	0	51689		
+arch3_ironagedanube-pactols	judge-off	3	claude-fable-5.2-medium	finished	a-5279e6a5a0	6	4	75918	4460	45	r-6b44f464ba		6	0	51583		
+arch3_ironagedanube-pactols	judge-on	1	claude-fable-5.2-medium	finished	a-8db20ee83b	6	4	81088	4373	45	r-ae7e8431a6	0 of 20 questions asked; 6 pairs kept, 0 rest on a judgment, 0 of them against it.	6	0	55099		
+arch3_ironagedanube-pactols	judge-on	2	claude-fable-5.2-medium	finished	a-40a2c4f112	7	4	80665	4459	46	r-8a98dffab1	0 of 20 questions asked; 7 pairs kept, 0 rest on a judgment, 0 of them against it.	7	0	54830		
+arch3_ironagedanube-pactols	judge-on	3	claude-fable-5.2-medium	finished	a-06ed0ca4e5	6	4	78816	4115	43	r-d467472e67	0 of 20 questions asked; 6 pairs kept, 0 rest on a judgment, 0 of them against it.	6	0	53908		
+arch4_pactols-parthenos	judge-off	1	claude-fable-5.2-medium	finished	a-0845c5445a	12	5	121957	5703	65	r-8c63a80013		12	0	89304		
+arch4_pactols-parthenos	judge-off	2	claude-fable-5.2-medium	finished	a-9ed694de3a	10	5	128216	6374	71	r-1129fafc9f		10	0	93694		
+arch4_pactols-parthenos	judge-off	3	claude-fable-5.2-medium	finished	a-24f906b0f2	12	5	123070	5972	69	r-c9a2121463		12	0	89991		
+arch4_pactols-parthenos	judge-on	1	claude-fable-5.2-medium	finished	a-57c72284ae	11	5	122673	5500	65	r-66b65634ac	0 of 20 questions asked; 11 pairs kept, 0 rest on a judgment, 0 of them against it.	11	0	90754		
+arch4_pactols-parthenos	judge-on	2	claude-fable-5.2-medium	finished	a-ca3d9d1e38	11	4	88539	3811	48	r-d5f20da7a9	0 of 20 questions asked; 11 pairs kept, 0 rest on a judgment, 0 of them against it.	11	0	60146		
+arch4_pactols-parthenos	judge-on	3	claude-fable-5.2-medium	finished	a-467292bd23	10	5	125580	5846	67	r-e6df03fc94	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0	92053		
+cult1_idai-parthenos	judge-off	1	claude-fable-5.2-medium	finished	a-511bf1f879	58	6	183011	10347	91	r-140fd499fe		58	0	138318		
+cult1_idai-parthenos	judge-off	2	claude-fable-5.2-medium	finished	a-326cb2d05c	68	6	156311	8708	75	r-e090556584		68	0	116587		
+cult1_idai-parthenos	judge-off	3	claude-fable-5.2-medium	finished	a-1f8fe96d5b	73	4	76157	7555	63	r-f87d3461c1		73	0	49751		
+cult1_idai-parthenos	judge-on	1	claude-fable-5.2-medium	finished	a-f4fda42dea	56	5	142721	8241	76	r-17f89c51c3	0 of 20 questions asked; 56 pairs kept, 0 rest on a judgment, 0 of them against it.	56	0	100010		
+cult1_idai-parthenos	judge-on	2	claude-fable-5.2-medium	finished	a-b7a70863c8	58	4	79746	7140	64	r-80d2785b0a	0 of 20 questions asked; 58 pairs kept, 0 rest on a judgment, 0 of them against it.	58	0	52946		
+cult1_idai-parthenos	judge-on	3	claude-fable-5.2-medium	finished	a-ab8a9b79bd	70	5	112259	9254	82	r-0c18e5cb2c	0 of 20 questions asked; 70 pairs kept, 0 rest on a judgment, 0 of them against it.	70	0	80032		
+cult2_oeai-parthenos	judge-off	1	claude-fable-5.2-medium	finished	a-b2f574141c	52	4	71883	6103	57	r-ad1ea5fc9c		52	0	47755		
+cult2_oeai-parthenos	judge-off	2	claude-fable-5.2-medium	finished	a-8a610b673d	41	4	70462	5086	48	r-be4a32ae5d		41	0	47431		
+cult2_oeai-parthenos	judge-off	3	claude-fable-5.2-medium	finished	a-6f1b6a06b7	37	4	69722	4498	45	r-5af64d04ce		37	0	47424		
+cult2_oeai-parthenos	judge-on	1	claude-fable-5.2-medium	finished	a-8aecfede40	36	4	73498	4867	43	r-099f33c8dd	0 of 20 questions asked; 36 pairs kept, 0 rest on a judgment, 0 of them against it.	36	0	49910		
+cult2_oeai-parthenos	judge-on	2	claude-fable-5.2-medium	finished	a-c584385908	38	4	74821	5470	48	r-bde92a4d48	0 of 20 questions asked; 38 pairs kept, 0 rest on a judgment, 0 of them against it.	38	0	50487		
+cult2_oeai-parthenos	judge-on	3	claude-fable-5.2-medium	finished	a-d1c09ed1c1	40	4	73811	5154	47	r-c17bd72ab9	0 of 20 questions asked; 40 pairs kept, 0 rest on a judgment, 0 of them against it.	40	0	50020		
+dhcs1_dha-unesco	judge-off	1	claude-fable-5.2-medium	finished	a-21d04a6330	10	5	124833	4959	57	r-62447284e0		10	0	93137		
+dhcs1_dha-unesco	judge-off	2	claude-fable-5.2-medium	finished	a-c73c96f122	9	6	144151	6728	83	r-7565b6451d		9	0	111185		
+dhcs1_dha-unesco	judge-off	3	claude-fable-5.2-medium	finished	a-5d0605f17e	9	6	146159	5642	64	r-9eaf40c647		9	0	113601		
+dhcs1_dha-unesco	judge-on	1	claude-fable-5.2-medium	finished	a-44e6b03b7b	10	5	132302	5412	60	r-722c30e391	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0	98983		
+dhcs1_dha-unesco	judge-on	2	claude-fable-5.2-medium	finished	a-c0451016a7	10	5	130605	5231	55	r-82fbb60a51	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0	97510		
+dhcs1_dha-unesco	judge-on	3	claude-fable-5.2-medium	finished	a-a83c75005b	9	4	95474	3634	41	r-442c9ca008	0 of 20 questions asked; 9 pairs kept, 0 rest on a judgment, 0 of them against it.	9	0	65554		
+dhcs2_tadirah-unesco	judge-off	1	claude-fable-5.2-medium	finished	a-a64e8dcd43	10	6	176534	8635	93	r-8ffa61ce4a		10	0	137470		
+dhcs2_tadirah-unesco	judge-off	2	claude-fable-5.2-medium	finished	a-33dc91f5ee	11	6	167776	7446	78	r-5b4ef65e16		11	0	131472		
+dhcs2_tadirah-unesco	judge-off	3	claude-fable-5.2-medium	finished	a-82c994de6e	11	5	128613	5613	58	r-c93505446b		11	0	95566		
+dhcs2_tadirah-unesco	judge-on	1	claude-fable-5.2-medium	finished	a-40d166b093	12	5	132619	5763	62	r-b743d178c6	0 of 20 questions asked; 12 pairs kept, 0 rest on a judgment, 0 of them against it.	12	0	98309		
+dhcs2_tadirah-unesco	judge-on	2	claude-fable-5.2-medium	finished	a-0cf737e783	12	5	136561	6394	72	r-7ed10a8c01	0 of 20 questions asked; 12 pairs kept, 0 rest on a judgment, 0 of them against it.	12	0	100876		
+dhcs2_tadirah-unesco	judge-on	3	claude-fable-5.2-medium	finished	a-87504995ff	10	6	171717	7048	80	r-b05f68fdfc	0 of 20 questions asked; 10 pairs kept, 0 rest on a judgment, 0 of them against it.	10	0	134796		

@@ -1,0 +1,257 @@
+model	case	setting	repeat	outcome	pairs	scored	tp	fp	fn	precision	recall	f1	notes
+claude-fable-5.2-medium	arch1_defc-pactols	judge-off	1	finished	9	9	8	1	2	0.8889	0.8	0.8421	
+claude-fable-5.2-medium	arch1_defc-pactols	judge-off	2	finished	8	8	8	0	2	1	0.8	0.8889	
+claude-fable-5.2-medium	arch1_defc-pactols	judge-off	3	finished	10	10	8	2	2	0.8	0.8	0.8	
+claude-fable-5.2-medium	arch1_defc-pactols	judge-off	mean	3 finished	9	9	8	1	2	0.8963	0.8	0.8437	mean of 3 runs; F1 sd 0.0445
+claude-fable-5.2-medium	arch1_defc-pactols	judge-on	1	finished	10	10	8	2	2	0.8	0.8	0.8	
+claude-fable-5.2-medium	arch1_defc-pactols	judge-on	2	finished	12	12	8	4	2	0.6667	0.8	0.7273	
+claude-fable-5.2-medium	arch1_defc-pactols	judge-on	3	finished	10	10	8	2	2	0.8	0.8	0.8	
+claude-fable-5.2-medium	arch1_defc-pactols	judge-on	mean	3 finished	10.6667	10.6667	8	2.6667	2	0.7556	0.8	0.7758	mean of 3 runs; F1 sd 0.0420
+claude-fable-5.2-medium	arch2_idai-pactols	judge-off	1	finished	26	26	14	12	3	0.5385	0.8235	0.6512	
+claude-fable-5.2-medium	arch2_idai-pactols	judge-off	2	finished	25	25	13	12	4	0.52	0.7647	0.619	
+claude-fable-5.2-medium	arch2_idai-pactols	judge-off	3	finished	22	22	13	9	4	0.5909	0.7647	0.6667	
+claude-fable-5.2-medium	arch2_idai-pactols	judge-off	mean	3 finished	24.3333	24.3333	13.3333	11	3.6667	0.5498	0.7843	0.6456	mean of 3 runs; F1 sd 0.0243
+claude-fable-5.2-medium	arch2_idai-pactols	judge-on	1	finished	24	24	13	11	4	0.5417	0.7647	0.6341	
+claude-fable-5.2-medium	arch2_idai-pactols	judge-on	2	finished	20	20	12	8	5	0.6	0.7059	0.6486	
+claude-fable-5.2-medium	arch2_idai-pactols	judge-on	3	finished	23	23	13	10	4	0.5652	0.7647	0.65	
+claude-fable-5.2-medium	arch2_idai-pactols	judge-on	mean	3 finished	22.3333	22.3333	12.6667	9.6667	4.3333	0.569	0.7451	0.6443	mean of 3 runs; F1 sd 0.0088
+claude-fable-5.2-medium	arch3_ironagedanube-pactols	judge-off	1	finished	5	5	5	0	0	1	1	1	
+claude-fable-5.2-medium	arch3_ironagedanube-pactols	judge-off	2	finished	6	6	5	1	0	0.8333	1	0.9091	
+claude-fable-5.2-medium	arch3_ironagedanube-pactols	judge-off	3	finished	6	6	5	1	0	0.8333	1	0.9091	
+claude-fable-5.2-medium	arch3_ironagedanube-pactols	judge-off	mean	3 finished	5.6667	5.6667	5	0.6667	0	0.8889	1	0.9394	mean of 3 runs; F1 sd 0.0525
+claude-fable-5.2-medium	arch3_ironagedanube-pactols	judge-on	1	finished	6	6	5	1	0	0.8333	1	0.9091	
+claude-fable-5.2-medium	arch3_ironagedanube-pactols	judge-on	2	finished	7	7	5	2	0	0.7143	1	0.8333	
+claude-fable-5.2-medium	arch3_ironagedanube-pactols	judge-on	3	finished	6	6	5	1	0	0.8333	1	0.9091	
+claude-fable-5.2-medium	arch3_ironagedanube-pactols	judge-on	mean	3 finished	6.3333	6.3333	5	1.3333	0	0.7937	1	0.8838	mean of 3 runs; F1 sd 0.0437
+claude-fable-5.2-medium	arch4_pactols-parthenos	judge-off	1	finished	12	12	11	1	1	0.9167	0.9167	0.9167	
+claude-fable-5.2-medium	arch4_pactols-parthenos	judge-off	2	finished	10	10	10	0	2	1	0.8333	0.9091	
+claude-fable-5.2-medium	arch4_pactols-parthenos	judge-off	3	finished	12	12	11	1	1	0.9167	0.9167	0.9167	
+claude-fable-5.2-medium	arch4_pactols-parthenos	judge-off	mean	3 finished	11.3333	11.3333	10.6667	0.6667	1.3333	0.9444	0.8889	0.9141	mean of 3 runs; F1 sd 0.0044
+claude-fable-5.2-medium	arch4_pactols-parthenos	judge-on	1	finished	11	11	10	1	2	0.9091	0.8333	0.8696	
+claude-fable-5.2-medium	arch4_pactols-parthenos	judge-on	2	finished	11	11	10	1	2	0.9091	0.8333	0.8696	
+claude-fable-5.2-medium	arch4_pactols-parthenos	judge-on	3	finished	10	10	10	0	2	1	0.8333	0.9091	
+claude-fable-5.2-medium	arch4_pactols-parthenos	judge-on	mean	3 finished	10.6667	10.6667	10	0.6667	2	0.9394	0.8333	0.8827	mean of 3 runs; F1 sd 0.0228
+claude-fable-5.2-medium	cult1_idai-parthenos	judge-off	1	finished	58	58	42	16	10	0.7241	0.8077	0.7636	
+claude-fable-5.2-medium	cult1_idai-parthenos	judge-off	2	finished	68	68	44	24	8	0.6471	0.8462	0.7333	
+claude-fable-5.2-medium	cult1_idai-parthenos	judge-off	3	finished	73	73	47	26	5	0.6438	0.9038	0.752	
+claude-fable-5.2-medium	cult1_idai-parthenos	judge-off	mean	3 finished	66.3333	66.3333	44.3333	22	7.6667	0.6717	0.8526	0.7497	mean of 3 runs; F1 sd 0.0153
+claude-fable-5.2-medium	cult1_idai-parthenos	judge-on	1	finished	56	56	42	14	10	0.75	0.8077	0.7778	
+claude-fable-5.2-medium	cult1_idai-parthenos	judge-on	2	finished	58	58	43	15	9	0.7414	0.8269	0.7818	
+claude-fable-5.2-medium	cult1_idai-parthenos	judge-on	3	finished	70	70	47	23	5	0.6714	0.9038	0.7705	
+claude-fable-5.2-medium	cult1_idai-parthenos	judge-on	mean	3 finished	61.3333	61.3333	44	17.3333	8	0.7209	0.8462	0.7767	mean of 3 runs; F1 sd 0.0057
+claude-fable-5.2-medium	cult2_oeai-parthenos	judge-off	1	finished	52	52	42	10	5	0.8077	0.8936	0.8485	
+claude-fable-5.2-medium	cult2_oeai-parthenos	judge-off	2	finished	41	41	36	5	11	0.878	0.766	0.8182	
+claude-fable-5.2-medium	cult2_oeai-parthenos	judge-off	3	finished	37	37	37	0	10	1	0.7872	0.881	
+claude-fable-5.2-medium	cult2_oeai-parthenos	judge-off	mean	3 finished	43.3333	43.3333	38.3333	5	8.6667	0.8952	0.8156	0.8492	mean of 3 runs; F1 sd 0.0314
+claude-fable-5.2-medium	cult2_oeai-parthenos	judge-on	1	finished	36	36	35	1	12	0.9722	0.7447	0.8434	
+claude-fable-5.2-medium	cult2_oeai-parthenos	judge-on	2	finished	38	38	37	1	10	0.9737	0.7872	0.8706	
+claude-fable-5.2-medium	cult2_oeai-parthenos	judge-on	3	finished	40	40	40	0	7	1	0.8511	0.9195	
+claude-fable-5.2-medium	cult2_oeai-parthenos	judge-on	mean	3 finished	38	38	37.3333	0.6667	9.6667	0.982	0.7943	0.8778	mean of 3 runs; F1 sd 0.0386
+claude-fable-5.2-medium	dhcs1_dha-unesco	judge-off	1	finished	10	10	8	2	2	0.8	0.8	0.8	
+claude-fable-5.2-medium	dhcs1_dha-unesco	judge-off	2	finished	9	9	8	1	2	0.8889	0.8	0.8421	
+claude-fable-5.2-medium	dhcs1_dha-unesco	judge-off	3	finished	9	9	8	1	2	0.8889	0.8	0.8421	
+claude-fable-5.2-medium	dhcs1_dha-unesco	judge-off	mean	3 finished	9.3333	9.3333	8	1.3333	2	0.8593	0.8	0.8281	mean of 3 runs; F1 sd 0.0243
+claude-fable-5.2-medium	dhcs1_dha-unesco	judge-on	1	finished	10	10	8	2	2	0.8	0.8	0.8	
+claude-fable-5.2-medium	dhcs1_dha-unesco	judge-on	2	finished	10	10	9	1	1	0.9	0.9	0.9	
+claude-fable-5.2-medium	dhcs1_dha-unesco	judge-on	3	finished	9	9	8	1	2	0.8889	0.8	0.8421	
+claude-fable-5.2-medium	dhcs1_dha-unesco	judge-on	mean	3 finished	9.6667	9.6667	8.3333	1.3333	1.6667	0.863	0.8333	0.8474	mean of 3 runs; F1 sd 0.0502
+claude-fable-5.2-medium	dhcs2_tadirah-unesco	judge-off	1	finished	10	10	8	2	7	0.8	0.5333	0.64	
+claude-fable-5.2-medium	dhcs2_tadirah-unesco	judge-off	2	finished	11	11	9	2	6	0.8182	0.6	0.6923	
+claude-fable-5.2-medium	dhcs2_tadirah-unesco	judge-off	3	finished	11	11	9	2	6	0.8182	0.6	0.6923	
+claude-fable-5.2-medium	dhcs2_tadirah-unesco	judge-off	mean	3 finished	10.6667	10.6667	8.6667	2	6.3333	0.8121	0.5778	0.6749	mean of 3 runs; F1 sd 0.0302
+claude-fable-5.2-medium	dhcs2_tadirah-unesco	judge-on	1	finished	12	12	10	2	5	0.8333	0.6667	0.7407	
+claude-fable-5.2-medium	dhcs2_tadirah-unesco	judge-on	2	finished	12	12	10	2	5	0.8333	0.6667	0.7407	
+claude-fable-5.2-medium	dhcs2_tadirah-unesco	judge-on	3	finished	10	10	8	2	7	0.8	0.5333	0.64	
+claude-fable-5.2-medium	dhcs2_tadirah-unesco	judge-on	mean	3 finished	11.3333	11.3333	9.3333	2	5.6667	0.8222	0.6222	0.7072	mean of 3 runs; F1 sd 0.0582
+claude-haiku-5.5-medium	arch1_defc-pactols	judge-off	1	finished	9	9	7	2	3	0.7778	0.7	0.7368	
+claude-haiku-5.5-medium	arch1_defc-pactols	judge-off	2	finished	9	9	7	2	3	0.7778	0.7	0.7368	
+claude-haiku-5.5-medium	arch1_defc-pactols	judge-off	3	finished	5	5	5	0	5	1	0.5	0.6667	
+claude-haiku-5.5-medium	arch1_defc-pactols	judge-off	mean	3 finished	7.6667	7.6667	6.3333	1.3333	3.6667	0.8519	0.6333	0.7135	mean of 3 runs; F1 sd 0.0405
+claude-haiku-5.5-medium	arch1_defc-pactols	judge-on	1	finished	7	7	7	0	3	1	0.7	0.8235	
+claude-haiku-5.5-medium	arch1_defc-pactols	judge-on	2	finished	5	5	5	0	5	1	0.5	0.6667	
+claude-haiku-5.5-medium	arch1_defc-pactols	judge-on	3	finished	7	7	7	0	3	1	0.7	0.8235	
+claude-haiku-5.5-medium	arch1_defc-pactols	judge-on	mean	3 finished	6.3333	6.3333	6.3333	0	3.6667	1	0.6333	0.7712	mean of 3 runs; F1 sd 0.0906
+claude-haiku-5.5-medium	arch2_idai-pactols	judge-off	1	finished	16	16	5	11	12	0.3125	0.2941	0.303	
+claude-haiku-5.5-medium	arch2_idai-pactols	judge-off	2	finished	23	23	11	12	6	0.4783	0.6471	0.55	
+claude-haiku-5.5-medium	arch2_idai-pactols	judge-off	3	finished	26	26	13	13	4	0.5	0.7647	0.6047	
+claude-haiku-5.5-medium	arch2_idai-pactols	judge-off	mean	3 finished	21.6667	21.6667	9.6667	12	7.3333	0.4303	0.5686	0.4859	mean of 3 runs; F1 sd 0.1607
+claude-haiku-5.5-medium	arch2_idai-pactols	judge-on	1	finished	12	12	5	7	12	0.4167	0.2941	0.3448	
+claude-haiku-5.5-medium	arch2_idai-pactols	judge-on	2	finished	20	20	10	10	7	0.5	0.5882	0.5405	
+claude-haiku-5.5-medium	arch2_idai-pactols	judge-on	3	finished	23	23	12	11	5	0.5217	0.7059	0.6	
+claude-haiku-5.5-medium	arch2_idai-pactols	judge-on	mean	3 finished	18.3333	18.3333	9	9.3333	8	0.4795	0.5294	0.4951	mean of 3 runs; F1 sd 0.1335
+claude-haiku-5.5-medium	arch3_ironagedanube-pactols	judge-off	1	finished	4	4	4	0	1	1	0.8	0.8889	
+claude-haiku-5.5-medium	arch3_ironagedanube-pactols	judge-off	2	finished	4	4	4	0	1	1	0.8	0.8889	
+claude-haiku-5.5-medium	arch3_ironagedanube-pactols	judge-off	3	finished	5	5	4	1	1	0.8	0.8	0.8	
+claude-haiku-5.5-medium	arch3_ironagedanube-pactols	judge-off	mean	3 finished	4.3333	4.3333	4	0.3333	1	0.9333	0.8	0.8593	mean of 3 runs; F1 sd 0.0513
+claude-haiku-5.5-medium	arch3_ironagedanube-pactols	judge-on	1	finished	6	6	5	1	0	0.8333	1	0.9091	
+claude-haiku-5.5-medium	arch3_ironagedanube-pactols	judge-on	2	finished	2	2	2	0	3	1	0.4	0.5714	
+claude-haiku-5.5-medium	arch3_ironagedanube-pactols	judge-on	3	finished	4	4	3	1	2	0.75	0.6	0.6667	
+claude-haiku-5.5-medium	arch3_ironagedanube-pactols	judge-on	mean	3 finished	4	4	3.3333	0.6667	1.6667	0.8611	0.6667	0.7157	mean of 3 runs; F1 sd 0.1741
+claude-haiku-5.5-medium	arch4_pactols-parthenos	judge-off	1	finished	8	8	8	0	4	1	0.6667	0.8	
+claude-haiku-5.5-medium	arch4_pactols-parthenos	judge-off	2	finished	7	7	7	0	5	1	0.5833	0.7368	
+claude-haiku-5.5-medium	arch4_pactols-parthenos	judge-off	3	finished	9	9	9	0	3	1	0.75	0.8571	
+claude-haiku-5.5-medium	arch4_pactols-parthenos	judge-off	mean	3 finished	8	8	8	0	4	1	0.6667	0.798	mean of 3 runs; F1 sd 0.0602
+claude-haiku-5.5-medium	arch4_pactols-parthenos	judge-on	1	finished	9	9	9	0	3	1	0.75	0.8571	
+claude-haiku-5.5-medium	arch4_pactols-parthenos	judge-on	2	finished	9	9	9	0	3	1	0.75	0.8571	
+claude-haiku-5.5-medium	arch4_pactols-parthenos	judge-on	3	finished	9	9	9	0	3	1	0.75	0.8571	
+claude-haiku-5.5-medium	arch4_pactols-parthenos	judge-on	mean	3 finished	9	9	9	0	3	1	0.75	0.8571	mean of 3 runs; F1 sd 0.0000
+claude-haiku-5.5-medium	cult1_idai-parthenos	judge-off	1	finished	56	56	41	15	11	0.7321	0.7885	0.7593	
+claude-haiku-5.5-medium	cult1_idai-parthenos	judge-off	2	finished	56	56	37	19	15	0.6607	0.7115	0.6852	
+claude-haiku-5.5-medium	cult1_idai-parthenos	judge-off	3	finished	52	52	37	15	15	0.7115	0.7115	0.7115	
+claude-haiku-5.5-medium	cult1_idai-parthenos	judge-off	mean	3 finished	54.6667	54.6667	38.3333	16.3333	13.6667	0.7015	0.7372	0.7187	mean of 3 runs; F1 sd 0.0375
+claude-haiku-5.5-medium	cult1_idai-parthenos	judge-on	1	finished	36	36	26	10	26	0.7222	0.5	0.5909	
+claude-haiku-5.5-medium	cult1_idai-parthenos	judge-on	2	finished	52	52	39	13	13	0.75	0.75	0.75	
+claude-haiku-5.5-medium	cult1_idai-parthenos	judge-on	3	finished	53	53	39	14	13	0.7358	0.75	0.7429	
+claude-haiku-5.5-medium	cult1_idai-parthenos	judge-on	mean	3 finished	47	47	34.6667	12.3333	17.3333	0.736	0.6667	0.6946	mean of 3 runs; F1 sd 0.0899
+claude-haiku-5.5-medium	cult2_oeai-parthenos	judge-off	1	finished	36	36	36	0	11	1	0.766	0.8675	
+claude-haiku-5.5-medium	cult2_oeai-parthenos	judge-off	2	finished	36	36	36	0	11	1	0.766	0.8675	
+claude-haiku-5.5-medium	cult2_oeai-parthenos	judge-off	3	finished	36	36	36	0	11	1	0.766	0.8675	
+claude-haiku-5.5-medium	cult2_oeai-parthenos	judge-off	mean	3 finished	36	36	36	0	11	1	0.766	0.8675	mean of 3 runs; F1 sd 0.0000
+claude-haiku-5.5-medium	cult2_oeai-parthenos	judge-on	1	finished	28	28	28	0	19	1	0.5957	0.7467	
+claude-haiku-5.5-medium	cult2_oeai-parthenos	judge-on	2	finished	30	30	29	1	18	0.9667	0.617	0.7532	
+claude-haiku-5.5-medium	cult2_oeai-parthenos	judge-on	3	finished	31	31	31	0	16	1	0.6596	0.7949	
+claude-haiku-5.5-medium	cult2_oeai-parthenos	judge-on	mean	3 finished	29.6667	29.6667	29.3333	0.3333	17.6667	0.9889	0.6241	0.7649	mean of 3 runs; F1 sd 0.0261
+claude-haiku-5.5-medium	dhcs1_dha-unesco	judge-off	1	finished	8	8	7	1	3	0.875	0.7	0.7778	
+claude-haiku-5.5-medium	dhcs1_dha-unesco	judge-off	2	finished	5	5	5	0	5	1	0.5	0.6667	
+claude-haiku-5.5-medium	dhcs1_dha-unesco	judge-off	3	finished	7	7	7	0	3	1	0.7	0.8235	
+claude-haiku-5.5-medium	dhcs1_dha-unesco	judge-off	mean	3 finished	6.6667	6.6667	6.3333	0.3333	3.6667	0.9583	0.6333	0.756	mean of 3 runs; F1 sd 0.0807
+claude-haiku-5.5-medium	dhcs1_dha-unesco	judge-on	1	finished	6	6	6	0	4	1	0.6	0.75	
+claude-haiku-5.5-medium	dhcs1_dha-unesco	judge-on	2	finished	7	7	7	0	3	1	0.7	0.8235	
+claude-haiku-5.5-medium	dhcs1_dha-unesco	judge-on	3	finished	9	9	7	2	3	0.7778	0.7	0.7368	
+claude-haiku-5.5-medium	dhcs1_dha-unesco	judge-on	mean	3 finished	7.3333	7.3333	6.6667	0.6667	3.3333	0.9259	0.6667	0.7701	mean of 3 runs; F1 sd 0.0467
+claude-haiku-5.5-medium	dhcs2_tadirah-unesco	judge-off	1	finished	6	6	6	0	9	1	0.4	0.5714	
+claude-haiku-5.5-medium	dhcs2_tadirah-unesco	judge-off	2	finished	9	9	9	0	6	1	0.6	0.75	
+claude-haiku-5.5-medium	dhcs2_tadirah-unesco	judge-off	3	finished	7	7	7	0	8	1	0.4667	0.6364	
+claude-haiku-5.5-medium	dhcs2_tadirah-unesco	judge-off	mean	3 finished	7.3333	7.3333	7.3333	0	7.6667	1	0.4889	0.6526	mean of 3 runs; F1 sd 0.0904
+claude-haiku-5.5-medium	dhcs2_tadirah-unesco	judge-on	1	finished	4	4	4	0	11	1	0.2667	0.4211	
+claude-haiku-5.5-medium	dhcs2_tadirah-unesco	judge-on	2	finished	4	4	4	0	11	1	0.2667	0.4211	
+claude-haiku-5.5-medium	dhcs2_tadirah-unesco	judge-on	3	finished	7	7	7	0	8	1	0.4667	0.6364	
+claude-haiku-5.5-medium	dhcs2_tadirah-unesco	judge-on	mean	3 finished	5	5	5	0	10	1	0.3333	0.4928	mean of 3 runs; F1 sd 0.1243
+claude-opus-5.5-medium	arch1_defc-pactols	judge-off	1	finished	9	9	8	1	2	0.8889	0.8	0.8421	
+claude-opus-5.5-medium	arch1_defc-pactols	judge-off	2	finished	8	8	8	0	2	1	0.8	0.8889	
+claude-opus-5.5-medium	arch1_defc-pactols	judge-off	3	finished	7	7	7	0	3	1	0.7	0.8235	
+claude-opus-5.5-medium	arch1_defc-pactols	judge-off	mean	3 finished	8	8	7.6667	0.3333	2.3333	0.963	0.7667	0.8515	mean of 3 runs; F1 sd 0.0337
+claude-opus-5.5-medium	arch1_defc-pactols	judge-on	1	finished	8	8	8	0	2	1	0.8	0.8889	
+claude-opus-5.5-medium	arch1_defc-pactols	judge-on	2	finished	8	8	8	0	2	1	0.8	0.8889	
+claude-opus-5.5-medium	arch1_defc-pactols	judge-on	3	finished	9	9	8	1	2	0.8889	0.8	0.8421	
+claude-opus-5.5-medium	arch1_defc-pactols	judge-on	mean	3 finished	8.3333	8.3333	8	0.3333	2	0.963	0.8	0.8733	mean of 3 runs; F1 sd 0.0270
+claude-opus-5.5-medium	arch2_idai-pactols	judge-off	1	finished	18	18	12	6	5	0.6667	0.7059	0.6857	
+claude-opus-5.5-medium	arch2_idai-pactols	judge-off	2	finished	23	23	13	10	4	0.5652	0.7647	0.65	
+claude-opus-5.5-medium	arch2_idai-pactols	judge-off	3	finished	19	19	12	7	5	0.6316	0.7059	0.6667	
+claude-opus-5.5-medium	arch2_idai-pactols	judge-off	mean	3 finished	20	20	12.3333	7.6667	4.6667	0.6212	0.7255	0.6675	mean of 3 runs; F1 sd 0.0179
+claude-opus-5.5-medium	arch2_idai-pactols	judge-on	1	finished	21	21	13	8	4	0.619	0.7647	0.6842	
+claude-opus-5.5-medium	arch2_idai-pactols	judge-on	2	finished	21	21	12	9	5	0.5714	0.7059	0.6316	
+claude-opus-5.5-medium	arch2_idai-pactols	judge-on	3	finished	20	20	12	8	5	0.6	0.7059	0.6486	
+claude-opus-5.5-medium	arch2_idai-pactols	judge-on	mean	3 finished	20.6667	20.6667	12.3333	8.3333	4.6667	0.5968	0.7255	0.6548	mean of 3 runs; F1 sd 0.0269
+claude-opus-5.5-medium	arch3_ironagedanube-pactols	judge-off	1	finished	7	7	5	2	0	0.7143	1	0.8333	
+claude-opus-5.5-medium	arch3_ironagedanube-pactols	judge-off	2	finished	6	6	5	1	0	0.8333	1	0.9091	
+claude-opus-5.5-medium	arch3_ironagedanube-pactols	judge-off	3	finished	6	6	5	1	0	0.8333	1	0.9091	
+claude-opus-5.5-medium	arch3_ironagedanube-pactols	judge-off	mean	3 finished	6.3333	6.3333	5	1.3333	0	0.7937	1	0.8838	mean of 3 runs; F1 sd 0.0437
+claude-opus-5.5-medium	arch3_ironagedanube-pactols	judge-on	1	finished	5	5	5	0	0	1	1	1	
+claude-opus-5.5-medium	arch3_ironagedanube-pactols	judge-on	2	finished	4	4	4	0	1	1	0.8	0.8889	
+claude-opus-5.5-medium	arch3_ironagedanube-pactols	judge-on	3	finished	4	4	4	0	1	1	0.8	0.8889	
+claude-opus-5.5-medium	arch3_ironagedanube-pactols	judge-on	mean	3 finished	4.3333	4.3333	4.3333	0	0.6667	1	0.8667	0.9259	mean of 3 runs; F1 sd 0.0642
+claude-opus-5.5-medium	arch4_pactols-parthenos	judge-off	1	finished	9	9	9	0	3	1	0.75	0.8571	
+claude-opus-5.5-medium	arch4_pactols-parthenos	judge-off	2	finished	11	11	10	1	2	0.9091	0.8333	0.8696	
+claude-opus-5.5-medium	arch4_pactols-parthenos	judge-off	3	finished	8	8	8	0	4	1	0.6667	0.8	
+claude-opus-5.5-medium	arch4_pactols-parthenos	judge-off	mean	3 finished	9.3333	9.3333	9	0.3333	3	0.9697	0.75	0.8422	mean of 3 runs; F1 sd 0.0371
+claude-opus-5.5-medium	arch4_pactols-parthenos	judge-on	1	finished	11	11	10	1	2	0.9091	0.8333	0.8696	
+claude-opus-5.5-medium	arch4_pactols-parthenos	judge-on	2	finished	10	10	9	1	3	0.9	0.75	0.8182	
+claude-opus-5.5-medium	arch4_pactols-parthenos	judge-on	3	finished	9	9	8	1	4	0.8889	0.6667	0.7619	
+claude-opus-5.5-medium	arch4_pactols-parthenos	judge-on	mean	3 finished	10	10	9	1	3	0.8993	0.75	0.8166	mean of 3 runs; F1 sd 0.0538
+claude-opus-5.5-medium	cult1_idai-parthenos	judge-off	1	finished	58	58	43	15	9	0.7414	0.8269	0.7818	
+claude-opus-5.5-medium	cult1_idai-parthenos	judge-off	2	finished	56	56	41	15	11	0.7321	0.7885	0.7593	
+claude-opus-5.5-medium	cult1_idai-parthenos	judge-off	3	finished	56	56	41	15	11	0.7321	0.7885	0.7593	
+claude-opus-5.5-medium	cult1_idai-parthenos	judge-off	mean	3 finished	56.6667	56.6667	41.6667	15	10.3333	0.7352	0.8013	0.7668	mean of 3 runs; F1 sd 0.0130
+claude-opus-5.5-medium	cult1_idai-parthenos	judge-on	1	finished	55	55	42	13	10	0.7636	0.8077	0.785	
+claude-opus-5.5-medium	cult1_idai-parthenos	judge-on	2	finished	57	57	41	16	11	0.7193	0.7885	0.7523	
+claude-opus-5.5-medium	cult1_idai-parthenos	judge-on	3	finished	54	54	40	14	12	0.7407	0.7692	0.7547	
+claude-opus-5.5-medium	cult1_idai-parthenos	judge-on	mean	3 finished	55.3333	55.3333	41	14.3333	11	0.7412	0.7885	0.764	mean of 3 runs; F1 sd 0.0183
+claude-opus-5.5-medium	cult2_oeai-parthenos	judge-off	1	finished	36	36	36	0	11	1	0.766	0.8675	
+claude-opus-5.5-medium	cult2_oeai-parthenos	judge-off	2	finished	35	35	35	0	12	1	0.7447	0.8537	
+claude-opus-5.5-medium	cult2_oeai-parthenos	judge-off	3	finished	36	36	36	0	11	1	0.766	0.8675	
+claude-opus-5.5-medium	cult2_oeai-parthenos	judge-off	mean	3 finished	35.6667	35.6667	35.6667	0	11.3333	1	0.7589	0.8629	mean of 3 runs; F1 sd 0.0080
+claude-opus-5.5-medium	cult2_oeai-parthenos	judge-on	1	finished	38	38	38	0	9	1	0.8085	0.8941	
+claude-opus-5.5-medium	cult2_oeai-parthenos	judge-on	2	finished	33	33	33	0	14	1	0.7021	0.825	
+claude-opus-5.5-medium	cult2_oeai-parthenos	judge-on	3	finished	35	35	35	0	12	1	0.7447	0.8537	
+claude-opus-5.5-medium	cult2_oeai-parthenos	judge-on	mean	3 finished	35.3333	35.3333	35.3333	0	11.6667	1	0.7518	0.8576	mean of 3 runs; F1 sd 0.0347
+claude-opus-5.5-medium	dhcs1_dha-unesco	judge-off	1	finished	9	9	8	1	2	0.8889	0.8	0.8421	
+claude-opus-5.5-medium	dhcs1_dha-unesco	judge-off	2	finished	10	10	9	1	1	0.9	0.9	0.9	
+claude-opus-5.5-medium	dhcs1_dha-unesco	judge-off	3	finished	8	8	7	1	3	0.875	0.7	0.7778	
+claude-opus-5.5-medium	dhcs1_dha-unesco	judge-off	mean	3 finished	9	9	8	1	2	0.888	0.8	0.84	mean of 3 runs; F1 sd 0.0611
+claude-opus-5.5-medium	dhcs1_dha-unesco	judge-on	1	finished	9	9	8	1	2	0.8889	0.8	0.8421	
+claude-opus-5.5-medium	dhcs1_dha-unesco	judge-on	2	finished	7	7	6	1	4	0.8571	0.6	0.7059	
+claude-opus-5.5-medium	dhcs1_dha-unesco	judge-on	3	finished	7	7	7	0	3	1	0.7	0.8235	
+claude-opus-5.5-medium	dhcs1_dha-unesco	judge-on	mean	3 finished	7.6667	7.6667	7	0.6667	3	0.9153	0.7	0.7905	mean of 3 runs; F1 sd 0.0739
+claude-opus-5.5-medium	dhcs2_tadirah-unesco	judge-off	1	finished	10	10	9	1	6	0.9	0.6	0.72	
+claude-opus-5.5-medium	dhcs2_tadirah-unesco	judge-off	2	finished	12	12	10	2	5	0.8333	0.6667	0.7407	
+claude-opus-5.5-medium	dhcs2_tadirah-unesco	judge-off	3	finished	11	11	9	2	6	0.8182	0.6	0.6923	
+claude-opus-5.5-medium	dhcs2_tadirah-unesco	judge-off	mean	3 finished	11	11	9.3333	1.6667	5.6667	0.8505	0.6222	0.7177	mean of 3 runs; F1 sd 0.0243
+claude-opus-5.5-medium	dhcs2_tadirah-unesco	judge-on	1	finished	9	9	8	1	7	0.8889	0.5333	0.6667	
+claude-opus-5.5-medium	dhcs2_tadirah-unesco	judge-on	2	finished	12	12	10	2	5	0.8333	0.6667	0.7407	
+claude-opus-5.5-medium	dhcs2_tadirah-unesco	judge-on	3	finished	10	10	9	1	6	0.9	0.6	0.72	
+claude-opus-5.5-medium	dhcs2_tadirah-unesco	judge-on	mean	3 finished	10.3333	10.3333	9	1.3333	6	0.8741	0.6	0.7091	mean of 3 runs; F1 sd 0.0382
+gpt-6-luna-medium	arch1_defc-pactols	judge-off	1	finished	4	4	4	0	6	1	0.4	0.5714	
+gpt-6-luna-medium	arch1_defc-pactols	judge-off	2	finished	4	4	4	0	6	1	0.4	0.5714	
+gpt-6-luna-medium	arch1_defc-pactols	judge-off	3	finished	6	6	6	0	4	1	0.6	0.75	
+gpt-6-luna-medium	arch1_defc-pactols	judge-off	mean	3 finished	4.6667	4.6667	4.6667	0	5.3333	1	0.4667	0.631	mean of 3 runs; F1 sd 0.1031
+gpt-6-luna-medium	arch1_defc-pactols	judge-on	1	finished	4	4	4	0	6	1	0.4	0.5714	
+gpt-6-luna-medium	arch1_defc-pactols	judge-on	2	finished	5	5	5	0	5	1	0.5	0.6667	
+gpt-6-luna-medium	arch1_defc-pactols	judge-on	3	finished	4	4	4	0	6	1	0.4	0.5714	
+gpt-6-luna-medium	arch1_defc-pactols	judge-on	mean	3 finished	4.3333	4.3333	4.3333	0	5.6667	1	0.4333	0.6032	mean of 3 runs; F1 sd 0.0550
+gpt-6-luna-medium	arch2_idai-pactols	judge-off	1	finished	4	4	3	1	14	0.75	0.1765	0.2857	
+gpt-6-luna-medium	arch2_idai-pactols	judge-off	2	finished	8	8	5	3	12	0.625	0.2941	0.4	
+gpt-6-luna-medium	arch2_idai-pactols	judge-off	3	finished	8	8	5	3	12	0.625	0.2941	0.4	
+gpt-6-luna-medium	arch2_idai-pactols	judge-off	mean	3 finished	6.6667	6.6667	4.3333	2.3333	12.6667	0.6667	0.2549	0.3619	mean of 3 runs; F1 sd 0.0660
+gpt-6-luna-medium	arch2_idai-pactols	judge-on	1	finished	5	5	3	2	14	0.6	0.1765	0.2727	
+gpt-6-luna-medium	arch2_idai-pactols	judge-on	2	finished	7	7	5	2	12	0.7143	0.2941	0.4167	
+gpt-6-luna-medium	arch2_idai-pactols	judge-on	3	finished	10	10	6	4	11	0.6	0.3529	0.4444	
+gpt-6-luna-medium	arch2_idai-pactols	judge-on	mean	3 finished	7.3333	7.3333	4.6667	2.6667	12.3333	0.6381	0.2745	0.3779	mean of 3 runs; F1 sd 0.0922
+gpt-6-luna-medium	arch3_ironagedanube-pactols	judge-off	1	finished	3	3	2	1	3	0.6667	0.4	0.5	1 not between concepts
+gpt-6-luna-medium	arch3_ironagedanube-pactols	judge-off	2	finished	5	5	4	1	1	0.8	0.8	0.8	1 not between concepts
+gpt-6-luna-medium	arch3_ironagedanube-pactols	judge-off	3	finished	5	5	5	0	0	1	1	1	
+gpt-6-luna-medium	arch3_ironagedanube-pactols	judge-off	mean	3 finished	4.3333	4.3333	3.6667	0.6667	1.3333	0.8222	0.7333	0.7667	mean of 3 runs; F1 sd 0.2517
+gpt-6-luna-medium	arch3_ironagedanube-pactols	judge-on	1	finished	2	2	1	1	4	0.5	0.2	0.2857	1 not between concepts
+gpt-6-luna-medium	arch3_ironagedanube-pactols	judge-on	2	finished	4	4	3	1	2	0.75	0.6	0.6667	1 not between concepts
+gpt-6-luna-medium	arch3_ironagedanube-pactols	judge-on	3	finished	3	3	3	0	2	1	0.6	0.75	
+gpt-6-luna-medium	arch3_ironagedanube-pactols	judge-on	mean	3 finished	3	3	2.3333	0.6667	2.6667	0.75	0.4667	0.5675	mean of 3 runs; F1 sd 0.2475
+gpt-6-luna-medium	arch4_pactols-parthenos	judge-off	1	finished	8	8	8	0	4	1	0.6667	0.8	
+gpt-6-luna-medium	arch4_pactols-parthenos	judge-off	2	finished	7	7	7	0	5	1	0.5833	0.7368	
+gpt-6-luna-medium	arch4_pactols-parthenos	judge-off	3	finished	6	6	6	0	6	1	0.5	0.6667	
+gpt-6-luna-medium	arch4_pactols-parthenos	judge-off	mean	3 finished	7	7	7	0	5	1	0.5833	0.7345	mean of 3 runs; F1 sd 0.0667
+gpt-6-luna-medium	arch4_pactols-parthenos	judge-on	1	finished	9	9	9	0	3	1	0.75	0.8571	
+gpt-6-luna-medium	arch4_pactols-parthenos	judge-on	2	finished	7	7	7	0	5	1	0.5833	0.7368	
+gpt-6-luna-medium	arch4_pactols-parthenos	judge-on	3	finished	8	8	8	0	4	1	0.6667	0.8	
+gpt-6-luna-medium	arch4_pactols-parthenos	judge-on	mean	3 finished	8	8	8	0	4	1	0.6667	0.798	mean of 3 runs; F1 sd 0.0602
+gpt-6-luna-medium	cult1_idai-parthenos	judge-off	1	finished	41	41	31	10	21	0.7561	0.5962	0.6667	
+gpt-6-luna-medium	cult1_idai-parthenos	judge-off	2	finished	15	15	14	1	38	0.9333	0.2692	0.4179	
+gpt-6-luna-medium	cult1_idai-parthenos	judge-off	3	finished	41	41	31	10	21	0.7561	0.5962	0.6667	
+gpt-6-luna-medium	cult1_idai-parthenos	judge-off	mean	3 finished	32.3333	32.3333	25.3333	7	26.6667	0.8152	0.4872	0.5837	mean of 3 runs; F1 sd 0.1436
+gpt-6-luna-medium	cult1_idai-parthenos	judge-on	1	finished	29	29	20	9	32	0.6897	0.3846	0.4938	
+gpt-6-luna-medium	cult1_idai-parthenos	judge-on	2	finished	53	53	39	14	13	0.7358	0.75	0.7429	1 not between concepts
+gpt-6-luna-medium	cult1_idai-parthenos	judge-on	3	finished	50	50	39	11	13	0.78	0.75	0.7647	
+gpt-6-luna-medium	cult1_idai-parthenos	judge-on	mean	3 finished	44	44	32.6667	11.3333	19.3333	0.7352	0.6282	0.6671	mean of 3 runs; F1 sd 0.1505
+gpt-6-luna-medium	cult2_oeai-parthenos	judge-off	1	finished	34	34	34	0	13	1	0.7234	0.8395	
+gpt-6-luna-medium	cult2_oeai-parthenos	judge-off	2	finished	35	35	35	0	12	1	0.7447	0.8537	
+gpt-6-luna-medium	cult2_oeai-parthenos	judge-off	3	finished	28	28	27	1	20	0.9643	0.5745	0.72	1 not between concepts
+gpt-6-luna-medium	cult2_oeai-parthenos	judge-off	mean	3 finished	32.3333	32.3333	32	0.3333	15	0.9881	0.6809	0.8044	mean of 3 runs; F1 sd 0.0734
+gpt-6-luna-medium	cult2_oeai-parthenos	judge-on	1	finished	32	32	30	2	17	0.9375	0.6383	0.7595	1 not between concepts
+gpt-6-luna-medium	cult2_oeai-parthenos	judge-on	2	finished	34	34	31	3	16	0.9118	0.6596	0.7654	
+gpt-6-luna-medium	cult2_oeai-parthenos	judge-on	3	finished	34	34	32	2	15	0.9412	0.6809	0.7901	1 not between concepts
+gpt-6-luna-medium	cult2_oeai-parthenos	judge-on	mean	3 finished	33.3333	33.3333	31	2.3333	16	0.9301	0.6596	0.7717	mean of 3 runs; F1 sd 0.0162
+gpt-6-luna-medium	dhcs1_dha-unesco	judge-off	1	finished	4	4	4	0	6	1	0.4	0.5714	
+gpt-6-luna-medium	dhcs1_dha-unesco	judge-off	2	finished	4	4	4	0	6	1	0.4	0.5714	
+gpt-6-luna-medium	dhcs1_dha-unesco	judge-off	3	finished	4	4	4	0	6	1	0.4	0.5714	
+gpt-6-luna-medium	dhcs1_dha-unesco	judge-off	mean	3 finished	4	4	4	0	6	1	0.4	0.5714	mean of 3 runs; F1 sd 0.0000
+gpt-6-luna-medium	dhcs1_dha-unesco	judge-on	1	finished	5	5	4	1	6	0.8	0.4	0.5333	1 not between concepts
+gpt-6-luna-medium	dhcs1_dha-unesco	judge-on	2	finished	7	7	6	1	4	0.8571	0.6	0.7059	1 not between concepts
+gpt-6-luna-medium	dhcs1_dha-unesco	judge-on	3	finished	7	7	6	1	4	0.8571	0.6	0.7059	1 not between concepts
+gpt-6-luna-medium	dhcs1_dha-unesco	judge-on	mean	3 finished	6.3333	6.3333	5.3333	1	4.6667	0.8381	0.5333	0.6484	mean of 3 runs; F1 sd 0.0996
+gpt-6-luna-medium	dhcs2_tadirah-unesco	judge-off	1	finished	3	3	3	0	12	1	0.2	0.3333	
+gpt-6-luna-medium	dhcs2_tadirah-unesco	judge-off	2	finished	2	2	2	0	13	1	0.1333	0.2353	
+gpt-6-luna-medium	dhcs2_tadirah-unesco	judge-off	3	finished	3	3	2	1	13	0.6667	0.1333	0.2222	1 not between concepts
+gpt-6-luna-medium	dhcs2_tadirah-unesco	judge-off	mean	3 finished	2.6667	2.6667	2.3333	0.3333	12.6667	0.8889	0.1556	0.2636	mean of 3 runs; F1 sd 0.0607
+gpt-6-luna-medium	dhcs2_tadirah-unesco	judge-on	1	finished	3	3	3	0	12	1	0.2	0.3333	
+gpt-6-luna-medium	dhcs2_tadirah-unesco	judge-on	2	finished	3	3	2	1	13	0.6667	0.1333	0.2222	1 not between concepts
+gpt-6-luna-medium	dhcs2_tadirah-unesco	judge-on	3	finished	5	5	4	1	11	0.8	0.2667	0.4	1 not between concepts
+gpt-6-luna-medium	dhcs2_tadirah-unesco	judge-on	mean	3 finished	3.6667	3.6667	3	0.6667	12	0.8222	0.2	0.3185	mean of 3 runs; F1 sd 0.0898

@@ -1,0 +1,166 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:BoneVessel a owl:Class ;
+    rdfs:label "bone vessel"@en ;
+    rdfs:subClassOf :Lirdrox ;
+    skos:definition "A hollow object for holding things, cut from the skeleton of an animal."@en .
+
+:BurialSeal a owl:Class ;
+    rdfs:label "burial seal"@en ;
+    rdfs:subClassOf :Seal ;
+    skos:definition "An object pressed into wax to leave a mark, placed with the dead."@en .
+
+:CoastalGildedInstrument a owl:Class ;
+    rdfs:label "coastal gilded instrument"@en ;
+    rdfs:subClassOf :GildedInstrument ;
+    skos:definition "An object for making music, covered in a thin layer of gold, produced beside the sea."@en .
+
+:DesertGildedBoneInstrument a owl:Class ;
+    rdfs:label "desert gilded bone instrument"@en ;
+    rdfs:subClassOf :DesertGildedInstrument ;
+    skos:definition "An object for making music, covered in a thin layer of gold, produced in the arid lands, cut from the skeleton of an animal."@en .
+
+:DesertGildedWoodenInstrument a owl:Class ;
+    rdfs:label "desert gilded wooden instrument"@en ;
+    rdfs:subClassOf :DesertGildedInstrument ;
+    skos:definition "An object for making music, covered in a thin layer of gold, produced in the arid lands, carved from timber."@en .
+
+:Droplox a owl:Class ;
+    rdfs:label "droplox"@en ;
+    rdfs:subClassOf :Lamp ;
+    skos:definition "An object that gives light, reaching the height of an adult."@en .
+
+:Gurgli a owl:Class ;
+    rdfs:label "gurgli"@en ;
+    rdfs:subClassOf :Blade ;
+    skos:definition "An object with a cutting edge, reaching the height of an adult."@en .
+
+:Kinpla a owl:Class ;
+    rdfs:label "kinpla"@en ;
+    rdfs:subClassOf :Lirdrox ;
+    skos:definition "A hollow object for holding things, carved from timber."@en .
+
+:LargePaintedBronzeInstrument a owl:Class ;
+    rdfs:label "large painted bronze instrument"@en ;
+    rdfs:subClassOf :PaintedBronzeInstrument ;
+    skos:definition "An object for making music, coloured on its surface, cast from copper and tin, reaching the height of an adult."@en .
+
+:Lersan a owl:Class ;
+    rdfs:label "lersan"@en ;
+    rdfs:subClassOf :DesertGildedInstrument ;
+    skos:definition "An object for making music, covered in a thin layer of gold, produced in the arid lands, blown from molten sand."@en .
+
+:Nakkorzix a owl:Class ;
+    rdfs:label "nakkorzix"@en ;
+    rdfs:subClassOf :PaintedBoneInstrument ;
+    skos:definition "An object for making music, coloured on its surface, cut from the skeleton of an animal, meant to keep supplies."@en .
+
+:PaintedBoneRitualInstrument a owl:Class ;
+    rdfs:label "painted bone ritual instrument"@en ;
+    rdfs:subClassOf :PaintedBoneInstrument ;
+    skos:definition "An object for making music, coloured on its surface, cut from the skeleton of an animal, meant for religious ceremonies."@en .
+
+:PaintedGarment a owl:Class ;
+    rdfs:label "painted garment"@en ;
+    rdfs:subClassOf :Garment ;
+    skos:definition "Something worn on the body, coloured on its surface."@en .
+
+:Plonbu a owl:Class ;
+    rdfs:label "plonbu"@en ;
+    rdfs:subClassOf :Lirdrox ;
+    skos:definition "A hollow object for holding things, formed from fired earth."@en .
+
+:RitualSeal a owl:Class ;
+    rdfs:label "ritual seal"@en ;
+    rdfs:subClassOf :Seal ;
+    skos:definition "An object pressed into wax to leave a mark, meant for religious ceremonies."@en .
+
+:Senplor a owl:Class ;
+    rdfs:label "senplor"@en ;
+    rdfs:subClassOf :Lamp ;
+    skos:definition "An object that gives light, no larger than a fist."@en .
+
+:SmallBlade a owl:Class ;
+    rdfs:label "small blade"@en ;
+    rdfs:subClassOf :Blade ;
+    skos:definition "An object with a cutting edge, no larger than a fist."@en .
+
+:TradeSeal a owl:Class ;
+    rdfs:label "trade seal"@en ;
+    rdfs:subClassOf :Seal ;
+    skos:definition "An object pressed into wax to leave a mark, meant for buying and selling."@en .
+
+:Vixbax a owl:Class ;
+    rdfs:label "vixbax"@en ;
+    rdfs:subClassOf :GildedInstrument ;
+    skos:definition "An object for making music, covered in a thin layer of gold, produced in the mountains."@en .
+
+:WoollenVessel a owl:Class ;
+    rdfs:label "woollen vessel"@en ;
+    rdfs:subClassOf :Lirdrox ;
+    skos:definition "A hollow object for holding things, woven from the fleece of sheep."@en .
+
+:Garment a owl:Class ;
+    rdfs:label "garment"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "Something worn on the body."@en .
+
+:PaintedBronzeInstrument a owl:Class ;
+    rdfs:label "painted bronze instrument"@en ;
+    rdfs:subClassOf :Plunkros ;
+    skos:definition "An object for making music, coloured on its surface, cast from copper and tin."@en .
+
+:Blade a owl:Class ;
+    rdfs:label "blade"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Bulbrel a owl:Class ;
+    rdfs:label "bulbrel"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "An object for making music."@en .
+
+:Lamp a owl:Class ;
+    rdfs:label "lamp"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "An object that gives light."@en .
+
+:PaintedBoneInstrument a owl:Class ;
+    rdfs:label "painted bone instrument"@en ;
+    rdfs:subClassOf :Plunkros ;
+    skos:definition "An object for making music, coloured on its surface, cut from the skeleton of an animal."@en .
+
+:Plunkros a owl:Class ;
+    rdfs:label "plunkros"@en ;
+    rdfs:subClassOf :Bulbrel ;
+    skos:definition "An object for making music, coloured on its surface."@en .
+
+:DesertGildedInstrument a owl:Class ;
+    rdfs:label "desert gilded instrument"@en ;
+    rdfs:subClassOf :GildedInstrument ;
+    skos:definition "An object for making music, covered in a thin layer of gold, produced in the arid lands."@en .
+
+:GildedInstrument a owl:Class ;
+    rdfs:label "gilded instrument"@en ;
+    rdfs:subClassOf :Bulbrel ;
+    skos:definition "An object for making music, covered in a thin layer of gold."@en .
+
+:Seal a owl:Class ;
+    rdfs:label "seal"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Lirdrox a owl:Class ;
+    rdfs:label "lirdrox"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Artefact a owl:Class ;
+    rdfs:label "artefact"@en ;
+    skos:definition "Any object in the collection."@en .
+

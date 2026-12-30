@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:Drudax a owl:Class ;
+    rdfs:label "drudax"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "A garment."@en .
+
+:Gisplar a owl:Class ;
+    rdfs:label "gisplar"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "A lamp."@en .
+
+:Glannin a owl:Class ;
+    rdfs:label "glannin"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "A seal."@en .
+
+:Korrolvu a owl:Class ;
+    rdfs:label "korrolvu"@en ;
+    rdfs:subClassOf :Vamasfuk ;
+    skos:definition "A blade, used in ritual."@en .
+
+:Lekfex a owl:Class ;
+    rdfs:label "lekfex"@en ;
+    rdfs:subClassOf :Trazol ;
+    skos:definition "A vessel, made of wood."@en .
+
+:Menon a owl:Class ;
+    rdfs:label "menon"@en ;
+    rdfs:subClassOf :Vamasfuk ;
+    skos:definition "A blade, used in trade."@en .
+
+:Morplu a owl:Class ;
+    rdfs:label "morplu"@en ;
+    rdfs:subClassOf :Trazol ;
+    skos:definition "A vessel, made of wool."@en .
+
+:Sostis a owl:Class ;
+    rdfs:label "sostis"@en ;
+    rdfs:subClassOf :Trazol ;
+    skos:definition "A vessel, made of bronze."@en .
+
+:Volzerto a owl:Class ;
+    rdfs:label "volzerto"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "A musical instrument."@en .
+
+:Vamasfuk a owl:Class ;
+    rdfs:label "vamasfuk"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "A blade."@en .
+
+:Trazol a owl:Class ;
+    rdfs:label "trazol"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "A vessel."@en .
+
+:Firba a owl:Class ;
+    rdfs:label "firba"@en ;
+    skos:definition "Any object in the collection."@en .
+

@@ -1,0 +1,368 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/artefacts> a owl:Ontology .
+
+:Bansex a owl:Class ;
+    rdfs:label "bansex"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Storage ],
+        :Nonvan ;
+    skos:definition "A vessel, made of glass, with gilded decoration, used for storage."@en .
+
+:Brilkel a owl:Class ;
+    rdfs:label "brilkel"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Wool ],
+        :Nikkris ;
+    skos:definition "A garment, as tall as a person, made of wool."@en .
+
+:Bronge a owl:Class ;
+    rdfs:label "bronge"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Burial ],
+        :Nonvan ;
+    skos:definition "A vessel, made of glass, with gilded decoration, used in burial."@en .
+
+:Drerplal a owl:Class ;
+    rdfs:label "drerplal"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Bronze ],
+        :Nikkris ;
+    skos:definition "A garment, as tall as a person, made of bronze."@en .
+
+:Drokrada a owl:Class ;
+    rdfs:label "drokrada"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :SmallSize ],
+        :Trimu ;
+    skos:definition "A seal, small enough for one hand."@en .
+
+:Druskas a owl:Class ;
+    rdfs:label "druskas"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Trade ],
+        :Nonvan ;
+    skos:definition "A vessel, made of glass, with gilded decoration, used in trade."@en .
+
+:Firba a owl:Class ;
+    rdfs:label "firba"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Painting ],
+        :Bulgutrus ;
+    skos:definition "A vessel, made of clay, with painted decoration."@en .
+
+:Gaspil a owl:Class ;
+    rdfs:label "gaspil"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Gilding ],
+        :Pirkrum ;
+    skos:definition "A garment, small enough for one hand, with gilded decoration."@en .
+
+:Gisplar a owl:Class ;
+    rdfs:label "gisplar"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Engraving ],
+        :Pirkrum ;
+    skos:definition "A garment, small enough for one hand, with engraved decoration."@en .
+
+:Glirkor a owl:Class ;
+    rdfs:label "glirkor"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Clay ],
+        :Nikkris ;
+    skos:definition "A garment, as tall as a person, made of clay."@en .
+
+:Kalbril a owl:Class ;
+    rdfs:label "kalbril"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Glass ],
+        :Nikkris ;
+    skos:definition "A garment, as tall as a person, made of glass."@en .
+
+:Krimtrim a owl:Class ;
+    rdfs:label "krimtrim"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Storage ],
+        :Feglo ;
+    skos:definition "A blade, used for storage."@en .
+
+:Kruxtis a owl:Class ;
+    rdfs:label "kruxtis"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :LargeSize ],
+        :Trimu ;
+    skos:definition "A seal, as tall as a person."@en .
+
+:Lekfex a owl:Class ;
+    rdfs:label "lekfex"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Coast ],
+        :Pomplex ;
+    skos:definition "A vessel, made of clay, with engraved decoration, from the coast."@en .
+
+:Liszon a owl:Class ;
+    rdfs:label "liszon"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Burial ],
+        :Zultrilba ;
+    skos:definition "A lamp, used in burial."@en .
+
+:Moldrun a owl:Class ;
+    rdfs:label "moldrun"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Desert ],
+        :Pomplex ;
+    skos:definition "A vessel, made of clay, with engraved decoration, from the desert."@en .
+
+:Morplu a owl:Class ;
+    rdfs:label "morplu"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Highland ],
+        :Pomplex ;
+    skos:definition "A vessel, made of clay, with engraved decoration, from the highlands."@en .
+
+:Mukgluk a owl:Class ;
+    rdfs:label "mukgluk"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :LargeSize ],
+        :Trople ;
+    skos:definition "A vessel, made of glass, with painted decoration, as tall as a person."@en .
+
+:Plimvor a owl:Class ;
+    rdfs:label "plimvor"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :SmallSize ],
+        :Trople ;
+    skos:definition "A vessel, made of glass, with painted decoration, small enough for one hand."@en .
+
+:Satrar a owl:Class ;
+    rdfs:label "satrar"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Gilding ],
+        :Bulgutrus ;
+    skos:definition "A vessel, made of clay, with gilded decoration."@en .
+
+:Tolbru a owl:Class ;
+    rdfs:label "tolbru"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Painting ],
+        :Masnolrik ;
+    skos:definition "A musical instrument, with painted decoration."@en .
+
+:Trabux a owl:Class ;
+    rdfs:label "trabux"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Engraving ],
+        :Zumpam ;
+    skos:definition "A vessel, made of glass, with engraved decoration."@en .
+
+:Trexkum a owl:Class ;
+    rdfs:label "trexkum"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Ritual ],
+        :Nonvan ;
+    skos:definition "A vessel, made of glass, with gilded decoration, used in ritual."@en .
+
+:Vamtrul a owl:Class ;
+    rdfs:label "vamtrul"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Ritual ],
+        :Zultrilba ;
+    skos:definition "A lamp, used in ritual."@en .
+
+:Veplu a owl:Class ;
+    rdfs:label "veplu"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Engraving ],
+        :Masnolrik ;
+    skos:definition "A musical instrument, with engraved decoration."@en .
+
+:Zonkrilvi a owl:Class ;
+    rdfs:label "zonkrilvi"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Ritual ],
+        :Feglo ;
+    skos:definition "A blade, used in ritual."@en .
+
+:Bronze a owl:Class ;
+    rdfs:label "bronze"@en .
+
+:Coast a owl:Class ;
+    rdfs:label "coast"@en .
+
+:Desert a owl:Class ;
+    rdfs:label "desert"@en .
+
+:Highland a owl:Class ;
+    rdfs:label "highland"@en .
+
+:Trade a owl:Class ;
+    rdfs:label "trade"@en .
+
+:Wool a owl:Class ;
+    rdfs:label "wool"@en .
+
+:Burial a owl:Class ;
+    rdfs:label "burial"@en .
+
+:Clay a owl:Class ;
+    rdfs:label "clay"@en .
+
+:Feglo a owl:Class ;
+    rdfs:label "feglo"@en ;
+    rdfs:subClassOf :Teslex ;
+    skos:definition "A blade."@en .
+
+:Glass a owl:Class ;
+    rdfs:label "glass"@en .
+
+:Masnolrik a owl:Class ;
+    rdfs:label "masnolrik"@en ;
+    rdfs:subClassOf :Teslex ;
+    skos:definition "A musical instrument."@en .
+
+:Pirkrum a owl:Class ;
+    rdfs:label "pirkrum"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :SmallSize ],
+        :Torglir ;
+    skos:definition "A garment, small enough for one hand."@en .
+
+:Saxbru a owl:Class ;
+    rdfs:label "saxbru"@en ;
+    rdfs:subClassOf :Teslex ;
+    skos:definition "A vessel."@en .
+
+:Storage a owl:Class ;
+    rdfs:label "storage"@en .
+
+:Torglir a owl:Class ;
+    rdfs:label "torglir"@en ;
+    rdfs:subClassOf :Teslex ;
+    skos:definition "A garment."@en .
+
+:Trimu a owl:Class ;
+    rdfs:label "trimu"@en ;
+    rdfs:subClassOf :Teslex ;
+    skos:definition "A seal."@en .
+
+:Trople a owl:Class ;
+    rdfs:label "trople"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Painting ],
+        :Zumpam ;
+    skos:definition "A vessel, made of glass, with painted decoration."@en .
+
+:Zultrilba a owl:Class ;
+    rdfs:label "zultrilba"@en ;
+    rdfs:subClassOf :Teslex ;
+    skos:definition "A lamp."@en .
+
+:Bulgutrus a owl:Class ;
+    rdfs:label "bulgutrus"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Clay ],
+        :Saxbru ;
+    skos:definition "A vessel, made of clay."@en .
+
+:Gilding a owl:Class ;
+    rdfs:label "gilding"@en .
+
+:LargeSize a owl:Class ;
+    rdfs:label "large size"@en .
+
+:Painting a owl:Class ;
+    rdfs:label "painting"@en .
+
+:Pomplex a owl:Class ;
+    rdfs:label "pomplex"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Engraving ],
+        :Bulgutrus ;
+    skos:definition "A vessel, made of clay, with engraved decoration."@en .
+
+:Ritual a owl:Class ;
+    rdfs:label "ritual"@en .
+
+:SmallSize a owl:Class ;
+    rdfs:label "small size"@en .
+
+:Zumpam a owl:Class ;
+    rdfs:label "zumpam"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Glass ],
+        :Saxbru ;
+    skos:definition "A vessel, made of glass."@en .
+
+:producedIn a owl:ObjectProperty ;
+    rdfs:label "produced in"@en .
+
+:Engraving a owl:Class ;
+    rdfs:label "engraving"@en .
+
+:Nikkris a owl:Class ;
+    rdfs:label "nikkris"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :LargeSize ],
+        :Torglir ;
+    skos:definition "A garment, as tall as a person."@en .
+
+:Nonvan a owl:Class ;
+    rdfs:label "nonvan"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Gilding ],
+        :Zumpam ;
+    skos:definition "A vessel, made of glass, with gilded decoration."@en .
+
+:Teslex a owl:Class ;
+    rdfs:label "teslex"@en ;
+    skos:definition "Any object in the collection."@en .
+
+:madeOf a owl:ObjectProperty ;
+    rdfs:label "made of"@en .
+
+:ofSize a owl:ObjectProperty ;
+    rdfs:label "of size"@en .
+
+:usedIn a owl:ObjectProperty ;
+    rdfs:label "used in"@en .
+
+:decoratedBy a owl:ObjectProperty ;
+    rdfs:label "decorated by"@en .
+

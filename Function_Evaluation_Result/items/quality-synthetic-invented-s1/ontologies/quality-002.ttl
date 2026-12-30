@@ -1,0 +1,281 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/artefacts> a owl:Ontology .
+
+:Brandril a owl:Class ;
+    rdfs:label "brandril"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :SmallSize ],
+        :Setrimu ;
+    skos:definition "A garment, small enough for one hand."@en .
+
+:Budafux a owl:Class ;
+    rdfs:label "budafux"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Storage ],
+        :Bramsa ;
+    skos:definition "A blade, from the coast, used for storage."@en .
+
+:Bulgutrus a owl:Class ;
+    rdfs:label "bulgutrus"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Clay ],
+        :Gloknuluk ;
+    skos:definition "A lamp, made of clay."@en .
+
+:Drertrem a owl:Class ;
+    rdfs:label "drertrem"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Coast ],
+        :Funrokix ;
+    skos:definition "A seal, from the coast."@en .
+
+:Fustra a owl:Class ;
+    rdfs:label "fustra"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :SmallSize ],
+        :Gexpu ;
+    skos:definition "A musical instrument, small enough for one hand."@en .
+
+:Gonkrim a owl:Class ;
+    rdfs:label "gonkrim"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Wood ],
+        :Kremlus ;
+    skos:definition "A vessel, used in burial, made of wood."@en .
+
+:Kaxbrar a owl:Class ;
+    rdfs:label "kaxbrar"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :LargeSize ],
+        :Gexpu ;
+    skos:definition "A musical instrument, as tall as a person."@en .
+
+:Kruxsom a owl:Class ;
+    rdfs:label "kruxsom"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Trade ],
+        :Voksen ;
+    skos:definition "A vessel, used in trade."@en .
+
+:Lexbel a owl:Class ;
+    rdfs:label "lexbel"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :LargeSize ],
+        :Breglok ;
+    skos:definition "A garment, as tall as a person."@en .
+
+:Liszon a owl:Class ;
+    rdfs:label "liszon"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :LargeSize ],
+        :Trufoplik ;
+    skos:definition "A blade, from the highlands, small enough for one hand."@en .
+
+:Paste a owl:Class ;
+    rdfs:label "paste"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Glass ],
+        :Kremlus ;
+    skos:definition "A vessel, used in burial, made of glass."@en .
+
+:Plasek a owl:Class ;
+    rdfs:label "plasek"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Desert ],
+        :Brasdrem ;
+    skos:definition "A blade, from the desert."@en .
+
+:Roxnar a owl:Class ;
+    rdfs:label "roxnar"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Trade ],
+        :Bramsa ;
+    skos:definition "A blade, from the coast, used in trade."@en .
+
+:Sirno a owl:Class ;
+    rdfs:label "sirno"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Wool ],
+        :Kremlus ;
+    skos:definition "A vessel, used in burial, made of wool."@en .
+
+:Troxkrik a owl:Class ;
+    rdfs:label "troxkrik"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Bronze ],
+        :Kremlus ;
+    skos:definition "A vessel, used in burial, made of bronze."@en .
+
+:Vexbas a owl:Class ;
+    rdfs:label "vexbas"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Storage ],
+        :Voksen ;
+    skos:definition "A vessel, used for storage."@en .
+
+:Zekkonom a owl:Class ;
+    rdfs:label "zekkonom"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Ritual ],
+        :Voksen ;
+    skos:definition "A vessel, used in ritual."@en .
+
+:Zultrilba a owl:Class ;
+    rdfs:label "zultrilba"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Desert ],
+        :Funrokix ;
+    skos:definition "A seal, from the desert."@en .
+
+:Zumpam a owl:Class ;
+    rdfs:label "zumpam"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Glass ],
+        :Gloknuluk ;
+    skos:definition "A lamp, made of glass."@en .
+
+:decoratedBy a owl:ObjectProperty ;
+    rdfs:label "decorated by"@en .
+
+:Breglok a owl:Class ;
+    rdfs:label "breglok"@en ;
+    rdfs:subClassOf :Zuksalpin ;
+    skos:definition "A garment."@en .
+
+:Bronze a owl:Class ;
+    rdfs:label "bronze"@en .
+
+:Burial a owl:Class ;
+    rdfs:label "burial"@en .
+
+:Clay a owl:Class ;
+    rdfs:label "clay"@en .
+
+:Ritual a owl:Class ;
+    rdfs:label "ritual"@en .
+
+:Setrimu a owl:Class ;
+    rdfs:label "setrimu"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Highland ],
+        :Funrokix ;
+    skos:definition "A seal, from the highlands."@en .
+
+:Trufoplik a owl:Class ;
+    rdfs:label "truofplik"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Highland ],
+        :Brasdrem ;
+    skos:definition "A blade, from the highlands."@en .
+
+:Wood a owl:Class ;
+    rdfs:label "wood"@en .
+
+:Wool a owl:Class ;
+    rdfs:label "wool"@en .
+
+:Bramsa a owl:Class ;
+    rdfs:label "bramsa"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Coast ],
+        :Brasdrem ;
+    skos:definition "A blade, from the coast."@en .
+
+:Coast a owl:Class ;
+    rdfs:label "coast"@en .
+
+:Desert a owl:Class ;
+    rdfs:label "desert"@en .
+
+:Gexpu a owl:Class ;
+    rdfs:label "gexpu"@en ;
+    rdfs:subClassOf :Zuksalpin ;
+    skos:definition "A musical instrument."@en .
+
+:Glass a owl:Class ;
+    rdfs:label "glass"@en .
+
+:Gloknuluk a owl:Class ;
+    rdfs:label "gloknuluk"@en ;
+    rdfs:subClassOf :Zuksalpin ;
+    skos:definition "A lamp."@en .
+
+:Highland a owl:Class ;
+    rdfs:label "highland"@en .
+
+:SmallSize a owl:Class ;
+    rdfs:label "small size"@en .
+
+:Storage a owl:Class ;
+    rdfs:label "storage"@en .
+
+:Trade a owl:Class ;
+    rdfs:label "trade"@en .
+
+:Brasdrem a owl:Class ;
+    rdfs:label "brasdrem"@en ;
+    rdfs:subClassOf :Zuksalpin ;
+    skos:definition "A blade."@en .
+
+:Funrokix a owl:Class ;
+    rdfs:label "funrokix"@en ;
+    rdfs:subClassOf :Zuksalpin ;
+    skos:definition "A seal."@en .
+
+:LargeSize a owl:Class ;
+    rdfs:label "large size"@en .
+
+:Kremlus a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Burial ],
+        :Voksen ;
+    skos:definition "A vessel, used in burial."@en .
+
+:Voksen a owl:Class ;
+    rdfs:label "voksen"@en ;
+    rdfs:subClassOf :Zuksalpin ;
+    skos:definition "A vessel."@en .
+
+:ofSize a owl:ObjectProperty ;
+    rdfs:label "of size"@en .
+
+:Zuksalpin a owl:Class ;
+    rdfs:label "zuksalpin"@en ;
+    skos:definition "Any object in the collection."@en .
+
+:madeOf a owl:ObjectProperty ;
+    rdfs:label "made of"@en .
+
+:producedIn a owl:ObjectProperty ;
+    rdfs:label "produced in"@en .
+
+:usedIn a owl:ObjectProperty ;
+    rdfs:label "used in"@en .
+

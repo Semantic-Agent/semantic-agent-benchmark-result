@@ -1,0 +1,28 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+<http://example.org/collection_a#C001> a owl:Class ;
+    rdfs:label "PeperonataTopping"@en ;
+    rdfs:subClassOf <http://example.org/collection_a#C002> .
+
+<http://example.org/collection_a#C004> a owl:Class ;
+    rdfs:label "JalapenoPepperTopping"@en ;
+    rdfs:subClassOf <http://example.org/collection_a#C002> .
+
+<http://example.org/collection_a#C005> a owl:Class ;
+    rdfs:label "SweetPepperTopping"@en ;
+    rdfs:subClassOf <http://example.org/collection_a#C002> .
+
+<http://example.org/collection_a#C006> a owl:Class ;
+    rdfs:label "HotGreenPepperTopping"@en ;
+    rdfs:subClassOf <http://example.org/collection_a#C003> .
+
+<http://example.org/collection_a#C003> a owl:Class ;
+    rdfs:label "GreenPepperTopping"@en ;
+    rdfs:subClassOf <http://example.org/collection_a#C002> .
+
+<http://example.org/collection_a#C002> a owl:Class ;
+    rdfs:label "PepperTopping"@en .
+

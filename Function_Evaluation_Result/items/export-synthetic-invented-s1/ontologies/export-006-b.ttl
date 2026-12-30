@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Bronrol a owl:Class ;
+    rdfs:label "bronrol"@en ;
+    rdfs:subClassOf :Tantete ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Daxfon a owl:Class ;
+    rdfs:label "daxfon"@en ;
+    rdfs:subClassOf :Tantete ;
+    skos:definition "An object for making music."@en .
+
+:Dreku a owl:Class ;
+    rdfs:label "dreku"@en ;
+    rdfs:subClassOf :Sokrok ;
+    skos:definition "A hollow object for holding things, carved from timber."@en .
+
+:Gorekrul a owl:Class ;
+    rdfs:label "gorekrul"@en ;
+    rdfs:subClassOf :Tantete ;
+    skos:definition "Something worn on the body."@en .
+
+:Mixnul a owl:Class ;
+    rdfs:label "mixnul"@en ;
+    rdfs:subClassOf :Morfor ;
+    skos:definition "An object with a cutting edge, blown from molten sand."@en .
+
+:Rulmol a owl:Class ;
+    rdfs:label "rulmol"@en ;
+    rdfs:subClassOf :Sokrok ;
+    skos:definition "A hollow object for holding things, woven from the fleece of sheep."@en .
+
+:Rumser a owl:Class ;
+    rdfs:label "rumser"@en ;
+    rdfs:subClassOf :Tantete ;
+    skos:definition "An object that gives light."@en .
+
+:Tramem a owl:Class ;
+    rdfs:label "tramem"@en ;
+    rdfs:subClassOf :Morfor ;
+    skos:definition "An object with a cutting edge, carved from timber."@en .
+
+:Zitrorgak a owl:Class ;
+    rdfs:label "zitrorgak"@en ;
+    rdfs:subClassOf :Sokrok ;
+    skos:definition "A hollow object for holding things, blown from molten sand."@en .
+
+:Morfor a owl:Class ;
+    rdfs:label "morfor"@en ;
+    rdfs:subClassOf :Tantete ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Sokrok a owl:Class ;
+    rdfs:label "sokrok"@en ;
+    rdfs:subClassOf :Tantete ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Tantete a owl:Class ;
+    rdfs:label "tantete"@en ;
+    skos:definition "Any object in the collection."@en .
+

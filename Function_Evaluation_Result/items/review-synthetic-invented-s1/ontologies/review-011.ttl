@@ -1,0 +1,206 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/artefacts> a owl:Ontology .
+
+:Brertemok a owl:Class ;
+    rdfs:label "brertemok"@en ;
+    rdfs:subClassOf :Tramem ;
+    skos:definition "A vessel, made of wood, small enough for one hand."@en .
+
+:Bronrol a owl:Class ;
+    rdfs:label "bronrol"@en ;
+    rdfs:subClassOf :Fuvin ;
+    skos:definition "A musical instrument, with painted decoration."@en .
+
+:Dikbukdre a owl:Class ;
+    rdfs:label "dikbukdre"@en ;
+    rdfs:subClassOf :Tanplik ;
+    skos:definition "A garment, from the coast, with gilded decoration, as tall as a person."@en .
+
+:Fenbres a owl:Class ;
+    rdfs:label "fenbres"@en ;
+    rdfs:subClassOf :Zitrorgak ;
+    skos:definition "A garment, from the highlands, made of bone."@en .
+
+:Finsak a owl:Class ;
+    rdfs:label "finsak"@en ;
+    rdfs:subClassOf :Kimbi ;
+    skos:definition "A garment, from the coast, with painted decoration."@en .
+
+:Gatrul a owl:Class ;
+    rdfs:label "gatrul"@en ;
+    rdfs:subClassOf :Mixnul ;
+    skos:definition "A vessel, made of glass, from the highlands."@en .
+
+:Glumte a owl:Class ;
+    rdfs:label "glumte"@en ;
+    rdfs:subClassOf :Mixnul ;
+    skos:definition "A vessel, made of glass, from the coast."@en .
+
+:Kibre a owl:Class ;
+    rdfs:label "kibre"@en ;
+    rdfs:subClassOf :Kimbi ;
+    skos:definition "A garment, from the coast, with engraved decoration."@en .
+
+:Kidroxli a owl:Class ;
+    rdfs:label "kidroxli"@en ;
+    rdfs:subClassOf :Ferdrel ;
+    skos:definition "A garment, from the desert, as tall as a person."@en .
+
+:Kramruk a owl:Class ;
+    rdfs:label "kramruk"@en ;
+    rdfs:subClassOf :Brexza ;
+    skos:definition "A lamp, from the desert."@en .
+
+:Lessun a owl:Class ;
+    rdfs:label "lessun"@en ;
+    rdfs:subClassOf :Zitrorgak ;
+    skos:definition "A garment, from the highlands, made of wood."@en .
+
+:Mormir a owl:Class ;
+    rdfs:label "mormir"@en ;
+    rdfs:subClassOf :Tramem ;
+    skos:definition "A vessel, made of wood, as tall as a person."@en .
+
+:Muple a owl:Class ;
+    rdfs:label "muple"@en ;
+    rdfs:subClassOf :Brexza ;
+    skos:definition "A lamp, from the highlands."@en .
+
+:Plelrivur a owl:Class ;
+    rdfs:label "plelrivur"@en ;
+    rdfs:subClassOf :Nokbrer ;
+    skos:definition "A seal, used in burial."@en .
+
+:Rukduxre a owl:Class ;
+    rdfs:label "rukduxre"@en ;
+    rdfs:subClassOf :Nokbrer ;
+    skos:definition "A seal, used in ritual."@en .
+
+:Rulmol a owl:Class ;
+    rdfs:label "rulmol"@en ;
+    rdfs:subClassOf :Meldral ;
+    skos:definition "A vessel, made of wool, with painted decoration."@en .
+
+:Rumser a owl:Class ;
+    rdfs:label "rumser"@en ;
+    rdfs:subClassOf :Fuvin ;
+    skos:definition "A musical instrument, with gilded decoration."@en .
+
+:Saxvox a owl:Class ;
+    rdfs:label "saxvox"@en ;
+    rdfs:subClassOf :Mixnul ;
+    skos:definition "A vessel, made of glass, from the desert."@en .
+
+:Tabelgon a owl:Class ;
+    rdfs:label "tabelgon"@en ;
+    rdfs:subClassOf :Forgo ;
+    skos:definition "A blade, small enough for one hand."@en .
+
+:Texsok a owl:Class ;
+    rdfs:label "texsok"@en ;
+    rdfs:subClassOf :Tanplik ;
+    skos:definition "A garment, from the coast, with gilded decoration, small enough for one hand."@en .
+
+:Trankran a owl:Class ;
+    rdfs:label "trankran"@en ;
+    rdfs:subClassOf :Meldral ;
+    skos:definition "A vessel, made of wool, with gilded decoration."@en .
+
+:Trinzak a owl:Class ;
+    rdfs:label "trinzak"@en ;
+    rdfs:subClassOf :Nokbrer ;
+    skos:definition "A seal, used in trade."@en .
+
+:Tritil a owl:Class ;
+    rdfs:label "tritil"@en ;
+    rdfs:subClassOf :Forgo ;
+    skos:definition "A blade, as tall as a person."@en .
+
+:Tritux a owl:Class ;
+    rdfs:label "tritux"@en ;
+    rdfs:subClassOf :Zitrorgak ;
+    skos:definition "A garment, from the highlands, made of bronze."@en .
+
+:Vudro a owl:Class ;
+    rdfs:label "vudro"@en ;
+    rdfs:subClassOf :Brexza ;
+    skos:definition "A lamp, from the coast."@en .
+
+:Zupuxve a owl:Class ;
+    rdfs:label "zupuxve"@en ;
+    rdfs:subClassOf :Ferdrel ;
+    skos:definition "A garment, from the desert, small enough for one hand."@en .
+
+:Ferdrel a owl:Class ;
+    rdfs:label "ferdrel"@en ;
+    rdfs:subClassOf :Nemkren ;
+    skos:definition "A garment, from the desert."@en .
+
+:Forgo a owl:Class ;
+    rdfs:label "forgo"@en ;
+    rdfs:subClassOf :Bekdosfar ;
+    skos:definition "A blade."@en .
+
+:Fuvin a owl:Class ;
+    rdfs:label "fuvin"@en ;
+    rdfs:subClassOf :Bekdosfar ;
+    skos:definition "A musical instrument."@en .
+
+:Meldral a owl:Class ;
+    rdfs:label "meldral"@en ;
+    rdfs:subClassOf :Krokfer ;
+    skos:definition "A vessel, made of wool."@en .
+
+:Tanplik a owl:Class ;
+    rdfs:label "tanplik"@en ;
+    rdfs:subClassOf :Kimbi ;
+    skos:definition "A garment, from the coast, with gilded decoration."@en .
+
+:Tramem a owl:Class ;
+    rdfs:label "tramem"@en ;
+    rdfs:subClassOf :Krokfer ;
+    skos:definition "A vessel, made of wood."@en .
+
+:Brexza a owl:Class ;
+    rdfs:label "brexza"@en ;
+    rdfs:subClassOf :Bekdosfar ;
+    skos:definition "A lamp."@en .
+
+:Kimbi a owl:Class ;
+    rdfs:label "kimbi"@en ;
+    rdfs:subClassOf :Nemkren ;
+    skos:definition "A garment, from the coast."@en .
+
+:Krokfer a owl:Class ;
+    rdfs:label "krokfer"@en ;
+    rdfs:subClassOf :Bekdosfar ;
+    skos:definition "A vessel."@en .
+
+:Mixnul a owl:Class ;
+    rdfs:label "mixnul"@en ;
+    rdfs:subClassOf :Krokfer ;
+    skos:definition "A vessel, made of glass."@en .
+
+:Nemkren a owl:Class ;
+    rdfs:label "nemkren"@en ;
+    rdfs:subClassOf :Bekdosfar ;
+    skos:definition "A garment."@en .
+
+:Nokbrer a owl:Class ;
+    rdfs:label "nokbrer"@en ;
+    rdfs:subClassOf :Bekdosfar ;
+    skos:definition "A seal."@en .
+
+:Zitrorgak a owl:Class ;
+    rdfs:label "zitrorgak"@en ;
+    rdfs:subClassOf :Nemkren ;
+    skos:definition "A garment, from the highlands."@en .
+
+:Bekdosfar a owl:Class ;
+    rdfs:label "bekdosfar"@en ;
+    skos:definition "Any object in the collection."@en .
+

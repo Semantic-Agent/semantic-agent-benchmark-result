@@ -1,0 +1,166 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:DesertLamp a owl:Class ;
+    rdfs:label "desert lamp"@en ;
+    rdfs:subClassOf :Filkon ;
+    skos:definition "An object that gives light, produced in the arid lands."@en .
+
+:DesertSeal a owl:Class ;
+    rdfs:label "desert seal"@en ;
+    rdfs:subClassOf :Seal ;
+    skos:definition "An object pressed into wax to leave a mark, produced in the arid lands."@en .
+
+:EngravedStorageVessel a owl:Class ;
+    rdfs:label "engraved storage vessel"@en ;
+    rdfs:subClassOf :StorageVessel ;
+    skos:definition "A hollow object for holding things, meant to keep supplies, with lines cut into it."@en .
+
+:Gemdel a owl:Class ;
+    rdfs:label "gemdel"@en ;
+    rdfs:subClassOf :BurialVessel ;
+    skos:definition "A hollow object for holding things, placed with the dead, coloured on its surface."@en .
+
+:GildedBurialBlade a owl:Class ;
+    rdfs:label "gilded burial blade"@en ;
+    rdfs:subClassOf :GildedBlade ;
+    skos:definition "An object with a cutting edge, covered in a thin layer of gold, placed with the dead."@en .
+
+:GildedRitualBlade a owl:Class ;
+    rdfs:label "gilded ritual blade"@en ;
+    rdfs:subClassOf :GildedBlade ;
+    skos:definition "An object with a cutting edge, covered in a thin layer of gold, meant for religious ceremonies."@en .
+
+:GildedStorageVessel a owl:Class ;
+    rdfs:label "gilded storage vessel"@en ;
+    rdfs:subClassOf :StorageVessel ;
+    skos:definition "A hollow object for holding things, meant to keep supplies, covered in a thin layer of gold."@en .
+
+:GildedTradeBlade a owl:Class ;
+    rdfs:label "gilded trade blade"@en ;
+    rdfs:subClassOf :GildedBlade ;
+    skos:definition "An object with a cutting edge, covered in a thin layer of gold, meant for buying and selling."@en .
+
+:GlassBurialInstrument a owl:Class ;
+    rdfs:label "glass burial instrument"@en ;
+    rdfs:subClassOf :Riktelsel ;
+    skos:definition "An object for making music, blown from molten sand, placed with the dead."@en .
+
+:GlassStorageInstrument a owl:Class ;
+    rdfs:label "glass storage instrument"@en ;
+    rdfs:subClassOf :Riktelsel ;
+    skos:definition "An object for making music, blown from molten sand, meant to keep supplies."@en .
+
+:GlassTradeInstrument a owl:Class ;
+    rdfs:label "glass trade instrument"@en ;
+    rdfs:subClassOf :Riktelsel ;
+    skos:definition "An object for making music, blown from molten sand, meant for buying and selling."@en .
+
+:Glomkrom a owl:Class ;
+    rdfs:label "glomkrom"@en ;
+    rdfs:subClassOf :Instrument ;
+    skos:definition "An object for making music, formed from fired earth, coloured on its surface."@en .
+
+:LargeRitualVessel a owl:Class ;
+    rdfs:label "large ritual vessel"@en ;
+    rdfs:subClassOf :Burkra ;
+    skos:definition "A hollow object for holding things, meant for religious ceremonies, reaching the height of an adult."@en .
+
+:PaintedBlade a owl:Class ;
+    rdfs:label "painted blade"@en ;
+    rdfs:subClassOf :Blade ;
+    skos:definition "An object with a cutting edge, coloured on its surface."@en .
+
+:Pindro a owl:Class ;
+    rdfs:label "pindro"@en ;
+    rdfs:subClassOf :Riktelsel ;
+    skos:definition "An object for making music, blown from molten sand, meant for religious ceremonies."@en .
+
+:Selpim a owl:Class ;
+    rdfs:label "selpim"@en ;
+    rdfs:subClassOf :Garment ;
+    skos:definition "Something worn on the body, carved from timber."@en .
+
+:SmallRitualVessel a owl:Class ;
+    rdfs:label "small ritual vessel"@en ;
+    rdfs:subClassOf :Burkra ;
+    skos:definition "A hollow object for holding things, meant for religious ceremonies, no larger than a fist."@en .
+
+:Trexbror a owl:Class ;
+    rdfs:label "trexbror"@en ;
+    rdfs:subClassOf :Garment ;
+    skos:definition "Something worn on the body, woven from the fleece of sheep."@en .
+
+:Truldra a owl:Class ;
+    rdfs:label "truldra"@en ;
+    rdfs:subClassOf :Seal ;
+    skos:definition "An object pressed into wax to leave a mark, produced beside the sea."@en .
+
+:Vulro a owl:Class ;
+    rdfs:label "vulro"@en ;
+    rdfs:subClassOf :Garment ;
+    skos:definition "Something worn on the body, cast from copper and tin."@en .
+
+:BurialVessel a owl:Class ;
+    rdfs:label "burial vessel"@en ;
+    rdfs:subClassOf :Rotix ;
+    skos:definition "A hollow object for holding things, placed with the dead."@en .
+
+:Filkon a owl:Class ;
+    rdfs:label "filkon"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "An object that gives light."@en .
+
+:Blade a owl:Class ;
+    rdfs:label "blade"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Burkra a owl:Class ;
+    rdfs:label "burkra"@en ;
+    rdfs:subClassOf :Rotix ;
+    skos:definition "A hollow object for holding things, meant for religious ceremonies."@en .
+
+:Instrument a owl:Class ;
+    rdfs:label "instrument"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "An object for making music."@en .
+
+:Seal a owl:Class ;
+    rdfs:label "seal"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:StorageVessel a owl:Class ;
+    rdfs:label "storage vessel"@en ;
+    rdfs:subClassOf :Rotix ;
+    skos:definition "A hollow object for holding things, meant to keep supplies."@en .
+
+:Garment a owl:Class ;
+    rdfs:label "garment"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "Something worn on the body."@en .
+
+:GildedBlade a owl:Class ;
+    rdfs:label "gilded blade"@en ;
+    rdfs:subClassOf :Blade ;
+    skos:definition "An object with a cutting edge, covered in a thin layer of gold."@en .
+
+:Rotix a owl:Class ;
+    rdfs:label "rotix"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Riktelsel a owl:Class ;
+    rdfs:label "riktelsel"@en ;
+    rdfs:subClassOf :Instrument ;
+    skos:definition "An object for making music, blown from molten sand."@en .
+
+:Artefact a owl:Class ;
+    rdfs:label "artefact"@en ;
+    skos:definition "Any object in the collection."@en .
+

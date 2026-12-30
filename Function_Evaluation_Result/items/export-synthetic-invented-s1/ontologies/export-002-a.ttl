@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:Banbi a owl:Class ;
+    rdfs:label "banbi"@en ;
+    rdfs:subClassOf :Dirzu ;
+    skos:definition "A vessel, used in burial."@en .
+
+:Bempun a owl:Class ;
+    rdfs:label "bempun"@en ;
+    rdfs:subClassOf :Fikbem ;
+    skos:definition "A blade, made of wood."@en .
+
+:Krektu a owl:Class ;
+    rdfs:label "krektu"@en ;
+    rdfs:subClassOf :Dirzu ;
+    skos:definition "A vessel, used for storage."@en .
+
+:Muton a owl:Class ;
+    rdfs:label "muton"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "A seal."@en .
+
+:Nomkekbok a owl:Class ;
+    rdfs:label "nomkekbok"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "A musical instrument."@en .
+
+:Pleplok a owl:Class ;
+    rdfs:label "pleplok"@en ;
+    rdfs:subClassOf :Fikbem ;
+    skos:definition "A blade, made of bronze."@en .
+
+:Simlukgun a owl:Class ;
+    rdfs:label "simlukgun"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "A garment."@en .
+
+:Vemplis a owl:Class ;
+    rdfs:label "vemplis"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "A lamp."@en .
+
+:Zeksigo a owl:Class ;
+    rdfs:label "zeksigo"@en ;
+    rdfs:subClassOf :Dirzu ;
+    skos:definition "A vessel, used in trade."@en .
+
+:Fikbem a owl:Class ;
+    rdfs:label "fikbem"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "A blade."@en .
+
+:Dirzu a owl:Class ;
+    rdfs:label "dirzu"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "A vessel."@en .
+
+:Zokgesmem a owl:Class ;
+    rdfs:label "zokgesmem"@en ;
+    skos:definition "Any object in the collection."@en .
+

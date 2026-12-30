@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Gekmis a owl:Class ;
+    rdfs:label "gekmis"@en ;
+    rdfs:subClassOf :Kruxkres ;
+    skos:definition "A hollow object for holding things, meant to keep supplies."@en .
+
+:Mukkror a owl:Class ;
+    rdfs:label "mukkror"@en ;
+    rdfs:subClassOf :Pendokfon ;
+    skos:definition "An object for making music."@en .
+
+:Nixtir a owl:Class ;
+    rdfs:label "nixtir"@en ;
+    rdfs:subClassOf :Brabra ;
+    skos:definition "An object pressed into wax to leave a mark, meant for buying and selling."@en .
+
+:Siram a owl:Class ;
+    rdfs:label "siram"@en ;
+    rdfs:subClassOf :Pendokfon ;
+    skos:definition "Something worn on the body."@en .
+
+:Tenlak a owl:Class ;
+    rdfs:label "tenlak"@en ;
+    rdfs:subClassOf :Pendokfon ;
+    skos:definition "An object that gives light."@en .
+
+:Trapus a owl:Class ;
+    rdfs:label "trapus"@en ;
+    rdfs:subClassOf :Brabra ;
+    skos:definition "An object pressed into wax to leave a mark, meant for religious ceremonies."@en .
+
+:Tronzu a owl:Class ;
+    rdfs:label "tronzu"@en ;
+    rdfs:subClassOf :Pendokfon ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Trulis a owl:Class ;
+    rdfs:label "trulis"@en ;
+    rdfs:subClassOf :Brabra ;
+    skos:definition "An object pressed into wax to leave a mark, meant to keep supplies."@en .
+
+:Truplin a owl:Class ;
+    rdfs:label "truplin"@en ;
+    rdfs:subClassOf :Kruxkres ;
+    skos:definition "A hollow object for holding things, meant for religious ceremonies."@en .
+
+:Kruxkres a owl:Class ;
+    rdfs:label "kruxkres"@en ;
+    rdfs:subClassOf :Pendokfon ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Brabra a owl:Class ;
+    rdfs:label "brabra"@en ;
+    rdfs:subClassOf :Pendokfon ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Pendokfon a owl:Class ;
+    rdfs:label "pendokfon"@en ;
+    skos:definition "Any object in the collection."@en .
+

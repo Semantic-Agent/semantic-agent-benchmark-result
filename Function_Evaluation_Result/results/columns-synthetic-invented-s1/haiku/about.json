@@ -1,0 +1,21 @@
+{
+  "set": "columns-synthetic-invented-s1",
+  "task": "columns",
+  "made_with": {
+    "source": "synthetic",
+    "seed": 1,
+    "names": "invented",
+    "size": 30
+  },
+  "model": {
+    "name": "haiku",
+    "effort": null
+  },
+  "limits": {
+    "steps": 30,
+    "seconds": 900
+  },
+  "semantic_agent": "semantic-agent 0.1.0b1",
+  "wheel": "8e4f5ca3db98a665c46532068fcb2c85285c55b968a89b3f223fb8faea4b1aa3  semantic_agent-0.1.0b1-py3-none-any.whl",
+  "semantic_agent_eval": "0.1.0"
+}

@@ -1,0 +1,206 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/artefacts> a owl:Ontology .
+
+:Brissa a owl:Class ;
+    rdfs:label "brissa"@en ;
+    rdfs:subClassOf :Kruxkres ;
+    skos:definition "A vessel, used for storage, with gilded decoration."@en .
+
+:Brortran a owl:Class ;
+    rdfs:label "brortran"@en ;
+    rdfs:subClassOf :Razil ;
+    skos:definition "A vessel, used in ritual, made of wool, as tall as a person."@en .
+
+:Bulux a owl:Class ;
+    rdfs:label "bulux"@en ;
+    rdfs:subClassOf :Terten ;
+    skos:definition "A blade, used in ritual, with engraved decoration."@en .
+
+:Drextul a owl:Class ;
+    rdfs:label "drextul"@en ;
+    rdfs:subClassOf :Farsik ;
+    skos:definition "A vessel, used in burial, from the highlands."@en .
+
+:Fekbinkuk a owl:Class ;
+    rdfs:label "fekbinkuk"@en ;
+    rdfs:subClassOf :Brelplu ;
+    skos:definition "A musical instrument, used in ritual."@en .
+
+:Gaguxgle a owl:Class ;
+    rdfs:label "gaguxgle"@en ;
+    rdfs:subClassOf :Delgler ;
+    skos:definition "A blade, used in trade, made of wood."@en .
+
+:Gekmis a owl:Class ;
+    rdfs:label "gekmis"@en ;
+    rdfs:subClassOf :Fudum ;
+    skos:definition "A lamp, with painted decoration."@en .
+
+:Girur a owl:Class ;
+    rdfs:label "girur"@en ;
+    rdfs:subClassOf :Plefo ;
+    skos:definition "A seal, small enough for one hand."@en .
+
+:Krossam a owl:Class ;
+    rdfs:label "krossam"@en ;
+    rdfs:subClassOf :Razil ;
+    skos:definition "A vessel, used in ritual, made of wool, small enough for one hand."@en .
+
+:Kuxmem a owl:Class ;
+    rdfs:label "kuxmem"@en ;
+    rdfs:subClassOf :Laxbrul ;
+    skos:definition "A musical instrument, used in trade, with painted decoration."@en .
+
+:Lanfo a owl:Class ;
+    rdfs:label "lanfo"@en ;
+    rdfs:subClassOf :Brelplu ;
+    skos:definition "A musical instrument, used for storage."@en .
+
+:Lenkrexse a owl:Class ;
+    rdfs:label "lenkrexse"@en ;
+    rdfs:subClassOf :Laxbrul ;
+    skos:definition "A musical instrument, used in trade, with gilded decoration."@en .
+
+:Lurvisbas a owl:Class ;
+    rdfs:label "lurvisbas"@en ;
+    rdfs:subClassOf :Plefo ;
+    skos:definition "A seal, as tall as a person."@en .
+
+:Minru a owl:Class ;
+    rdfs:label "minru"@en ;
+    rdfs:subClassOf :Farsik ;
+    skos:definition "A vessel, used in burial, from the desert."@en .
+
+:Momrur a owl:Class ;
+    rdfs:label "momrur"@en ;
+    rdfs:subClassOf :Delgler ;
+    skos:definition "A blade, used in trade, made of clay."@en .
+
+:Niltrel a owl:Class ;
+    rdfs:label "niltrel"@en ;
+    rdfs:subClassOf :Laxbrul ;
+    skos:definition "A musical instrument, used in trade, with engraved decoration."@en .
+
+:Polkedol a owl:Class ;
+    rdfs:label "polkedol"@en ;
+    rdfs:subClassOf :Pemdak ;
+    skos:definition "A garment, as tall as a person."@en .
+
+:Savor a owl:Class ;
+    rdfs:label "savor"@en ;
+    rdfs:subClassOf :Terten ;
+    skos:definition "A blade, used in ritual, with painted decoration."@en .
+
+:Tarkartor a owl:Class ;
+    rdfs:label "tarkartor"@en ;
+    rdfs:subClassOf :Brelplu ;
+    skos:definition "A musical instrument, used in burial."@en .
+
+:Tosbin a owl:Class ;
+    rdfs:label "tosbin"@en ;
+    rdfs:subClassOf :Pemdak ;
+    skos:definition "A garment, small enough for one hand."@en .
+
+:Trulbes a owl:Class ;
+    rdfs:label "trulbes"@en ;
+    rdfs:subClassOf :Kruxkres ;
+    skos:definition "A vessel, used for storage, with painted decoration."@en .
+
+:Truplin a owl:Class ;
+    rdfs:label "truplin"@en ;
+    rdfs:subClassOf :Fudum ;
+    skos:definition "A lamp, with engraved decoration."@en .
+
+:Varem a owl:Class ;
+    rdfs:label "varem"@en ;
+    rdfs:subClassOf :Bilmix ;
+    skos:definition "A vessel, used in trade, from the highlands."@en .
+
+:Vesli a owl:Class ;
+    rdfs:label "vesli"@en ;
+    rdfs:subClassOf :Bilmix ;
+    skos:definition "A vessel, used in trade, from the desert."@en .
+
+:Zixbra a owl:Class ;
+    rdfs:label "zixbra"@en ;
+    rdfs:subClassOf :Drokkorto ;
+    skos:definition "A vessel, used in ritual, made of clay."@en .
+
+:Bilmix a owl:Class ;
+    rdfs:label "bilmix"@en ;
+    rdfs:subClassOf :Mumkan ;
+    skos:definition "A vessel, used in trade."@en .
+
+:Delgler a owl:Class ;
+    rdfs:label "delgler"@en ;
+    rdfs:subClassOf :Vesmu ;
+    skos:definition "A blade, used in trade."@en .
+
+:Drokkorto a owl:Class ;
+    rdfs:label "drokkorto"@en ;
+    rdfs:subClassOf :Mumkan ;
+    skos:definition "A vessel, used in ritual."@en .
+
+:Farsik a owl:Class ;
+    rdfs:label "farsik"@en ;
+    rdfs:subClassOf :Mumkan ;
+    skos:definition "A vessel, used in burial."@en .
+
+:Fudum a owl:Class ;
+    rdfs:label "fudum"@en ;
+    rdfs:subClassOf :Tolfer ;
+    skos:definition "A lamp."@en .
+
+:Kruxkres a owl:Class ;
+    rdfs:label "kruxkres"@en ;
+    rdfs:subClassOf :Mumkan ;
+    skos:definition "A vessel, used for storage."@en .
+
+:Pemdak a owl:Class ;
+    rdfs:label "pemdak"@en ;
+    rdfs:subClassOf :Tolfer ;
+    skos:definition "A garment."@en .
+
+:Plefo a owl:Class ;
+    rdfs:label "plefo"@en ;
+    rdfs:subClassOf :Tolfer ;
+    skos:definition "A seal."@en .
+
+:Razil a owl:Class ;
+    rdfs:label "razil"@en ;
+    rdfs:subClassOf :Drokkorto ;
+    skos:definition "A vessel, used in ritual, made of wool."@en .
+
+:Terten a owl:Class ;
+    rdfs:label "terten"@en ;
+    rdfs:subClassOf :Vesmu ;
+    skos:definition "A blade, used in ritual."@en .
+
+:Vesmu a owl:Class ;
+    rdfs:label "vesmu"@en ;
+    rdfs:subClassOf :Tolfer ;
+    skos:definition "A blade."@en .
+
+:Laxbrul a owl:Class ;
+    rdfs:label "laxbrul"@en ;
+    rdfs:subClassOf :Brelplu ;
+    skos:definition "A musical instrument, used in trade."@en .
+
+:Brelplu a owl:Class ;
+    rdfs:label "brelplu"@en ;
+    rdfs:subClassOf :Tolfer ;
+    skos:definition "A musical instrument."@en .
+
+:Mumkan a owl:Class ;
+    rdfs:label "mumkan"@en ;
+    rdfs:subClassOf :Tolfer ;
+    skos:definition "A vessel."@en .
+
+:Tolfer a owl:Class ;
+    rdfs:label "tolfer"@en ;
+    skos:definition "Any object in the collection."@en .
+

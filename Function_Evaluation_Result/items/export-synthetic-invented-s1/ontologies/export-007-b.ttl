@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Buktas a owl:Class ;
+    rdfs:label "buktas"@en ;
+    rdfs:subClassOf :Sarglur ;
+    skos:definition "Something worn on the body, meant to keep supplies."@en .
+
+:Buskro a owl:Class ;
+    rdfs:label "buskro"@en ;
+    rdfs:subClassOf :Minbix ;
+    skos:definition "An object that gives light."@en .
+
+:Fenbres a owl:Class ;
+    rdfs:label "fenbres"@en ;
+    rdfs:subClassOf :Minbix ;
+    skos:definition "An object for making music."@en .
+
+:Glunko a owl:Class ;
+    rdfs:label "glunko"@en ;
+    rdfs:subClassOf :Kaxrezum ;
+    skos:definition "A hollow object for holding things, coloured on its surface."@en .
+
+:Lessun a owl:Class ;
+    rdfs:label "lessun"@en ;
+    rdfs:subClassOf :Minbix ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Munbrex a owl:Class ;
+    rdfs:label "munbrex"@en ;
+    rdfs:subClassOf :Kaxrezum ;
+    skos:definition "A hollow object for holding things, with lines cut into it."@en .
+
+:Plasbrax a owl:Class ;
+    rdfs:label "plasbrax"@en ;
+    rdfs:subClassOf :Minbix ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Pluktu a owl:Class ;
+    rdfs:label "pluktu"@en ;
+    rdfs:subClassOf :Sarglur ;
+    skos:definition "Something worn on the body, meant for buying and selling."@en .
+
+:Rekres a owl:Class ;
+    rdfs:label "rekres"@en ;
+    rdfs:subClassOf :Kaxrezum ;
+    skos:definition "A hollow object for holding things, covered in a thin layer of gold."@en .
+
+:Sarglur a owl:Class ;
+    rdfs:label "sarglur"@en ;
+    rdfs:subClassOf :Minbix ;
+    skos:definition "Something worn on the body."@en .
+
+:Kaxrezum a owl:Class ;
+    rdfs:label "kaxrezum"@en ;
+    rdfs:subClassOf :Minbix ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Minbix a owl:Class ;
+    rdfs:label "minbix"@en ;
+    skos:definition "Any object in the collection."@en .
+

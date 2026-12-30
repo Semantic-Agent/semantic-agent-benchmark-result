@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:Bulgutrus a owl:Class ;
+    rdfs:label "bulgutrus"@en ;
+    rdfs:subClassOf :Kremlus ;
+    skos:definition "A blade, made of clay."@en .
+
+:Drilbrel a owl:Class ;
+    rdfs:label "drilbrel"@en ;
+    rdfs:subClassOf :Mudor ;
+    skos:definition "A musical instrument."@en .
+
+:Feglo a owl:Class ;
+    rdfs:label "feglo"@en ;
+    rdfs:subClassOf :Mudor ;
+    skos:definition "A lamp."@en .
+
+:Masnolrik a owl:Class ;
+    rdfs:label "masnolrik"@en ;
+    rdfs:subClassOf :Kruxsom ;
+    skos:definition "A vessel, from the coast."@en .
+
+:Paxkonto a owl:Class ;
+    rdfs:label "paxkonto"@en ;
+    rdfs:subClassOf :Mudor ;
+    skos:definition "A garment."@en .
+
+:Saxbru a owl:Class ;
+    rdfs:label "saxbru"@en ;
+    rdfs:subClassOf :Mudor ;
+    skos:definition "A seal."@en .
+
+:Trimu a owl:Class ;
+    rdfs:label "trimu"@en ;
+    rdfs:subClassOf :Kruxsom ;
+    skos:definition "A vessel, from the highlands."@en .
+
+:Zultrilba a owl:Class ;
+    rdfs:label "zultrilba"@en ;
+    rdfs:subClassOf :Kruxsom ;
+    skos:definition "A vessel, from the desert."@en .
+
+:Zumpam a owl:Class ;
+    rdfs:label "zumpam"@en ;
+    rdfs:subClassOf :Kremlus ;
+    skos:definition "A blade, made of glass."@en .
+
+:Kremlus a owl:Class ;
+    rdfs:label "kremlus"@en ;
+    rdfs:subClassOf :Mudor ;
+    skos:definition "A blade."@en .
+
+:Kruxsom a owl:Class ;
+    rdfs:label "kruxsom"@en ;
+    rdfs:subClassOf :Mudor ;
+    skos:definition "A vessel."@en .
+
+:Mudor a owl:Class ;
+    rdfs:label "mudor"@en ;
+    skos:definition "Any object in the collection."@en .
+

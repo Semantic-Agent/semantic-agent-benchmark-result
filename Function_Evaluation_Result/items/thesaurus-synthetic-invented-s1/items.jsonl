@@ -1,0 +1,1 @@
+{"id": "thesaurus-001", "kind": "invented names", "ontologies": {"artefacts": "ontologies/thesaurus-001.ttl"}, "goal": "Place 'zimne' in artefacts. Definition: An object with a cutting edge, with lines cut into it.", "gold": {"broader": "http://example.org/artefacts#Zulol", "label": "zimne"}, "setup": {}}

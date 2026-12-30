@@ -1,0 +1,166 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:Bronge a owl:Class ;
+    rdfs:label "bronge"@en ;
+    rdfs:subClassOf :Vumek ;
+    skos:definition "A musical instrument, used in trade, small enough for one hand."@en .
+
+:Brunpir a owl:Class ;
+    rdfs:label "brunpir"@en ;
+    rdfs:subClassOf :Vamasfuk ;
+    skos:definition "A garment, with engraved decoration."@en .
+
+:Bukbrar a owl:Class ;
+    rdfs:label "bukbrar"@en ;
+    rdfs:subClassOf :Volzerto ;
+    skos:definition "A seal, as tall as a person."@en .
+
+:Drunplax a owl:Class ;
+    rdfs:label "drunplax"@en ;
+    rdfs:subClassOf :Pulkran ;
+    skos:definition "A vessel, made of glass."@en .
+
+:Glarglex a owl:Class ;
+    rdfs:label "glarglex"@en ;
+    rdfs:subClassOf :Glargen ;
+    skos:definition "A blade, made of bronze, used in trade, with engraved decoration."@en .
+
+:Guskal a owl:Class ;
+    rdfs:label "guskal"@en ;
+    rdfs:subClassOf :Glannin ;
+    skos:definition "A lamp, as tall as a person."@en .
+
+:Kaxden a owl:Class ;
+    rdfs:label "kaxden"@en ;
+    rdfs:subClassOf :Kadrim ;
+    skos:definition "A vessel, made of clay, small enough for one hand."@en .
+
+:Kregik a owl:Class ;
+    rdfs:label "kregik"@en ;
+    rdfs:subClassOf :Drudax ;
+    skos:definition "A musical instrument, used in ritual, as tall as a person."@en .
+
+:Krokkrem a owl:Class ;
+    rdfs:label "krokkrem"@en ;
+    rdfs:subClassOf :Trazol ;
+    skos:definition "A blade, made of wool."@en .
+
+:Kubol a owl:Class ;
+    rdfs:label "kubol"@en ;
+    rdfs:subClassOf :Glargen ;
+    skos:definition "A blade, made of bronze, used in trade, with painted decoration."@en .
+
+:Marix a owl:Class ;
+    rdfs:label "marix"@en ;
+    rdfs:subClassOf :Kadrim ;
+    skos:definition "A vessel, made of clay, as tall as a person."@en .
+
+:Mekam a owl:Class ;
+    rdfs:label "mekam"@en ;
+    rdfs:subClassOf :Tonnek ;
+    skos:definition "A blade, made of bronze, used in ritual."@en .
+
+:Plalix a owl:Class ;
+    rdfs:label "plalix"@en ;
+    rdfs:subClassOf :Vamasfuk ;
+    skos:definition "A garment, with painted decoration."@en .
+
+:Sason a owl:Class ;
+    rdfs:label "sason"@en ;
+    rdfs:subClassOf :Vumek ;
+    skos:definition "A musical instrument, used in trade, as tall as a person."@en .
+
+:Sosnuk a owl:Class ;
+    rdfs:label "sosnuk"@en ;
+    rdfs:subClassOf :Glargen ;
+    skos:definition "A blade, made of bronze, used in trade, with gilded decoration."@en .
+
+:Tadux a owl:Class ;
+    rdfs:label "tadux"@en ;
+    rdfs:subClassOf :Memun ;
+    skos:definition "A vessel, made of bone, with painted decoration."@en .
+
+:Trokglor a owl:Class ;
+    rdfs:label "trokglor"@en ;
+    rdfs:subClassOf :Memun ;
+    skos:definition "A vessel, made of bone, with engraved decoration."@en .
+
+:Trukbegin a owl:Class ;
+    rdfs:label "trukbegin"@en ;
+    rdfs:subClassOf :Trazol ;
+    skos:definition "A blade, made of glass."@en .
+
+:Tumglol a owl:Class ;
+    rdfs:label "tumglol"@en ;
+    rdfs:subClassOf :Glannin ;
+    skos:definition "A lamp, small enough for one hand."@en .
+
+:Vokru a owl:Class ;
+    rdfs:label "vokru"@en ;
+    rdfs:subClassOf :Trazol ;
+    skos:definition "A blade, made of bone."@en .
+
+:Volzerto a owl:Class ;
+    rdfs:label "volzerto"@en ;
+    rdfs:subClassOf :Drixbron ;
+    skos:definition "A seal."@en .
+
+:Drudax a owl:Class ;
+    rdfs:label "drudax"@en ;
+    rdfs:subClassOf :Drixbron ;
+    skos:definition "A musical instrument."@en .
+
+:Glannin a owl:Class ;
+    rdfs:label "glannin"@en ;
+    rdfs:subClassOf :Drixbron ;
+    skos:definition "A lamp."@en .
+
+:Kadrim a owl:Class ;
+    rdfs:label "kadrim"@en ;
+    rdfs:subClassOf :Pulkran ;
+    skos:definition "A vessel, made of clay."@en .
+
+:Memun a owl:Class ;
+    rdfs:label "memun"@en ;
+    rdfs:subClassOf :Pulkran ;
+    skos:definition "A vessel, made of bone."@en .
+
+:Tonnek a owl:Class ;
+    rdfs:label "tonnek"@en ;
+    rdfs:subClassOf :Trazol ;
+    skos:definition "A blade, made of bronze."@en .
+
+:Vamasfuk a owl:Class ;
+    rdfs:label "vamasfuk"@en ;
+    rdfs:subClassOf :Drixbron ;
+    skos:definition "A garment."@en .
+
+:Vumek a owl:Class ;
+    rdfs:label "vumek"@en ;
+    rdfs:subClassOf :Drudax ;
+    skos:definition "A musical instrument, used in trade."@en .
+
+:Glargen a owl:Class ;
+    rdfs:label "glargen"@en ;
+    rdfs:subClassOf :Tonnek ;
+    skos:definition "A blade, made of bronze, used in trade."@en .
+
+:Pulkran a owl:Class ;
+    rdfs:label "pulkran"@en ;
+    rdfs:subClassOf :Drixbron ;
+    skos:definition "A vessel."@en .
+
+:Trazol a owl:Class ;
+    rdfs:label "trazol"@en ;
+    rdfs:subClassOf :Drixbron ;
+    skos:definition "A blade."@en .
+
+:Drixbron a owl:Class ;
+    rdfs:label "drixbron"@en ;
+    skos:definition "Any object in the collection."@en .
+

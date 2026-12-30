@@ -1,0 +1,216 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Dorul a owl:Class ;
+    rdfs:label "dorul"@en ;
+    rdfs:subClassOf :Tezin ;
+    skos:definition "Something worn on the body, covered in a thin layer of gold."@en .
+
+:Drorkres a owl:Class ;
+    rdfs:label "drorkres"@en ;
+    rdfs:subClassOf :Novok ;
+    skos:definition "An object for making music, meant for buying and selling."@en .
+
+:Drudax a owl:Class ;
+    rdfs:label "drudax"@en ;
+    rdfs:subClassOf :Gemtrun ;
+    skos:definition "An object that gives light, produced beside the sea, coloured on its surface."@en .
+
+:Funrokix a owl:Class ;
+    rdfs:label "funrokix"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, woven from the fleece of sheep, meant for religious ceremonies."@en .
+
+:Gexpu a owl:Class ;
+    rdfs:label "gexpu"@en ;
+    rdfs:subClassOf :Tutro ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, cut from the skeleton of an animal, meant for buying and selling."@en .
+
+:Gisplar a owl:Class ;
+    rdfs:label "gisplar"@en ;
+    rdfs:subClassOf :Tutro ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, cut from the skeleton of an animal, placed with the dead."@en .
+
+:Gloknuluk a owl:Class ;
+    rdfs:label "gloknuluk"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, woven from the fleece of sheep, meant for buying and selling."@en .
+
+:Korrolvu a owl:Class ;
+    rdfs:label "korrolvu"@en ;
+    rdfs:subClassOf :Nindrak ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, formed from fired earth, placed with the dead."@en .
+
+:Lekfex a owl:Class ;
+    rdfs:label "lekfex"@en ;
+    rdfs:subClassOf :Gitrazol ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, cast from copper and tin, produced in the mountains."@en .
+
+:Liszon a owl:Class ;
+    rdfs:label "liszon"@en ;
+    rdfs:subClassOf :Novok ;
+    skos:definition "An object for making music, meant for religious ceremonies."@en .
+
+:Menon a owl:Class ;
+    rdfs:label "menon"@en ;
+    rdfs:subClassOf :Plutrux ;
+    skos:definition "An object that gives light, produced in the arid lands, reaching the height of an adult."@en .
+
+:Moldrun a owl:Class ;
+    rdfs:label "moldrun"@en ;
+    rdfs:subClassOf :Nindrak ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, formed from fired earth, meant for religious ceremonies."@en .
+
+:Morplu a owl:Class ;
+    rdfs:label "morplu"@en ;
+    rdfs:subClassOf :Gitrazol ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, cast from copper and tin, produced in the arid lands."@en .
+
+:Muxbel a owl:Class ;
+    rdfs:label "muxbel"@en ;
+    rdfs:subClassOf :Plutrux ;
+    skos:definition "An object that gives light, produced in the arid lands, no larger than a fist."@en .
+
+:Noxtis a owl:Class ;
+    rdfs:label "noxtis"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, woven from the fleece of sheep, placed with the dead."@en .
+
+:Paluk a owl:Class ;
+    rdfs:label "paluk"@en ;
+    rdfs:subClassOf :Krilvi ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, carved from timber."@en .
+
+:Plunplir a owl:Class ;
+    rdfs:label "plunplir"@en ;
+    rdfs:subClassOf :Nolko ;
+    skos:definition "An object pressed into wax to leave a mark, no larger than a fist."@en .
+
+:Rumnirzok a owl:Class ;
+    rdfs:label "rumnirzok"@en ;
+    rdfs:subClassOf :Krilvi ;
+    skos:definition "A hollow object for holding things, produced in the mountains, formed from fired earth."@en .
+
+:Seplasek a owl:Class ;
+    rdfs:label "seplasek"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, woven from the fleece of sheep, meant to keep supplies."@en .
+
+:Tamva a owl:Class ;
+    rdfs:label "tamva"@en ;
+    rdfs:subClassOf :Krilvi ;
+    skos:definition "A hollow object for holding things, produced in the mountains, cast from copper and tin."@en .
+
+:Tispul a owl:Class ;
+    rdfs:label "tispul"@en ;
+    rdfs:subClassOf :Krilvi ;
+    skos:definition "A hollow object for holding things, produced in the mountains, blown from molten sand."@en .
+
+:Tonnek a owl:Class ;
+    rdfs:label "tonnek"@en ;
+    rdfs:subClassOf :Roxnar ;
+    skos:definition "Something worn on the body, coloured on its surface, no larger than a fist."@en .
+
+:Tuxkon a owl:Class ;
+    rdfs:label "tuxkon"@en ;
+    rdfs:subClassOf :Zulol ;
+    skos:definition "An object with a cutting edge, covered in a thin layer of gold."@en .
+
+:Vamasfuk a owl:Class ;
+    rdfs:label "vamasfuk"@en ;
+    rdfs:subClassOf :Krilvi ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, woven from the fleece of sheep."@en .
+
+:Vennir a owl:Class ;
+    rdfs:label "vennir"@en ;
+    rdfs:subClassOf :Gitrazol ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, cast from copper and tin, produced beside the sea."@en .
+
+:Vokru a owl:Class ;
+    rdfs:label "vokru"@en ;
+    rdfs:subClassOf :Budafux ;
+    skos:definition "An object with a cutting edge, with lines cut into it, no larger than a fist."@en .
+
+:Volzerto a owl:Class ;
+    rdfs:label "volzerto"@en ;
+    rdfs:subClassOf :Gemtrun ;
+    skos:definition "An object that gives light, produced beside the sea, with lines cut into it."@en .
+
+:Budafux a owl:Class ;
+    rdfs:label "budafux"@en ;
+    rdfs:subClassOf :Zulol ;
+    skos:definition "An object with a cutting edge, with lines cut into it."@en .
+
+:Roxnar a owl:Class ;
+    rdfs:label "roxnar"@en ;
+    rdfs:subClassOf :Tezin ;
+    skos:definition "Something worn on the body, coloured on its surface."@en .
+
+:Desrus a owl:Class ;
+    rdfs:label "desrus"@en ;
+    rdfs:subClassOf :Nolko ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult."@en .
+
+:Gemtrun a owl:Class ;
+    rdfs:label "gemtrun"@en ;
+    rdfs:subClassOf :Plutrux ;
+    skos:definition "An object that gives light, produced beside the sea."@en .
+
+:Nindrak a owl:Class ;
+    rdfs:label "nindrak"@en ;
+    rdfs:subClassOf :Krilvi ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, formed from fired earth."@en .
+
+:Nolko a owl:Class ;
+    rdfs:label "nolko"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Novok a owl:Class ;
+    rdfs:label "novok"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "An object for making music."@en .
+
+:Tezin a owl:Class ;
+    rdfs:label "tezin"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "Something worn on the body."@en .
+
+:Tutro a owl:Class ;
+    rdfs:label "tutro"@en ;
+    rdfs:subClassOf :Krilvi ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, cut from the skeleton of an animal."@en .
+
+:Zulol a owl:Class ;
+    rdfs:label "zulol"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Gitrazol a owl:Class ;
+    rdfs:label "gitrazol"@en ;
+    rdfs:subClassOf :Desrus ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, cast from copper and tin."@en .
+
+:Plutrux a owl:Class ;
+    rdfs:label "plutrux"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "An object that gives light."@en .
+
+:Mevuk a owl:Class ;
+    rdfs:label "mevuk"@en ;
+    rdfs:subClassOf :Desrus ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, woven from the fleece of sheep."@en .
+
+:Trimkros a owl:Class ;
+    rdfs:label "trimkros"@en ;
+    skos:definition "Any object in the collection."@en .
+
+:Krilvi a owl:Class ;
+    rdfs:label "krilvi"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "A hollow object for holding things."@en .
+

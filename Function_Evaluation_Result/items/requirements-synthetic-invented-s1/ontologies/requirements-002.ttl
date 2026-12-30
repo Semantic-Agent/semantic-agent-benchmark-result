@@ -1,0 +1,332 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/artefacts> a owl:Ontology .
+
+:Demgle a owl:Class ;
+    rdfs:label "demgle"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Desert ],
+        :Menur .
+
+:Demlekbur a :Site,
+        owl:NamedIndividual ;
+    rdfs:label "Demlekbur"@en .
+
+:Dirzu a owl:Class ;
+    rdfs:label "dirzu"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Glass ],
+        :Disurru .
+
+:Drorkres a owl:Class ;
+    rdfs:label "drorkres"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Trade ],
+        :Plumtor .
+
+:Gemgak a owl:Class ;
+    rdfs:label "gemgak"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Painting ],
+        :Vordu .
+
+:Limimplun a :Site,
+        owl:NamedIndividual ;
+    rdfs:label "Limimplun"@en .
+
+:Mevuk a owl:Class ;
+    rdfs:label "mevuk"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Wool ],
+        :Rensuval .
+
+:Molnik a owl:Class ;
+    rdfs:label "molnik"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Bronze ],
+        :Disurru .
+
+:Nindrak a owl:Class ;
+    rdfs:label "nindrak"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Clay ],
+        :Bralnom .
+
+:Object001 a :Lukgunnom,
+        owl:NamedIndividual ;
+    rdfs:label "object 001"@en .
+
+:Object002 a :Tutro,
+        owl:NamedIndividual ;
+    rdfs:label "object 002"@en .
+
+:Object003 a :Menur,
+        owl:NamedIndividual ;
+    rdfs:label "object 003"@en .
+
+:Object004 a :Plinsum,
+        owl:NamedIndividual ;
+    rdfs:label "object 004"@en .
+
+:Object005 a :Gargo,
+        owl:NamedIndividual ;
+    rdfs:label "object 005"@en .
+
+:Object006 a :Ludim,
+        owl:NamedIndividual ;
+    rdfs:label "object 006"@en .
+
+:Object007 a :Dumlax,
+        owl:NamedIndividual ;
+    rdfs:label "object 007"@en .
+
+:Object008 a :Nolko,
+        owl:NamedIndividual ;
+    rdfs:label "object 008"@en .
+
+:Object009 a :Disurru,
+        owl:NamedIndividual ;
+    rdfs:label "object 009"@en .
+
+:Object010 a :Tutro,
+        owl:NamedIndividual ;
+    rdfs:label "object 010"@en .
+
+:Object011 a :Plumtor,
+        owl:NamedIndividual ;
+    rdfs:label "object 011"@en .
+
+:Object012 a :Rumnirzok,
+        owl:NamedIndividual ;
+    rdfs:label "object 012"@en .
+
+:Object013 a :Plunplir,
+        owl:NamedIndividual ;
+    rdfs:label "object 013"@en .
+
+:Object014 a :Lukgunnom,
+        owl:NamedIndividual ;
+    rdfs:label "object 014"@en .
+
+:Object015 a :Gemtrun,
+        owl:NamedIndividual ;
+    rdfs:label "object 015"@en .
+
+:Paluk a owl:Class ;
+    rdfs:label "paluk"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Wood ],
+        :Bralnom .
+
+:Plipax a :Site,
+        owl:NamedIndividual ;
+    rdfs:label "Plipax"@en .
+
+:Tuxkon a owl:Class ;
+    rdfs:label "tuxkon"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Gilding ],
+        :Zulol .
+
+:Vugles a owl:Class ;
+    rdfs:label "vugles"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Ritual ],
+        :Plumtor .
+
+:Vuxruro a owl:Class ;
+    rdfs:label "vuxruro"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Gilding ],
+        :Vordu .
+
+:Zimne a owl:Class ;
+    rdfs:label "zimne"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Engraving ],
+        :Zulol .
+
+:Bone a owl:Class ;
+    rdfs:label "bone"@en .
+
+:Coast a owl:Class ;
+    rdfs:label "coast"@en .
+
+:Engraving a owl:Class ;
+    rdfs:label "engraving"@en .
+
+:Gargo a owl:Class ;
+    rdfs:label "gargo"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Wool ],
+        :Bralnom .
+
+:Gemtrun a owl:Class ;
+    rdfs:label "gemtrun"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Coast ],
+        :Menur .
+
+:Glass a owl:Class ;
+    rdfs:label "glass"@en .
+
+:Highland a owl:Class ;
+    rdfs:label "highland"@en .
+
+:LargeSize a owl:Class ;
+    rdfs:label "large size"@en .
+
+:Ludim a owl:Class ;
+    rdfs:label "ludim"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Wood ],
+        :Disurru .
+
+:Painting a owl:Class ;
+    rdfs:label "painting"@en .
+
+:Plinsum a owl:Class ;
+    rdfs:label "plinsum"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Clay ],
+        :Rensuval .
+
+:Plunplir a owl:Class ;
+    rdfs:label "plunplir"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :SmallSize ],
+        :Nolko .
+
+:Ritual a owl:Class ;
+    rdfs:label "ritual"@en .
+
+:Rumnirzok a owl:Class ;
+    rdfs:label "rumnirzok"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Clay ],
+        :Disurru .
+
+:SmallSize a owl:Class ;
+    rdfs:label "small size"@en .
+
+:Trade a owl:Class ;
+    rdfs:label "trade"@en .
+
+:Bronze a owl:Class ;
+    rdfs:label "bronze"@en .
+
+:Desert a owl:Class ;
+    rdfs:label "desert"@en .
+
+:Gilding a owl:Class ;
+    rdfs:label "gilding"@en .
+
+:Lukgunnom a owl:Class ;
+    rdfs:label "lukgunnom"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Bronze ],
+        :Rensuval .
+
+:Tutro a owl:Class ;
+    rdfs:label "tutro"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Bone ],
+        :Bralnom .
+
+:Vordu a owl:Class ;
+    rdfs:label "vordu"@en ;
+    rdfs:subClassOf :Zullik .
+
+:Wood a owl:Class ;
+    rdfs:label "wood"@en .
+
+:Wool a owl:Class ;
+    rdfs:label "wool"@en .
+
+:Zulol a owl:Class ;
+    rdfs:label "zulol"@en ;
+    rdfs:subClassOf :Zullik .
+
+:ofSize a owl:ObjectProperty ;
+    rdfs:label "of size"@en .
+
+:usedIn a owl:ObjectProperty ;
+    rdfs:label "used in"@en .
+
+:Clay a owl:Class ;
+    rdfs:label "clay"@en .
+
+:Dumlax a owl:Class ;
+    rdfs:label "dumlax"@en ;
+    rdfs:subClassOf :Zullik .
+
+:Menur a owl:Class ;
+    rdfs:label "menur"@en ;
+    rdfs:subClassOf :Zullik .
+
+:Nolko a owl:Class ;
+    rdfs:label "nolko"@en ;
+    rdfs:subClassOf :Zullik .
+
+:Plumtor a owl:Class ;
+    rdfs:label "plumtor"@en ;
+    rdfs:subClassOf :Zullik .
+
+:Rensuval a owl:Class ;
+    rdfs:label "rensuval"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :LargeSize ],
+        :Nolko .
+
+:Site a owl:Class ;
+    rdfs:label "site"@en .
+
+:Bralnom a owl:Class ;
+    rdfs:label "bralnom"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Desert ],
+        :Dumlax .
+
+:decoratedBy a owl:ObjectProperty ;
+    rdfs:label "decorated by"@en .
+
+:producedIn a owl:ObjectProperty ;
+    rdfs:label "produced in"@en .
+
+:Disurru a owl:Class ;
+    rdfs:label "disurru"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Highland ],
+        :Dumlax .
+
+:Zullik a owl:Class ;
+    rdfs:label "zullik"@en .
+
+:madeOf a owl:ObjectProperty ;
+    rdfs:label "made of"@en .
+

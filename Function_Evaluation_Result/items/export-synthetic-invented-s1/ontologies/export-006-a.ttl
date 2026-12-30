@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:Daxfon a owl:Class ;
+    rdfs:label "daxfon"@en ;
+    rdfs:subClassOf :Falevo ;
+    skos:definition "A musical instrument."@en .
+
+:Ferdrel a owl:Class ;
+    rdfs:label "ferdrel"@en ;
+    rdfs:subClassOf :Sokrok ;
+    skos:definition "A vessel, made of wool."@en .
+
+:Gorekrul a owl:Class ;
+    rdfs:label "gorekrul"@en ;
+    rdfs:subClassOf :Falevo ;
+    skos:definition "A garment."@en .
+
+:Kimbi a owl:Class ;
+    rdfs:label "kimbi"@en ;
+    rdfs:subClassOf :Sokrok ;
+    skos:definition "A vessel, made of wood."@en .
+
+:Lurdan a owl:Class ;
+    rdfs:label "lurdan"@en ;
+    rdfs:subClassOf :Falevo ;
+    skos:definition "A seal."@en .
+
+:Mixnul a owl:Class ;
+    rdfs:label "mixnul"@en ;
+    rdfs:subClassOf :Morfor ;
+    skos:definition "A blade, made of glass."@en .
+
+:Pelsas a owl:Class ;
+    rdfs:label "pelsas"@en ;
+    rdfs:subClassOf :Falevo ;
+    skos:definition "A lamp."@en .
+
+:Tramem a owl:Class ;
+    rdfs:label "tramem"@en ;
+    rdfs:subClassOf :Morfor ;
+    skos:definition "A blade, made of wood."@en .
+
+:Zitrorgak a owl:Class ;
+    rdfs:label "zitrorgak"@en ;
+    rdfs:subClassOf :Sokrok ;
+    skos:definition "A vessel, made of glass."@en .
+
+:Morfor a owl:Class ;
+    rdfs:label "morfor"@en ;
+    rdfs:subClassOf :Falevo ;
+    skos:definition "A blade."@en .
+
+:Sokrok a owl:Class ;
+    rdfs:label "sokrok"@en ;
+    rdfs:subClassOf :Falevo ;
+    skos:definition "A vessel."@en .
+
+:Falevo a owl:Class ;
+    rdfs:label "falevo"@en ;
+    skos:definition "Any object in the collection."@en .
+

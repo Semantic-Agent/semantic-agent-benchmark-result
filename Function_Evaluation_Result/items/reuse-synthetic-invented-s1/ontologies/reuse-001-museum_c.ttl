@@ -1,0 +1,126 @@
+@prefix : <http://example.org/museum_c#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/museum_c> a owl:Ontology .
+
+:Bolgu a owl:Class ;
+    rdfs:label "bolgu"@en ;
+    rdfs:subClassOf :Gangan ;
+    skos:definition "A vessel, from the desert, made of clay."@en .
+
+:Glargen a owl:Class ;
+    rdfs:label "glargen"@en ;
+    rdfs:subClassOf :Glurze ;
+    skos:definition "A seal, as tall as a person, made of bronze."@en .
+
+:Glebussus a owl:Class ;
+    rdfs:label "glebussus"@en ;
+    rdfs:subClassOf :Gangan ;
+    skos:definition "A vessel, from the desert, made of wood."@en .
+
+:Glunpir a owl:Class ;
+    rdfs:label "glunpir"@en ;
+    rdfs:subClassOf :Mukgluk ;
+    skos:definition "A garment, with gilded decoration."@en .
+
+:Guskal a owl:Class ;
+    rdfs:label "guskal"@en ;
+    rdfs:subClassOf :Gangan ;
+    skos:definition "A vessel, from the desert, made of wool."@en .
+
+:Kaxden a owl:Class ;
+    rdfs:label "kaxden"@en ;
+    rdfs:subClassOf :Nesris ;
+    skos:definition "A lamp, from the coast."@en .
+
+:Kenmekam a owl:Class ;
+    rdfs:label "kenmekam"@en ;
+    rdfs:subClassOf :Glurze ;
+    skos:definition "A seal, as tall as a person, made of clay."@en .
+
+:Kisku a owl:Class ;
+    rdfs:label "kisku"@en ;
+    rdfs:subClassOf :Plimvor ;
+    skos:definition "A blade, with engraved decoration."@en .
+
+:Laxzapli a owl:Class ;
+    rdfs:label "laxzapli"@en ;
+    rdfs:subClassOf :Gekplupla ;
+    skos:definition "A musical instrument, used in trade."@en .
+
+:Marix a owl:Class ;
+    rdfs:label "marix"@en ;
+    rdfs:subClassOf :Nesris ;
+    skos:definition "A lamp, from the desert."@en .
+
+:Mumikzon a owl:Class ;
+    rdfs:label "mumikzon"@en ;
+    rdfs:subClassOf :Gangan ;
+    skos:definition "A vessel, from the highlands, made of clay."@en .
+
+:Pegemkrus a owl:Class ;
+    rdfs:label "pegemkrus"@en ;
+    rdfs:subClassOf :Mukgluk ;
+    skos:definition "A garment, with painted decoration."@en .
+
+:Sixpakres a owl:Class ;
+    rdfs:label "sixpakres"@en ;
+    rdfs:subClassOf :Gangan ;
+    skos:definition "A vessel, from the highlands, made of bronze."@en .
+
+:Taplel a owl:Class ;
+    rdfs:label "taplel"@en ;
+    rdfs:subClassOf :Gangan ;
+    skos:definition "A vessel, from the highlands, made of glass."@en .
+
+:Tumglol a owl:Class ;
+    rdfs:label "tumglol"@en ;
+    rdfs:subClassOf :Gangan ;
+    skos:definition "A vessel, from the desert, made of bone."@en .
+
+:Zegem a owl:Class ;
+    rdfs:label "zegem"@en ;
+    rdfs:subClassOf :Gangan ;
+    skos:definition "A vessel, from the highlands, made of wood."@en .
+
+:Fimlulfan a owl:Class ;
+    rdfs:label "fimlulfan"@en ;
+    rdfs:subClassOf :Plidrus ;
+    skos:definition "A seal."@en .
+
+:Gekplupla a owl:Class ;
+    rdfs:label "gekplupla"@en ;
+    rdfs:subClassOf :Plidrus ;
+    skos:definition "A musical instrument."@en .
+
+:Plimvor a owl:Class ;
+    rdfs:label "plimvor"@en ;
+    rdfs:subClassOf :Plidrus ;
+    skos:definition "A blade."@en .
+
+:Glurze a owl:Class ;
+    rdfs:label "glurze"@en ;
+    rdfs:subClassOf :Fimlulfan ;
+    skos:definition "A seal, as tall as a person."@en .
+
+:Mukgluk a owl:Class ;
+    rdfs:label "mukgluk"@en ;
+    rdfs:subClassOf :Plidrus ;
+    skos:definition "A garment."@en .
+
+:Nesris a owl:Class ;
+    rdfs:label "nesris"@en ;
+    rdfs:subClassOf :Plidrus ;
+    skos:definition "A lamp."@en .
+
+:Plidrus a owl:Class ;
+    rdfs:label "plidrus"@en ;
+    skos:definition "Any object in the collection."@en .
+
+:Gangan a owl:Class ;
+    rdfs:label "gangan"@en ;
+    rdfs:subClassOf :Plidrus ;
+    skos:definition "A vessel."@en .
+

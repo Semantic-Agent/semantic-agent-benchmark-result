@@ -1,0 +1,91 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Baplur a owl:Class ;
+    rdfs:label "baplur"@en ;
+    rdfs:subClassOf :Lukki ;
+    skos:definition "Something worn on the body, coloured on its surface."@en .
+
+:Funrokix a owl:Class ;
+    rdfs:label "funrokix"@en ;
+    rdfs:subClassOf :Zeksigo ;
+    skos:definition "An object pressed into wax to leave a mark, no larger than a fist."@en .
+
+:Gemtrun a owl:Class ;
+    rdfs:label "gemtrun"@en ;
+    rdfs:subClassOf :Banbi ;
+    skos:definition "An object that gives light, produced beside the sea."@en .
+
+:Gloknuluk a owl:Class ;
+    rdfs:label "gloknuluk"@en ;
+    rdfs:subClassOf :Zeksigo ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult."@en .
+
+:Molnik a owl:Class ;
+    rdfs:label "molnik"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A hollow object for holding things, produced in the mountains, cast from copper and tin."@en .
+
+:Noxtis a owl:Class ;
+    rdfs:label "noxtis"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A hollow object for holding things, produced in the mountains, carved from timber."@en .
+
+:Rasmu a owl:Class ;
+    rdfs:label "rasmu"@en ;
+    rdfs:subClassOf :Plumtor ;
+    skos:definition "An object for making music, meant for religious ceremonies."@en .
+
+:Zoplos a owl:Class ;
+    rdfs:label "zoplos"@en ;
+    rdfs:subClassOf :Lukki ;
+    skos:definition "Something worn on the body, covered in a thin layer of gold."@en .
+
+:Zuksalpin a owl:Class ;
+    rdfs:label "zuksalpin"@en ;
+    rdfs:subClassOf :Zulol ;
+    skos:definition "An object with a cutting edge, with lines cut into it."@en .
+
+:Banbi a owl:Class ;
+    rdfs:label "banbi"@en ;
+    rdfs:subClassOf :Drakri ;
+    skos:definition "An object that gives light."@en .
+
+:Dumlax a owl:Class ;
+    rdfs:label "dumlax"@en ;
+    rdfs:subClassOf :Drakri ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Plumtor a owl:Class ;
+    rdfs:label "plumtor"@en ;
+    rdfs:subClassOf :Drakri ;
+    skos:definition "An object for making music."@en .
+
+:Zulol a owl:Class ;
+    rdfs:label "zulol"@en ;
+    rdfs:subClassOf :Drakri ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Disurru a owl:Class ;
+    rdfs:label "disurru"@en ;
+    rdfs:subClassOf :Dumlax ;
+    skos:definition "A hollow object for holding things, produced in the mountains."@en .
+
+:Lukki a owl:Class ;
+    rdfs:label "lukki"@en ;
+    rdfs:subClassOf :Drakri ;
+    skos:definition "Something worn on the body."@en .
+
+:Zeksigo a owl:Class ;
+    rdfs:label "zeksigo"@en ;
+    rdfs:subClassOf :Drakri ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Drakri a owl:Class ;
+    rdfs:label "drakri"@en ;
+    skos:definition "Any object in the collection."@en .
+

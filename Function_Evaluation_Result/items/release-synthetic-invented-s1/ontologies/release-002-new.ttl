@@ -1,0 +1,165 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/artefacts> a owl:Ontology .
+
+:C010 a owl:Class ;
+    rdfs:label "titrus"@en ;
+    rdfs:subClassOf :C007 ;
+    skos:definition "A lamp, from the coast."@en .
+
+:C011 a owl:Class ;
+    rdfs:label "demgle"@en ;
+    rdfs:subClassOf :C007 ;
+    skos:definition "A lamp, from the desert."@en .
+
+:C012 a owl:Class ;
+    rdfs:label "zimne"@en ;
+    rdfs:subClassOf :C003 ;
+    skos:definition "A blade, with engraved decoration."@en .
+
+:C013 a owl:Class ;
+    rdfs:label "tuxkon"@en ;
+    rdfs:subClassOf :C003 ;
+    skos:definition "A blade, with gilded decoration."@en .
+
+:C015 a owl:Class ;
+    rdfs:label "vuxruro"@en ;
+    rdfs:subClassOf :C004 ;
+    skos:definition "A garment, with gilded decoration."@en .
+
+:C016 a owl:Class ;
+    rdfs:label "vugles"@en ;
+    rdfs:subClassOf :C005 ;
+    skos:definition "A musical instrument, used in ritual."@en .
+
+:C017 a owl:Class ;
+    rdfs:label "nuluk"@en ;
+    rdfs:subClassOf :C005 ;
+    skos:definition "A musical instrument, used in trade."@en .
+
+:C018 a owl:Class ;
+    rdfs:label "plunplir"@en ;
+    rdfs:subClassOf :C006 ;
+    skos:definition "A seal, small enough for one hand."@en .
+
+:C020 a owl:Class ;
+    rdfs:label "rumnirzok"@en ;
+    rdfs:subClassOf :C008 ;
+    skos:definition "A vessel, from the highlands, made of clay."@en .
+
+:C021 a owl:Class ;
+    rdfs:label "molnik"@en ;
+    rdfs:subClassOf :C008 ;
+    skos:definition "A vessel, from the highlands, made of bronze."@en .
+
+:C022 a owl:Class ;
+    rdfs:label "ludim"@en ;
+    rdfs:subClassOf :C008 ;
+    skos:definition "A vessel, from the highlands, made of wood."@en .
+
+:C023 a owl:Class ;
+    rdfs:label "dirzu"@en ;
+    rdfs:subClassOf :C008 ;
+    skos:definition "A vessel, from the highlands, made of glass."@en .
+
+:C024 a owl:Class ;
+    rdfs:label "plinsum"@en ;
+    rdfs:subClassOf :C019 ;
+    skos:definition "A seal, as tall as a person, made of clay."@en .
+
+:C025 a owl:Class ;
+    rdfs:label "lukgunnom"@en ;
+    rdfs:subClassOf :C019 ;
+    skos:definition "A seal, as tall as a person, made of bronze."@en .
+
+:C026 a owl:Class ;
+    rdfs:label "mevuk"@en ;
+    rdfs:subClassOf :C019 ;
+    skos:definition "A seal, as tall as a person, made of wool."@en .
+
+:C027 a owl:Class ;
+    rdfs:label "nindrak"@en ;
+    rdfs:subClassOf :C009 ;
+    skos:definition "A vessel, from the desert, made of clay."@en .
+
+:C028 a owl:Class ;
+    rdfs:label "paluk"@en ;
+    rdfs:subClassOf :C009 ;
+    skos:definition "A vessel, from the desert, made of wood."@en .
+
+:C029 a owl:Class ;
+    rdfs:label "tutro"@en ;
+    rdfs:subClassOf :C009 ;
+    skos:definition "A vessel, from the desert, made of bone."@en .
+
+:C030 a owl:Class ;
+    rdfs:label "gargo"@en ;
+    rdfs:subClassOf :C009 ;
+    skos:definition "A vessel, from the desert, made of wool."@en .
+
+:C530 a owl:Class ;
+    rdfs:label "noxtis"@en ;
+    rdfs:subClassOf :C014 .
+
+:C930 a owl:Class ;
+    rdfs:label "funrokix"@en ;
+    rdfs:subClassOf :C006 ;
+    skos:definition "A nolko that was never finished."@en .
+
+:C014 a owl:Class ;
+    rdfs:label "gemgak"@en ;
+    rdfs:subClassOf :C004 ;
+    skos:definition "A garment, with painted decoration."@en .
+
+:C002 a owl:Class ;
+    rdfs:label "dumlax"@en ;
+    rdfs:subClassOf :C001 ;
+    skos:definition "A vessel."@en .
+
+:C003 a owl:Class ;
+    rdfs:label "zulol"@en ;
+    rdfs:subClassOf :C001 ;
+    skos:definition "A blade."@en .
+
+:C004 a owl:Class ;
+    rdfs:label "vordu"@en ;
+    rdfs:subClassOf :C001 ;
+    skos:definition "A garment."@en .
+
+:C005 a owl:Class ;
+    rdfs:label "plumtor"@en ;
+    rdfs:subClassOf :C001 ;
+    skos:definition "A musical instrument."@en .
+
+:C007 a owl:Class ;
+    rdfs:label "menur"@en ;
+    rdfs:subClassOf :C001 ;
+    skos:definition "A lamp."@en .
+
+:C006 a owl:Class ;
+    rdfs:label "nolko"@en ;
+    rdfs:subClassOf :C001 ;
+    skos:definition "A seal."@en .
+
+:C019 a owl:Class ;
+    rdfs:label "rensuval"@en ;
+    rdfs:subClassOf :C006 ;
+    skos:definition "A seal, as tall as a person."@en .
+
+:C008 a owl:Class ;
+    rdfs:label "disurru"@en ;
+    rdfs:subClassOf :C002 ;
+    skos:definition "A vessel, from the highlands."@en .
+
+:C009 a owl:Class ;
+    rdfs:label "bralnom"@en ;
+    rdfs:subClassOf :C002 ;
+    skos:definition "A vessel, from the desert."@en .
+
+:C001 a owl:Class ;
+    rdfs:label "zullik"@en ;
+    skos:definition "Any object in the collection."@en .
+

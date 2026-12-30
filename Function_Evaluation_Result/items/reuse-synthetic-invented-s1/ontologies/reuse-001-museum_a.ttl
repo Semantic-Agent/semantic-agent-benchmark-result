@@ -1,0 +1,136 @@
+@prefix : <http://example.org/museum_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/museum_a> a owl:Ontology .
+
+:Benas a owl:Class ;
+    rdfs:label "benas"@en ;
+    rdfs:subClassOf :Noxtis ;
+    skos:definition "A lamp, from the desert."@en .
+
+:Dekru a owl:Class ;
+    rdfs:label "dekru"@en ;
+    rdfs:subClassOf :Drilbrel ;
+    skos:definition "A seal, as tall as a person, made of wool."@en .
+
+:Feglo a owl:Class ;
+    rdfs:label "feglo"@en ;
+    rdfs:subClassOf :Trufo ;
+    skos:definition "A vessel, from the highlands, made of bronze."@en .
+
+:Kremlus a owl:Class ;
+    rdfs:label "kremlus"@en ;
+    rdfs:subClassOf :Kibre ;
+    skos:definition "A garment, with gilded decoration."@en .
+
+:Kruxsom a owl:Class ;
+    rdfs:label "kruxsom"@en ;
+    rdfs:subClassOf :Kibre ;
+    skos:definition "A garment, with painted decoration."@en .
+
+:Masnolrik a owl:Class ;
+    rdfs:label "masnolrik"@en ;
+    rdfs:subClassOf :Trufo ;
+    skos:definition "A vessel, from the highlands, made of glass."@en .
+
+:Paxkonto a owl:Class ;
+    rdfs:label "paxkonto"@en ;
+    rdfs:subClassOf :Funrokix ;
+    skos:definition "A musical instrument, used in trade."@en .
+
+:Pelrextox a owl:Class ;
+    rdfs:label "pelrextox"@en ;
+    rdfs:subClassOf :Seplasek ;
+    skos:definition "A vessel, from the desert, made of bone."@en .
+
+:Pimtrox a owl:Class ;
+    rdfs:label "pimtrox"@en ;
+    rdfs:subClassOf :Seplasek ;
+    skos:definition "A vessel, from the desert, made of wood."@en .
+
+:Pipexplal a owl:Class ;
+    rdfs:label "pipexplal"@en ;
+    rdfs:subClassOf :Seplasek ;
+    skos:definition "A vessel, from the desert, made of clay."@en .
+
+:Saxbru a owl:Class ;
+    rdfs:label "saxbru"@en ;
+    rdfs:subClassOf :Trufo ;
+    skos:definition "A vessel, from the highlands, made of clay."@en .
+
+:Torglir a owl:Class ;
+    rdfs:label "torglir"@en ;
+    rdfs:subClassOf :Trufo ;
+    skos:definition "A vessel, from the highlands, made of wood."@en .
+
+:Trimu a owl:Class ;
+    rdfs:label "trimu"@en ;
+    rdfs:subClassOf :Drilbrel ;
+    skos:definition "A seal, as tall as a person, made of clay."@en .
+
+:Vexbas a owl:Class ;
+    rdfs:label "vexbas"@en ;
+    rdfs:subClassOf :Kilsosbus ;
+    skos:definition "A blade, with engraved decoration."@en .
+
+:Zekkonom a owl:Class ;
+    rdfs:label "zekkonom"@en ;
+    rdfs:subClassOf :Kilsosbus ;
+    skos:definition "A blade, with gilded decoration."@en .
+
+:Zultrilba a owl:Class ;
+    rdfs:label "zultrilba"@en ;
+    rdfs:subClassOf :Drilbrel ;
+    skos:definition "A seal, as tall as a person, made of bronze."@en .
+
+:Funrokix a owl:Class ;
+    rdfs:label "funrokix"@en ;
+    rdfs:subClassOf :Trenbem ;
+    skos:definition "A musical instrument."@en .
+
+:Gloknuluk a owl:Class ;
+    rdfs:label "gloknuluk"@en ;
+    rdfs:subClassOf :Trenbem ;
+    skos:definition "A seal."@en .
+
+:Noxtis a owl:Class ;
+    rdfs:label "noxtis"@en ;
+    rdfs:subClassOf :Trenbem ;
+    skos:definition "A lamp."@en .
+
+:Kibre a owl:Class ;
+    rdfs:label "kibre"@en ;
+    rdfs:subClassOf :Trenbem ;
+    skos:definition "A garment."@en .
+
+:Kilsosbus a owl:Class ;
+    rdfs:label "kilsosbus"@en ;
+    rdfs:subClassOf :Trenbem ;
+    skos:definition "A blade."@en .
+
+:Plunna a owl:Class ;
+    rdfs:label "plunna"@en ;
+    rdfs:subClassOf :Trenbem ;
+    skos:definition "A vessel."@en .
+
+:Drilbrel a owl:Class ;
+    rdfs:label "drilbrel"@en ;
+    rdfs:subClassOf :Gloknuluk ;
+    skos:definition "A seal, as tall as a person."@en .
+
+:Seplasek a owl:Class ;
+    rdfs:label "seplasek"@en ;
+    rdfs:subClassOf :Plunna ;
+    skos:definition "A vessel, from the desert."@en .
+
+:Trufo a owl:Class ;
+    rdfs:label "trufo"@en ;
+    rdfs:subClassOf :Plunna ;
+    skos:definition "A vessel, from the highlands."@en .
+
+:Trenbem a owl:Class ;
+    rdfs:label "trenbem"@en ;
+    skos:definition "Any object in the collection."@en .
+

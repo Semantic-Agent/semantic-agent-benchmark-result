@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Dekzax a owl:Class ;
+    rdfs:label "dekzax"@en ;
+    rdfs:subClassOf :Vuxruro ;
+    skos:definition "A hollow object for holding things, produced in the mountains."@en .
+
+:Demgle a owl:Class ;
+    rdfs:label "demgle"@en ;
+    rdfs:subClassOf :Tilti ;
+    skos:definition "An object that gives light, produced in the arid lands."@en .
+
+:Gemtrun a owl:Class ;
+    rdfs:label "gemtrun"@en ;
+    rdfs:subClassOf :Tilti ;
+    skos:definition "An object that gives light, produced beside the sea."@en .
+
+:Glaxmos a owl:Class ;
+    rdfs:label "glaxmos"@en ;
+    rdfs:subClassOf :Gemgak ;
+    skos:definition "Something worn on the body."@en .
+
+:Leglar a owl:Class ;
+    rdfs:label "leglar"@en ;
+    rdfs:subClassOf :Vuxruro ;
+    skos:definition "A hollow object for holding things, produced in the arid lands."@en .
+
+:Sosbextuk a owl:Class ;
+    rdfs:label "sosbextuk"@en ;
+    rdfs:subClassOf :Gemgak ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Zimne a owl:Class ;
+    rdfs:label "zimne"@en ;
+    rdfs:subClassOf :Pletor ;
+    skos:definition "An object with a cutting edge, with lines cut into it."@en .
+
+:Zoxnox a owl:Class ;
+    rdfs:label "zoxnox"@en ;
+    rdfs:subClassOf :Gemgak ;
+    skos:definition "An object for making music."@en .
+
+:Pletor a owl:Class ;
+    rdfs:label "pletor"@en ;
+    rdfs:subClassOf :Gemgak ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Tilti a owl:Class ;
+    rdfs:label "tilti"@en ;
+    rdfs:subClassOf :Gemgak ;
+    skos:definition "An object that gives light."@en .
+
+:Vuxruro a owl:Class ;
+    rdfs:label "vuxruro"@en ;
+    rdfs:subClassOf :Gemgak ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Gemgak a owl:Class ;
+    rdfs:label "gemgak"@en ;
+    skos:definition "Any object in the collection."@en .
+

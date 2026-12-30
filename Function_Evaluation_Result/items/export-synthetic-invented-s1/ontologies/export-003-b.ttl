@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Budafux a owl:Class ;
+    rdfs:label "budafux"@en ;
+    rdfs:subClassOf :Megonkrim ;
+    skos:definition "An object that gives light."@en .
+
+:Bulgutrus a owl:Class ;
+    rdfs:label "bulgutrus"@en ;
+    rdfs:subClassOf :Paste ;
+    skos:definition "An object with a cutting edge, formed from fired earth."@en .
+
+:Desrus a owl:Class ;
+    rdfs:label "desrus"@en ;
+    rdfs:subClassOf :Paste ;
+    skos:definition "An object with a cutting edge, blown from molten sand."@en .
+
+:Dorul a owl:Class ;
+    rdfs:label "dorul"@en ;
+    rdfs:subClassOf :Kruxsom ;
+    skos:definition "A hollow object for holding things, produced in the mountains."@en .
+
+:Liszon a owl:Class ;
+    rdfs:label "liszon"@en ;
+    rdfs:subClassOf :Kruxsom ;
+    skos:definition "A hollow object for holding things, produced in the arid lands."@en .
+
+:Roxnar a owl:Class ;
+    rdfs:label "roxnar"@en ;
+    rdfs:subClassOf :Kruxsom ;
+    skos:definition "A hollow object for holding things, produced beside the sea."@en .
+
+:Saxbru a owl:Class ;
+    rdfs:label "saxbru"@en ;
+    rdfs:subClassOf :Megonkrim ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Sirno a owl:Class ;
+    rdfs:label "sirno"@en ;
+    rdfs:subClassOf :Megonkrim ;
+    skos:definition "Something worn on the body."@en .
+
+:Veplu a owl:Class ;
+    rdfs:label "veplu"@en ;
+    rdfs:subClassOf :Megonkrim ;
+    skos:definition "An object for making music."@en .
+
+:Paste a owl:Class ;
+    rdfs:label "paste"@en ;
+    rdfs:subClassOf :Megonkrim ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Kruxsom a owl:Class ;
+    rdfs:label "kruxsom"@en ;
+    rdfs:subClassOf :Megonkrim ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Megonkrim a owl:Class ;
+    rdfs:label "megonkrim"@en ;
+    skos:definition "Any object in the collection."@en .
+

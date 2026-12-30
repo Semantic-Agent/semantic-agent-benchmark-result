@@ -1,0 +1,149 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+:Brandril a skos:Concept ;
+    skos:broader :Plasek ;
+    skos:definition "A vessel, small enough for one hand."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "brandril"@en .
+
+:Budafux a skos:Concept ;
+    skos:broader :Kruxsom ;
+    skos:definition "A seal, used for storage."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "budafux"@en .
+
+:Bulgutrus a skos:Concept ;
+    skos:broader :Zekkonom ;
+    skos:definition "A musical instrument, made of clay."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "bulgutrus"@en .
+
+:Desrus a skos:Concept ;
+    skos:broader :Kremlus ;
+    skos:definition "A lamp, from the highlands."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "desrus"@en .
+
+:Drertrem a skos:Concept ;
+    skos:broader :Vexbas ;
+    skos:definition "A garment, from the coast."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "drertrem"@en .
+
+:Fustra a skos:Concept ;
+    skos:broader :Benas ;
+    skos:definition "A blade, small enough for one hand."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "fustra"@en .
+
+:Gonkrim a skos:Concept ;
+    skos:broader :Lexbel ;
+    skos:definition "A vessel, as tall as a person, made of wood."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "gonkrim"@en .
+
+:Kaxbrar a skos:Concept ;
+    skos:broader :Benas ;
+    skos:definition "A blade, as tall as a person."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "kaxbrar"@en .
+
+:Liszon a skos:Concept ;
+    skos:broader :Kremlus ;
+    skos:definition "A lamp, from the coast."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "liszon"@en .
+
+:Paste a skos:Concept ;
+    skos:broader :Lexbel ;
+    skos:definition "A vessel, as tall as a person, made of glass."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "paste"@en .
+
+:Roxnar a skos:Concept ;
+    skos:broader :Kruxsom ;
+    skos:definition "A seal, used in trade."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "roxnar"@en .
+
+:Setrimu a skos:Concept ;
+    skos:broader :Vexbas ;
+    skos:definition "A garment, from the highlands."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "setrimu"@en .
+
+:Sirno a skos:Concept ;
+    skos:broader :Lexbel ;
+    skos:definition "A vessel, as tall as a person, made of wool."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "sirno"@en .
+
+:Troxkrik a skos:Concept ;
+    skos:broader :Lexbel ;
+    skos:definition "A vessel, as tall as a person, made of bronze."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "troxkrik"@en .
+
+:Zultrilba a skos:Concept ;
+    skos:broader :Vexbas ;
+    skos:definition "A garment, from the desert."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "zultrilba"@en .
+
+:Zumpam a skos:Concept ;
+    skos:broader :Zekkonom ;
+    skos:definition "A musical instrument, made of glass."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "zumpam"@en .
+
+:Benas a skos:Concept ;
+    skos:broader :Bramsa ;
+    skos:definition "A blade."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "benas"@en .
+
+:Kremlus a skos:Concept ;
+    skos:broader :Bramsa ;
+    skos:definition "A lamp."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "kremlus"@en .
+
+:Kruxsom a skos:Concept ;
+    skos:broader :Bramsa ;
+    skos:definition "A seal."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "kruxsom"@en .
+
+:Plasek a skos:Concept ;
+    skos:broader :Bramsa ;
+    skos:definition "A vessel."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "plasek"@en .
+
+:Zekkonom a skos:Concept ;
+    skos:broader :Bramsa ;
+    skos:definition "A musical instrument."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "zekkonom"@en .
+
+:Vexbas a skos:Concept ;
+    skos:broader :Bramsa ;
+    skos:definition "A garment."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "vexbas"@en .
+
+:Lexbel a skos:Concept ;
+    skos:broader :Plasek ;
+    skos:definition "A vessel, as tall as a person."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "lexbel"@en .
+
+:Bramsa a skos:Concept ;
+    skos:definition "Any object in the collection."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "bramsa"@en ;
+    skos:topConceptOf <http://example.org/collection_a> .
+
+<http://example.org/collection_a> a skos:ConceptScheme .
+

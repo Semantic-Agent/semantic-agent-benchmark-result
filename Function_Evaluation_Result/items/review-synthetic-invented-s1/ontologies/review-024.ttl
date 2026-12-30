@@ -1,0 +1,206 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/artefacts> a owl:Ontology .
+
+:Brelli a owl:Class ;
+    rdfs:label "brelli"@en ;
+    rdfs:subClassOf :Lalbal ;
+    skos:definition "A vessel, used for storage, from the desert, made of bronze."@en .
+
+:Brusfir a owl:Class ;
+    rdfs:label "brusfir"@en ;
+    rdfs:subClassOf :Drirli ;
+    skos:definition "A seal, with engraved decoration."@en .
+
+:Daksu a owl:Class ;
+    rdfs:label "daksu"@en ;
+    rdfs:subClassOf :Trisdrar ;
+    skos:definition "A garment, used in burial."@en .
+
+:Defaknux a owl:Class ;
+    rdfs:label "defaknux"@en ;
+    rdfs:subClassOf :Tolplus ;
+    skos:definition "A musical instrument, used for storage."@en .
+
+:Dexris a owl:Class ;
+    rdfs:label "dexris"@en ;
+    rdfs:subClassOf :Gufas ;
+    skos:definition "A vessel, used for storage, from the highlands."@en .
+
+:Fadre a owl:Class ;
+    rdfs:label "fadre"@en ;
+    rdfs:subClassOf :Nugon ;
+    skos:definition "A lamp, used for storage."@en .
+
+:Glasdrem a owl:Class ;
+    rdfs:label "glasdrem"@en ;
+    rdfs:subClassOf :Tolplus ;
+    skos:definition "A musical instrument, used in trade."@en .
+
+:Glidro a owl:Class ;
+    rdfs:label "glidro"@en ;
+    rdfs:subClassOf :Nugon ;
+    skos:definition "A lamp, used in burial."@en .
+
+:Golvimver a owl:Class ;
+    rdfs:label "golvimver"@en ;
+    rdfs:subClassOf :Trisdrar ;
+    skos:definition "A garment, used in ritual."@en .
+
+:Kesfe a owl:Class ;
+    rdfs:label "kesfe"@en ;
+    rdfs:subClassOf :Plamer ;
+    skos:definition "A blade, made of glass, used for storage."@en .
+
+:Konbra a owl:Class ;
+    rdfs:label "konbra"@en ;
+    rdfs:subClassOf :Kizen ;
+    skos:definition "A vessel, used in trade, made of clay."@en .
+
+:Kruvi a owl:Class ;
+    rdfs:label "kruvi"@en ;
+    rdfs:subClassOf :Kizen ;
+    skos:definition "A vessel, used in trade, made of bone."@en .
+
+:Laxpem a owl:Class ;
+    rdfs:label "laxpem"@en ;
+    rdfs:subClassOf :Plamer ;
+    skos:definition "A blade, made of glass, used in ritual."@en .
+
+:Mamkix a owl:Class ;
+    rdfs:label "mamkix"@en ;
+    rdfs:subClassOf :Drirli ;
+    skos:definition "A seal, with gilded decoration."@en .
+
+:Milzurvar a owl:Class ;
+    rdfs:label "milzurvar"@en ;
+    rdfs:subClassOf :Bonde ;
+    skos:definition "A lamp, used in trade, as tall as a person."@en .
+
+:Pilfux a owl:Class ;
+    rdfs:label "pilfux"@en ;
+    rdfs:subClassOf :Kruxbro ;
+    skos:definition "A blade, made of bronze."@en .
+
+:Pixdal a owl:Class ;
+    rdfs:label "pixdal"@en ;
+    rdfs:subClassOf :Lalbal ;
+    skos:definition "A vessel, used for storage, from the desert, made of glass."@en .
+
+:Plukkrox a owl:Class ;
+    rdfs:label "plukkrox"@en ;
+    rdfs:subClassOf :Druler ;
+    skos:definition "A lamp, used in trade, small enough for one hand, made of glass."@en .
+
+:Reknuglus a owl:Class ;
+    rdfs:label "reknuglus"@en ;
+    rdfs:subClassOf :Druler ;
+    skos:definition "A lamp, used in trade, small enough for one hand, made of wood."@en .
+
+:Rompiszux a owl:Class ;
+    rdfs:label "rompiszux"@en ;
+    rdfs:subClassOf :Trisdrar ;
+    skos:definition "A garment, used in trade."@en .
+
+:Rorzamvus a owl:Class ;
+    rdfs:label "rorzamvus"@en ;
+    rdfs:subClassOf :Gufas ;
+    skos:definition "A vessel, used for storage, from the coast."@en .
+
+:Texplurlu a owl:Class ;
+    rdfs:label "texplurlu"@en ;
+    rdfs:subClassOf :Tolplus ;
+    skos:definition "A musical instrument, used in burial."@en .
+
+:Tixtinko a owl:Class ;
+    rdfs:label "tixtinko"@en ;
+    rdfs:subClassOf :Nugon ;
+    skos:definition "A lamp, used in ritual."@en .
+
+:Trokar a owl:Class ;
+    rdfs:label "trokar"@en ;
+    rdfs:subClassOf :Kruxbro ;
+    skos:definition "A blade, made of wool."@en .
+
+:Vixken a owl:Class ;
+    rdfs:label "vixken"@en ;
+    rdfs:subClassOf :Plamer ;
+    skos:definition "A blade, made of glass, used in burial."@en .
+
+:Vonpom a owl:Class ;
+    rdfs:label "vonpom"@en ;
+    rdfs:subClassOf :Lalbal ;
+    skos:definition "A vessel, used for storage, from the desert, made of wool."@en .
+
+:Zoxgi a owl:Class ;
+    rdfs:label "zoxgi"@en ;
+    rdfs:subClassOf :Trisdrar ;
+    skos:definition "A garment, used for storage."@en .
+
+:Bonde a owl:Class ;
+    rdfs:label "bonde"@en ;
+    rdfs:subClassOf :Nugon ;
+    skos:definition "A lamp, used in trade."@en .
+
+:Drirli a owl:Class ;
+    rdfs:label "drirli"@en ;
+    rdfs:subClassOf :Rimso ;
+    skos:definition "A seal."@en .
+
+:Druler a owl:Class ;
+    rdfs:label "druler"@en ;
+    rdfs:subClassOf :Bonde ;
+    skos:definition "A lamp, used in trade, small enough for one hand."@en .
+
+:Kizen a owl:Class ;
+    rdfs:label "kizen"@en ;
+    rdfs:subClassOf :Zarnixfe ;
+    skos:definition "A vessel, used in trade."@en .
+
+:Zarnixfe a owl:Class ;
+    rdfs:label "zarnixfe"@en ;
+    rdfs:subClassOf :Rimso ;
+    skos:definition "A vessel."@en .
+
+:Gufas a owl:Class ;
+    rdfs:label "gufas"@en ;
+    rdfs:subClassOf :Zarnixfe ;
+    skos:definition "A vessel, used for storage."@en .
+
+:Kruxbro a owl:Class ;
+    rdfs:label "kruxbro"@en ;
+    rdfs:subClassOf :Rimso ;
+    skos:definition "A blade."@en .
+
+:Lalbal a owl:Class ;
+    rdfs:label "lalbal"@en ;
+    rdfs:subClassOf :Gufas ;
+    skos:definition "A vessel, used for storage, from the desert."@en .
+
+:Plamer a owl:Class ;
+    rdfs:label "plamer"@en ;
+    rdfs:subClassOf :Kruxbro ;
+    skos:definition "A blade, made of glass."@en .
+
+:Tolplus a owl:Class ;
+    rdfs:label "tolplus"@en ;
+    rdfs:subClassOf :Rimso ;
+    skos:definition "A musical instrument."@en .
+
+:Nugon a owl:Class ;
+    rdfs:label "nugon"@en ;
+    rdfs:subClassOf :Rimso ;
+    skos:definition "A lamp."@en .
+
+:Trisdrar a owl:Class ;
+    rdfs:label "trisdrar"@en ;
+    rdfs:subClassOf :Rimso ;
+    skos:definition "A garment."@en .
+
+:Rimso a owl:Class ;
+    rdfs:label "rimso"@en ;
+    skos:definition "Any object in the collection."@en .
+

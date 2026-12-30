@@ -1,0 +1,166 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Belglar a owl:Class ;
+    rdfs:label "belglar"@en ;
+    rdfs:subClassOf :Taglar ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult."@en .
+
+:Bronge a owl:Class ;
+    rdfs:label "bronge"@en ;
+    rdfs:subClassOf :Vumek ;
+    skos:definition "An object for making music, meant for buying and selling, no larger than a fist."@en .
+
+:Bronrol a owl:Class ;
+    rdfs:label "bronrol"@en ;
+    rdfs:subClassOf :Tuntum ;
+    skos:definition "An object with a cutting edge, cast from copper and tin, meant for buying and selling, covered in a thin layer of gold."@en .
+
+:Brunpir a owl:Class ;
+    rdfs:label "brunpir"@en ;
+    rdfs:subClassOf :Filkix ;
+    skos:definition "Something worn on the body, with lines cut into it."@en .
+
+:Dallimmix a owl:Class ;
+    rdfs:label "dallimmix"@en ;
+    rdfs:subClassOf :Filkix ;
+    skos:definition "Something worn on the body, covered in a thin layer of gold."@en .
+
+:Drunplax a owl:Class ;
+    rdfs:label "drunplax"@en ;
+    rdfs:subClassOf :Pulkran ;
+    skos:definition "A hollow object for holding things, blown from molten sand."@en .
+
+:Ferdrel a owl:Class ;
+    rdfs:label "ferdrel"@en ;
+    rdfs:subClassOf :Vesvis ;
+    skos:definition "An object for making music, meant for religious ceremonies, reaching the height of an adult."@en .
+
+:Foxtrim a owl:Class ;
+    rdfs:label "foxtrim"@en ;
+    rdfs:subClassOf :Nosbrex ;
+    skos:definition "A hollow object for holding things, formed from fired earth, no larger than a fist."@en .
+
+:Glargen a owl:Class ;
+    rdfs:label "glargen"@en ;
+    rdfs:subClassOf :Taglar ;
+    skos:definition "An object pressed into wax to leave a mark, no larger than a fist."@en .
+
+:Guskal a owl:Class ;
+    rdfs:label "guskal"@en ;
+    rdfs:subClassOf :Trimnok ;
+    skos:definition "An object that gives light, reaching the height of an adult."@en .
+
+:Kimbi a owl:Class ;
+    rdfs:label "kimbi"@en ;
+    rdfs:subClassOf :Vumek ;
+    skos:definition "An object for making music, meant for buying and selling, reaching the height of an adult."@en .
+
+:Marix a owl:Class ;
+    rdfs:label "marix"@en ;
+    rdfs:subClassOf :Nosbrex ;
+    skos:definition "A hollow object for holding things, formed from fired earth, reaching the height of an adult."@en .
+
+:Mekam a owl:Class ;
+    rdfs:label "mekam"@en ;
+    rdfs:subClassOf :Zaxdre ;
+    skos:definition "An object with a cutting edge, cast from copper and tin, meant for religious ceremonies."@en .
+
+:Nibraxbim a owl:Class ;
+    rdfs:label "nibraxbim"@en ;
+    rdfs:subClassOf :Zaxdre ;
+    skos:definition "An object with a cutting edge, cut from the skeleton of an animal."@en .
+
+:Plalix a owl:Class ;
+    rdfs:label "plalix"@en ;
+    rdfs:subClassOf :Filkix ;
+    skos:definition "Something worn on the body, coloured on its surface."@en .
+
+:Rumser a owl:Class ;
+    rdfs:label "rumser"@en ;
+    rdfs:subClassOf :Danbrik ;
+    skos:definition "A hollow object for holding things, cut from the skeleton of an animal, coloured on its surface."@en .
+
+:Trokglor a owl:Class ;
+    rdfs:label "trokglor"@en ;
+    rdfs:subClassOf :Danbrik ;
+    skos:definition "A hollow object for holding things, cut from the skeleton of an animal, with lines cut into it."@en .
+
+:Tumglol a owl:Class ;
+    rdfs:label "tumglol"@en ;
+    rdfs:subClassOf :Trimnok ;
+    skos:definition "An object that gives light, no larger than a fist."@en .
+
+:Zitri a owl:Class ;
+    rdfs:label "zitri"@en ;
+    rdfs:subClassOf :Tuntum ;
+    skos:definition "An object with a cutting edge, cast from copper and tin, meant for buying and selling, coloured on its surface."@en .
+
+:Zitrorgak a owl:Class ;
+    rdfs:label "zitrorgak"@en ;
+    rdfs:subClassOf :Vesvis ;
+    skos:definition "An object for making music, meant for religious ceremonies, no larger than a fist."@en .
+
+:Danbrik a owl:Class ;
+    rdfs:label "danbrik"@en ;
+    rdfs:subClassOf :Pulkran ;
+    skos:definition "A hollow object for holding things, cut from the skeleton of an animal."@en .
+
+:Drudax a owl:Class ;
+    rdfs:label "drudax"@en ;
+    rdfs:subClassOf :Drazimni ;
+    skos:definition "An object for making music."@en .
+
+:Nosbrex a owl:Class ;
+    rdfs:label "nosbrex"@en ;
+    rdfs:subClassOf :Pulkran ;
+    skos:definition "A hollow object for holding things, formed from fired earth."@en .
+
+:Taglar a owl:Class ;
+    rdfs:label "taglar"@en ;
+    rdfs:subClassOf :Drazimni ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Trimnok a owl:Class ;
+    rdfs:label "trimnok"@en ;
+    rdfs:subClassOf :Drazimni ;
+    skos:definition "An object that gives light."@en .
+
+:Tuntum a owl:Class ;
+    rdfs:label "tuntum"@en ;
+    rdfs:subClassOf :Zaxdre ;
+    skos:definition "An object with a cutting edge, cast from copper and tin, meant for buying and selling."@en .
+
+:Vesvis a owl:Class ;
+    rdfs:label "vesvis"@en ;
+    rdfs:subClassOf :Drudax ;
+    skos:definition "An object for making music, meant for religious ceremonies."@en .
+
+:Vumek a owl:Class ;
+    rdfs:label "vumek"@en ;
+    rdfs:subClassOf :Drudax ;
+    skos:definition "An object for making music, meant for buying and selling."@en .
+
+:Filkix a owl:Class ;
+    rdfs:label "filkix"@en ;
+    rdfs:subClassOf :Drazimni ;
+    skos:definition "Something worn on the body."@en .
+
+:Pulkran a owl:Class ;
+    rdfs:label "pulkran"@en ;
+    rdfs:subClassOf :Drazimni ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Zaxdre a owl:Class ;
+    rdfs:label "zaxdre"@en ;
+    rdfs:subClassOf :Drazimni ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Drazimni a owl:Class ;
+    rdfs:label "drazimni"@en ;
+    skos:definition "Any object in the collection."@en .
+

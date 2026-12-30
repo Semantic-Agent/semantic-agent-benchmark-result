@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:Batrungla a owl:Class ;
+    rdfs:label "batrungla"@en ;
+    rdfs:subClassOf :Vundros ;
+    skos:definition "A blade, small enough for one hand."@en .
+
+:Dorex a owl:Class ;
+    rdfs:label "dorex"@en ;
+    rdfs:subClassOf :Tumte ;
+    skos:definition "A garment, with painted decoration."@en .
+
+:Gasto a owl:Class ;
+    rdfs:label "gasto"@en ;
+    rdfs:subClassOf :Feskalvol ;
+    skos:definition "A vessel, small enough for one hand."@en .
+
+:Gatrul a owl:Class ;
+    rdfs:label "gatrul"@en ;
+    rdfs:subClassOf :Perglax ;
+    skos:definition "A musical instrument."@en .
+
+:Minil a owl:Class ;
+    rdfs:label "minil"@en ;
+    rdfs:subClassOf :Feskalvol ;
+    skos:definition "A vessel, as tall as a person."@en .
+
+:Pisgik a owl:Class ;
+    rdfs:label "pisgik"@en ;
+    rdfs:subClassOf :Perglax ;
+    skos:definition "A lamp."@en .
+
+:Ramsik a owl:Class ;
+    rdfs:label "ramsik"@en ;
+    rdfs:subClassOf :Vundros ;
+    skos:definition "A blade, as tall as a person."@en .
+
+:Saxvox a owl:Class ;
+    rdfs:label "saxvox"@en ;
+    rdfs:subClassOf :Perglax ;
+    skos:definition "A seal."@en .
+
+:Tumte a owl:Class ;
+    rdfs:label "tumte"@en ;
+    rdfs:subClassOf :Perglax ;
+    skos:definition "A garment."@en .
+
+:Feskalvol a owl:Class ;
+    rdfs:label "feskalvol"@en ;
+    rdfs:subClassOf :Perglax ;
+    skos:definition "A vessel."@en .
+
+:Vundros a owl:Class ;
+    rdfs:label "vundros"@en ;
+    rdfs:subClassOf :Perglax ;
+    skos:definition "A blade."@en .
+
+:Perglax a owl:Class ;
+    rdfs:label "perglax"@en ;
+    skos:definition "Any object in the collection."@en .
+

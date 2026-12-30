@@ -1,0 +1,201 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/artefacts> a owl:Ontology .
+
+:Baplur a owl:Class ;
+    rdfs:label "baplur"@en ;
+    rdfs:subClassOf :Gemtrun ;
+    skos:definition "A lamp, from the coast, with engraved decoration."@en .
+
+:Benas a owl:Class ;
+    rdfs:label "benas"@en ;
+    rdfs:subClassOf :Lukgunnom ;
+    skos:definition "A seal, as tall as a person, made of bronze, from the highlands."@en .
+
+:Busdrem a owl:Class ;
+    rdfs:label "busdrem"@en ;
+    rdfs:subClassOf :Tutro ;
+    skos:definition "A vessel, from the desert, made of bone, used in burial."@en .
+
+:Dirzu a owl:Class ;
+    rdfs:label "dirzu"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A vessel, from the highlands, made of glass."@en .
+
+:Drorkres a owl:Class ;
+    rdfs:label "drorkres"@en ;
+    rdfs:subClassOf :Plumtor ;
+    skos:definition "A musical instrument, used in trade."@en .
+
+:Funrokix a owl:Class ;
+    rdfs:label "funrokix"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "A seal, as tall as a person, made of wool, used in ritual."@en .
+
+:Gargo a owl:Class ;
+    rdfs:label "gargo"@en ;
+    rdfs:subClassOf :Bralnom ;
+    skos:definition "A vessel, from the desert, made of wool."@en .
+
+:Gemgak a owl:Class ;
+    rdfs:label "gemgak"@en ;
+    rdfs:subClassOf :Vordu ;
+    skos:definition "A garment, with painted decoration."@en .
+
+:Gexpu a owl:Class ;
+    rdfs:label "gexpu"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "A seal, as tall as a person, made of wool, used for storage."@en .
+
+:Gloknuluk a owl:Class ;
+    rdfs:label "gloknuluk"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "A seal, as tall as a person, made of wool, used in trade."@en .
+
+:Ludim a owl:Class ;
+    rdfs:label "ludim"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A vessel, from the highlands, made of wood."@en .
+
+:Molnik a owl:Class ;
+    rdfs:label "molnik"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A vessel, from the highlands, made of bronze."@en .
+
+:Nindrak a owl:Class ;
+    rdfs:label "nindrak"@en ;
+    rdfs:subClassOf :Bralnom ;
+    skos:definition "A vessel, from the desert, made of clay."@en .
+
+:Noxtis a owl:Class ;
+    rdfs:label "noxtis"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "A seal, as tall as a person, made of wool, used in burial."@en .
+
+:Paluk a owl:Class ;
+    rdfs:label "paluk"@en ;
+    rdfs:subClassOf :Bralnom ;
+    skos:definition "A vessel, from the desert, made of wood."@en .
+
+:Plinsum a owl:Class ;
+    rdfs:label "plinsum"@en ;
+    rdfs:subClassOf :Rensuval ;
+    skos:definition "A seal, as tall as a person, made of clay."@en .
+
+:Plunplir a owl:Class ;
+    rdfs:label "plunplir"@en ;
+    rdfs:subClassOf :Nolko ;
+    skos:definition "A seal, small enough for one hand."@en .
+
+:Rumnirzok a owl:Class ;
+    rdfs:label "rumnirzok"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A vessel, from the highlands, made of clay."@en .
+
+:Seplasek a owl:Class ;
+    rdfs:label "seplasek"@en ;
+    rdfs:subClassOf :Lukgunnom ;
+    skos:definition "A seal, as tall as a person, made of bronze, from the coast."@en .
+
+:Tuxkon a owl:Class ;
+    rdfs:label "tuxkon"@en ;
+    rdfs:subClassOf :Zulol ;
+    skos:definition "A blade, with gilded decoration."@en .
+
+:Vennir a owl:Class ;
+    rdfs:label "vennir"@en ;
+    rdfs:subClassOf :Tutro ;
+    skos:definition "A vessel, from the desert, made of bone, used in trade."@en .
+
+:Vugles a owl:Class ;
+    rdfs:label "vugles"@en ;
+    rdfs:subClassOf :Plumtor ;
+    skos:definition "A musical instrument, used in ritual."@en .
+
+:Vuxruro a owl:Class ;
+    rdfs:label "vuxruro"@en ;
+    rdfs:subClassOf :Vordu ;
+    skos:definition "A garment, with gilded decoration."@en .
+
+:Zimne a owl:Class ;
+    rdfs:label "zimne"@en ;
+    rdfs:subClassOf :Zulol ;
+    skos:definition "A blade, with engraved decoration."@en .
+
+:Zuksalpin a owl:Class ;
+    rdfs:label "zuksalpin"@en ;
+    rdfs:subClassOf :Gemtrun ;
+    skos:definition "A lamp, from the coast, with painted decoration."@en .
+
+:Menur a owl:Class ;
+    rdfs:label "menur"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A lamp."@en .
+
+:Dumlax a owl:Class ;
+    rdfs:label "dumlax"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A vessel."@en .
+
+:Gemtrun a owl:Class ;
+    rdfs:label "gemtrun"@en ;
+    rdfs:subClassOf :Menur ;
+    skos:definition "A lamp, from the coast."@en .
+
+:Lukgunnom a owl:Class ;
+    rdfs:label "lukgunnom"@en ;
+    rdfs:subClassOf :Rensuval ;
+    skos:definition "A seal, as tall as a person, made of bronze."@en .
+
+:Nolko a owl:Class ;
+    rdfs:label "nolko"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A seal."@en .
+
+:Plumtor a owl:Class ;
+    rdfs:label "plumtor"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A musical instrument."@en .
+
+:Tutro a owl:Class ;
+    rdfs:label "tutro"@en ;
+    rdfs:subClassOf :Bralnom ;
+    skos:definition "A vessel, from the desert, made of bone."@en .
+
+:Vordu a owl:Class ;
+    rdfs:label "vordu"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A garment."@en .
+
+:Zulol a owl:Class ;
+    rdfs:label "zulol"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A blade."@en .
+
+:Rensuval a owl:Class ;
+    rdfs:label "rensuval"@en ;
+    rdfs:subClassOf :Nolko ;
+    skos:definition "A seal, as tall as a person."@en .
+
+:Bralnom a owl:Class ;
+    rdfs:label "bralnom"@en ;
+    rdfs:subClassOf :Dumlax ;
+    skos:definition "A vessel, from the desert."@en .
+
+:Disurru a owl:Class ;
+    rdfs:label "disurru"@en ;
+    rdfs:subClassOf :Dumlax ;
+    skos:definition "A vessel, from the highlands."@en .
+
+:Mevuk a owl:Class ;
+    rdfs:label "mevuk"@en ;
+    rdfs:subClassOf :Rensuval ;
+    skos:definition "A seal, as tall as a person, made of wool."@en .
+
+:Zullik a owl:Class ;
+    rdfs:label "zullik"@en ;
+    skos:definition "Any object in the collection."@en .
+

@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Bronge a owl:Class ;
+    rdfs:label "bronge"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "An object for making music."@en .
+
+:Druskas a owl:Class ;
+    rdfs:label "druskas"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "Something worn on the body."@en .
+
+:Gisplar a owl:Class ;
+    rdfs:label "gisplar"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "An object that gives light."@en .
+
+:Glannin a owl:Class ;
+    rdfs:label "glannin"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Lukgekplu a owl:Class ;
+    rdfs:label "lukgekplu"@en ;
+    rdfs:subClassOf :Krokkrem ;
+    skos:definition "An object with a cutting edge, meant for religious ceremonies."@en .
+
+:Menon a owl:Class ;
+    rdfs:label "menon"@en ;
+    rdfs:subClassOf :Krokkrem ;
+    skos:definition "An object with a cutting edge, meant for buying and selling."@en .
+
+:Morplu a owl:Class ;
+    rdfs:label "morplu"@en ;
+    rdfs:subClassOf :Glukbegin ;
+    skos:definition "A hollow object for holding things, woven from the fleece of sheep."@en .
+
+:Sason a owl:Class ;
+    rdfs:label "sason"@en ;
+    rdfs:subClassOf :Glukbegin ;
+    skos:definition "A hollow object for holding things, cast from copper and tin."@en .
+
+:Vorzex a owl:Class ;
+    rdfs:label "vorzex"@en ;
+    rdfs:subClassOf :Glukbegin ;
+    skos:definition "A hollow object for holding things, carved from timber."@en .
+
+:Krokkrem a owl:Class ;
+    rdfs:label "krokkrem"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Glukbegin a owl:Class ;
+    rdfs:label "glukbegin"@en ;
+    rdfs:subClassOf :Firba ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Firba a owl:Class ;
+    rdfs:label "firba"@en ;
+    skos:definition "Any object in the collection."@en .
+

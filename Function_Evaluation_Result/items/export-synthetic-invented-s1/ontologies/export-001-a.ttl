@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:Bralnom a owl:Class ;
+    rdfs:label "bralnom"@en ;
+    rdfs:subClassOf :Dumlax ;
+    skos:definition "A vessel, from the desert."@en .
+
+:Demgle a owl:Class ;
+    rdfs:label "demgle"@en ;
+    rdfs:subClassOf :Menur ;
+    skos:definition "A lamp, from the desert."@en .
+
+:Disurru a owl:Class ;
+    rdfs:label "disurru"@en ;
+    rdfs:subClassOf :Dumlax ;
+    skos:definition "A vessel, from the highlands."@en .
+
+:Gemtrun a owl:Class ;
+    rdfs:label "gemtrun"@en ;
+    rdfs:subClassOf :Menur ;
+    skos:definition "A lamp, from the coast."@en .
+
+:Nolko a owl:Class ;
+    rdfs:label "nolko"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A seal."@en .
+
+:Plumtor a owl:Class ;
+    rdfs:label "plumtor"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A musical instrument."@en .
+
+:Vordu a owl:Class ;
+    rdfs:label "vordu"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A garment."@en .
+
+:Zimne a owl:Class ;
+    rdfs:label "zimne"@en ;
+    rdfs:subClassOf :Zulol ;
+    skos:definition "A blade, with engraved decoration."@en .
+
+:Zulol a owl:Class ;
+    rdfs:label "zulol"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A blade."@en .
+
+:Dumlax a owl:Class ;
+    rdfs:label "dumlax"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A vessel."@en .
+
+:Menur a owl:Class ;
+    rdfs:label "menur"@en ;
+    rdfs:subClassOf :Zullik ;
+    skos:definition "A lamp."@en .
+
+:Zullik a owl:Class ;
+    rdfs:label "zullik"@en ;
+    skos:definition "Any object in the collection."@en .
+

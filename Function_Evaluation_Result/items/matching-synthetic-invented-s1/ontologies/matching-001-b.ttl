@@ -1,0 +1,166 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Budafux a owl:Class ;
+    rdfs:label "budafux"@en ;
+    rdfs:subClassOf :Torglir ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, formed from fired earth."@en .
+
+:Busdrem a owl:Class ;
+    rdfs:label "busdrem"@en ;
+    rdfs:subClassOf :Roxnar ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, cut from the skeleton of an animal, placed with the dead."@en .
+
+:Dekru a owl:Class ;
+    rdfs:label "dekru"@en ;
+    rdfs:subClassOf :Vordu ;
+    skos:definition "Something worn on the body, coloured on its surface."@en .
+
+:Demgle a owl:Class ;
+    rdfs:label "demgle"@en ;
+    rdfs:subClassOf :Feglo ;
+    skos:definition "An object that gives light, produced in the arid lands."@en .
+
+:Dorul a owl:Class ;
+    rdfs:label "dorul"@en ;
+    rdfs:subClassOf :Torglir ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, woven from the fleece of sheep."@en .
+
+:Forlatrux a owl:Class ;
+    rdfs:label "forlatrux"@en ;
+    rdfs:subClassOf :Dumlax ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, cast from copper and tin."@en .
+
+:Gexpu a owl:Class ;
+    rdfs:label "gexpu"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, woven from the fleece of sheep, meant to keep supplies."@en .
+
+:Labrix a owl:Class ;
+    rdfs:label "labrix"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A hollow object for holding things, produced in the mountains, formed from fired earth."@en .
+
+:Liszon a owl:Class ;
+    rdfs:label "liszon"@en ;
+    rdfs:subClassOf :Mevuk ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, woven from the fleece of sheep, meant for religious ceremonies."@en .
+
+:Ludim a owl:Class ;
+    rdfs:label "ludim"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A hollow object for holding things, produced in the mountains, carved from timber."@en .
+
+:Molnik a owl:Class ;
+    rdfs:label "molnik"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A hollow object for holding things, produced in the mountains, cast from copper and tin."@en .
+
+:Paluk a owl:Class ;
+    rdfs:label "paluk"@en ;
+    rdfs:subClassOf :Torglir ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, carved from timber."@en .
+
+:Pelrextox a owl:Class ;
+    rdfs:label "pelrextox"@en ;
+    rdfs:subClassOf :Dumlax ;
+    skos:definition "An object pressed into wax to leave a mark, no larger than a fist."@en .
+
+:Pimtrox a owl:Class ;
+    rdfs:label "pimtrox"@en ;
+    rdfs:subClassOf :Drilbrel ;
+    skos:definition "An object for making music, meant for religious ceremonies."@en .
+
+:Pipexplal a owl:Class ;
+    rdfs:label "pipexplal"@en ;
+    rdfs:subClassOf :Vordu ;
+    skos:definition "Something worn on the body, covered in a thin layer of gold."@en .
+
+:Pumrur a owl:Class ;
+    rdfs:label "pumrur"@en ;
+    rdfs:subClassOf :Disurru ;
+    skos:definition "A hollow object for holding things, produced in the mountains, blown from molten sand."@en .
+
+:Tezinves a owl:Class ;
+    rdfs:label "tezinves"@en ;
+    rdfs:subClassOf :Dumlax ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, formed from fired earth."@en .
+
+:Trimu a owl:Class ;
+    rdfs:label "trimu"@en ;
+    rdfs:subClassOf :Paxkonto ;
+    skos:definition "An object with a cutting edge, with lines cut into it."@en .
+
+:Zuksalpin a owl:Class ;
+    rdfs:label "zuksalpin"@en ;
+    rdfs:subClassOf :Masnolrik ;
+    skos:definition "An object that gives light, produced beside the sea, coloured on its surface."@en .
+
+:Zultrilba a owl:Class ;
+    rdfs:label "zultrilba"@en ;
+    rdfs:subClassOf :Paxkonto ;
+    skos:definition "An object with a cutting edge, covered in a thin layer of gold."@en .
+
+:Drilbrel a owl:Class ;
+    rdfs:label "drilbrel"@en ;
+    rdfs:subClassOf :Dovex ;
+    skos:definition "An object for making music."@en .
+
+:Masnolrik a owl:Class ;
+    rdfs:label "masnolrik"@en ;
+    rdfs:subClassOf :Feglo ;
+    skos:definition "An object that gives light, produced beside the sea."@en .
+
+:Roxnar a owl:Class ;
+    rdfs:label "roxnar"@en ;
+    rdfs:subClassOf :Torglir ;
+    skos:definition "A hollow object for holding things, produced in the arid lands, cut from the skeleton of an animal."@en .
+
+:Feglo a owl:Class ;
+    rdfs:label "feglo"@en ;
+    rdfs:subClassOf :Dovex ;
+    skos:definition "An object that gives light."@en .
+
+:Mevuk a owl:Class ;
+    rdfs:label "mevuk"@en ;
+    rdfs:subClassOf :Dumlax ;
+    skos:definition "An object pressed into wax to leave a mark, reaching the height of an adult, woven from the fleece of sheep."@en .
+
+:Nolko a owl:Class ;
+    rdfs:label "nolko"@en ;
+    rdfs:subClassOf :Dovex ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Paxkonto a owl:Class ;
+    rdfs:label "paxkonto"@en ;
+    rdfs:subClassOf :Dovex ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Vordu a owl:Class ;
+    rdfs:label "vordu"@en ;
+    rdfs:subClassOf :Dovex ;
+    skos:definition "Something worn on the body."@en .
+
+:Disurru a owl:Class ;
+    rdfs:label "disurru"@en ;
+    rdfs:subClassOf :Nolko ;
+    skos:definition "A hollow object for holding things, produced in the mountains."@en .
+
+:Dumlax a owl:Class ;
+    rdfs:label "dumlax"@en ;
+    rdfs:subClassOf :Dovex ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Torglir a owl:Class ;
+    rdfs:label "torglir"@en ;
+    rdfs:subClassOf :Nolko ;
+    skos:definition "A hollow object for holding things, produced in the arid lands."@en .
+
+:Dovex a owl:Class ;
+    rdfs:label "dovex"@en ;
+    skos:definition "Any object in the collection."@en .
+

@@ -1,0 +1,28 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+<http://example.org/collection_b#C001> a owl:Class ;
+    rdfs:label "CoberturaDePimentaoVerdePicante"@pt ;
+    rdfs:subClassOf <http://example.org/collection_b#C006> .
+
+<http://example.org/collection_b#C003> a owl:Class ;
+    rdfs:label "CoberturaDeJalapeno"@pt ;
+    rdfs:subClassOf <http://example.org/collection_b#C002> .
+
+<http://example.org/collection_b#C004> a owl:Class ;
+    rdfs:label "CoberturaDePimentaoDoce"@pt ;
+    rdfs:subClassOf <http://example.org/collection_b#C002> .
+
+<http://example.org/collection_b#C005> a owl:Class ;
+    rdfs:label "CoberturaPeperonata"@pt ;
+    rdfs:subClassOf <http://example.org/collection_b#C002> .
+
+<http://example.org/collection_b#C006> a owl:Class ;
+    rdfs:label "CoberturaDePimentaoVerde"@pt ;
+    rdfs:subClassOf <http://example.org/collection_b#C002> .
+
+<http://example.org/collection_b#C002> a owl:Class ;
+    rdfs:label "CoberturaDePimentao"@pt .
+

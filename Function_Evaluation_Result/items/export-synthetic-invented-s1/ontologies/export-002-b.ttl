@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Benas a owl:Class ;
+    rdfs:label "benas"@en ;
+    rdfs:subClassOf :Fikbem ;
+    skos:definition "An object with a cutting edge, carved from timber."@en .
+
+:Brokrasmu a owl:Class ;
+    rdfs:label "brokrasmu"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "An object for making music."@en .
+
+:Funrokix a owl:Class ;
+    rdfs:label "funrokix"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Gloknuluk a owl:Class ;
+    rdfs:label "gloknuluk"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "An object that gives light."@en .
+
+:Noxtis a owl:Class ;
+    rdfs:label "noxtis"@en ;
+    rdfs:subClassOf :Dirzu ;
+    skos:definition "A hollow object for holding things, meant to keep supplies."@en .
+
+:Senzo a owl:Class ;
+    rdfs:label "senzo"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "Something worn on the body."@en .
+
+:Seplasek a owl:Class ;
+    rdfs:label "seplasek"@en ;
+    rdfs:subClassOf :Fikbem ;
+    skos:definition "An object with a cutting edge, cast from copper and tin."@en .
+
+:Trufo a owl:Class ;
+    rdfs:label "trufo"@en ;
+    rdfs:subClassOf :Dirzu ;
+    skos:definition "A hollow object for holding things, placed with the dead."@en .
+
+:Zeksigo a owl:Class ;
+    rdfs:label "zeksigo"@en ;
+    rdfs:subClassOf :Dirzu ;
+    skos:definition "A hollow object for holding things, meant for buying and selling."@en .
+
+:Fikbem a owl:Class ;
+    rdfs:label "fikbem"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Dirzu a owl:Class ;
+    rdfs:label "dirzu"@en ;
+    rdfs:subClassOf :Zokgesmem ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Zokgesmem a owl:Class ;
+    rdfs:label "zokgesmem"@en ;
+    skos:definition "Any object in the collection."@en .
+

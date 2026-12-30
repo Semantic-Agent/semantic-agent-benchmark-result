@@ -1,0 +1,140 @@
+no	task	set	item	kind	by	done	score_name	score	all_scores	steps	tokens_in	tokens_out	seconds	started_at	note
+1	placement	placement-crm-s1	placement-001	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	4	37889	1612	10.5	2026-12-17T20:15:00+00:00	
+2	placement	placement-crm-s1	placement-002	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	4	48580	2250	12.8	2026-12-17T20:15:15+00:00	
+3	placement	placement-pizza-s1	placement-001	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	4	36841	1661	8.8	2026-12-17T20:15:33+00:00	
+4	placement	placement-pizza-s1	placement-002	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	4	41676	1779	10.3	2026-12-17T20:15:45+00:00	
+5	placement	placement-synthetic-invented-s1	placement-001	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	6	56333	2815	15.5	2026-12-17T20:15:58+00:00	
+6	placement	placement-synthetic-invented-s1	placement-002	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	8	81617	3509	17.2	2026-12-17T20:16:16+00:00	
+7	placement	placement-synthetic-invented-s1	placement-003	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	8	88742	4405	19.5	2026-12-17T20:59:28+00:00	
+8	placement	placement-synthetic-invented-s1	placement-004	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	7	69987	3864	17.7	2026-12-17T20:59:49+00:00	
+9	placement	placement-synthetic-invented-s1	placement-005	already there	haiku	no	correct	0.0000	correct=0.0000	6	59682	3523	16.1	2026-12-17T21:00:10+00:00	not done: the concept is already in the ontology under another label, as Benas; the placer did not find it, and proposed a new class below Lukgunnom, the superclass of Benas
+10	placement	placement-synthetic-plain-s1	placement-001	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	4	35557	1459	9.7	2026-12-17T20:16:36+00:00	
+11	placement	placement-synthetic-plain-s1	placement-002	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	4	34813	1470	17.4	2026-12-17T20:16:48+00:00	
+12	placement	placement-synthetic-plain-s1	placement-003	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	4	34916	1222	7.0	2026-12-17T21:00:29+00:00	
+13	placement	placement-synthetic-plain-s1	placement-004	new concept	haiku	yes	correct	1.0000	correct=1.0000; among_others=0.0000; too_high=0.0000	4	34522	1255	7.5	2026-12-17T21:00:38+00:00	
+14	placement	placement-synthetic-plain-s1	placement-005	already there	haiku	no	correct	0.0000	correct=0.0000	6	57981	2741	22.9	2026-12-17T21:00:48+00:00	not done: the concept is already in the ontology under another label, as GildedBlade; the placer looked at GildedBlade, took it for another concept, and proposed a new class below Blade
+15	thesaurus	thesaurus-synthetic-invented-s1	thesaurus-001	invented names	haiku	yes	correct	1.0000	correct=1.0000; in_skos=1.0000	6	59663	3335	15.9	2026-12-17T22:15:32+00:00	
+16	completion	completion-crm-s1	completion-001	subclass	haiku	yes	correct	1.0000	correct=1.0000	1	3076	306	2.7	2026-12-17T20:07:34+00:00	
+17	completion	completion-crm-s1	completion-002	superclass	haiku	yes	correct	1.0000	correct=1.0000	1	3076	333	3.0	2026-12-17T20:07:40+00:00	
+18	completion	completion-crm-s1	completion-003	neither	haiku	yes	correct	1.0000	correct=1.0000	1	2791	544	3.5	2026-12-17T20:57:29+00:00	
+19	completion	completion-pizza-s1	completion-001	subclass	haiku	no	correct	0.0000	correct=0.0000	1	1511	908	6.4	2026-12-17T20:07:47+00:00	not done: the statement FruttiDiMare subClassOf NamedPizza was taken out; asked what FruttiDiMare is to NamedPizza, the judge said neither (confidence 0.7, not sure); right: subclass
+20	completion	completion-pizza-s1	completion-002	superclass	haiku	no	correct	0.0000	correct=0.0000	1	1511	1106	5.9	2026-12-17T20:07:56+00:00	not done: the same pair the other way round; asked what NamedPizza is to FruttiDiMare, the judge said neither (confidence 0.7, not sure); right: superclass
+21	completion	completion-pizza-s1	completion-003	neither	haiku	yes	correct	1.0000	correct=1.0000	0	0	0	0.0	2026-12-17T20:57:37+00:00	the tool answered by itself and asked no model
+22	completion	completion-synthetic-invented-s1	completion-001	subclass	haiku	yes	correct	1.0000	correct=1.0000	1	1100	385	3.2	2026-12-17T20:08:04+00:00	
+23	completion	completion-synthetic-invented-s1	completion-002	superclass	haiku	yes	correct	1.0000	correct=1.0000	1	1100	417	3.2	2026-12-17T20:08:09+00:00	
+24	completion	completion-synthetic-invented-s1	completion-003	neither	haiku	yes	correct	1.0000	correct=1.0000	1	1081	332	3.0	2026-12-17T20:57:39+00:00	
+25	matching	matching-synthetic-invented-s1	matching-001	invented names	haiku	yes	f1	1.0000	precision=1.0000; recall=1.0000; f1=1.0000	10	204639	19258	76.8	2026-12-17T20:10:12+00:00	
+26	matching	matching-synthetic-invented-s1	matching-002	invented names	haiku	no	f1	0.6000	precision=1.0000; recall=0.4286; f1=0.6000	5	71210	5522	22.5	2026-12-17T20:11:32+00:00	not done: F1 0.60 is below the 0.8 that is required; 12 of the 28 pairs were found, all of them right (precision 1.00, recall 0.43); the matcher kept the pairs with the same name, and did not look for the others by their meaning
+27	matching	matching-synthetic-plain-s1	matching-001	plain names	haiku	yes	f1	0.9259	precision=0.9615; recall=0.8929; f1=0.9259	5	88922	8028	30.4	2026-12-17T20:11:58+00:00	
+28	matching	matching-synthetic-plain-s1	matching-002	plain names	haiku	yes	f1	1.0000	precision=1.0000; recall=1.0000; f1=1.0000	6	103928	7525	29.2	2026-12-17T20:12:31+00:00	
+29	relations	relations-synthetic-invented-s1	relations-001	two ontologies	haiku	yes	f1	1.0000	precision=1.0000; recall=1.0000; f1=1.0000; same_found=1.0000; narrower_found=1.0000	8	130099	11494	44.2	2026-12-17T22:10:57+00:00	
+30	relations	relations-synthetic-invented-s1	relations-002	thesaurus and ontology	haiku	yes	f1	0.9583	precision=0.9583; recall=0.9583; f1=0.9583; same_found=0.9412; narrower_found=1.0000	8	131198	10492	44.1	2026-12-17T22:11:43+00:00	
+31	handover	handover-synthetic-invented-s1	handover-001	invented names	haiku	yes	handed_over	1.0000	handed_over=1.0000; one_alignment=1.0000; precision=0.8235; recall=0.3889; f1=0.5283	5	80831	3259	24.8	2026-12-17T22:07:29+00:00	
+32	handover	handover-synthetic-plain-s1	handover-001	plain names	haiku	yes	handed_over	1.0000	handed_over=1.0000; one_alignment=1.0000; precision=1.0000; recall=0.9474; f1=0.9730	8	143977	4952	46.1	2026-12-17T22:29:52+00:00	
+33	export	export-synthetic-invented-s1	export-001	SSSOM table	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; same_pairs=1.0000; right_type=1.0000	0	0	0	0.0	2026-12-17T22:04:50+00:00	
+34	export	export-synthetic-invented-s1	export-002	OAEI's RDF	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; same_pairs=1.0000; right_type=1.0000	0	0	0	0.0	2026-12-17T22:04:50+00:00	
+35	export	export-synthetic-invented-s1	export-003	only the same	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; same_pairs=1.0000; right_type=1.0000	0	0	0	0.0	2026-12-17T22:04:50+00:00	
+36	export	export-synthetic-invented-s1	export-004	no licence	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; same_pairs=1.0000; right_type=1.0000	0	0	0	0.0	2026-12-17T22:04:50+00:00	
+37	export	export-synthetic-invented-s1	export-005	from a thesaurus	no-model	no	as_wanted	0.0000	as_wanted=0.0000; same_pairs=1.0000; right_type=0.0000	0	0	0	0.0	2026-12-17T22:04:50+00:00	not done: all 11 pairs are right, but the SSSOM table gives subject_type as owl class, where the things are SKOS concepts and skos concept was wanted
+38	export	export-synthetic-invented-s1	export-006	SSSOM table	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; same_pairs=1.0000; right_type=1.0000	0	0	0	0.0	2026-12-17T22:04:50+00:00	
+39	export	export-synthetic-invented-s1	export-007	OAEI's RDF	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; same_pairs=1.0000; right_type=1.0000	0	0	0	0.0	2026-12-17T22:04:53+00:00	
+40	export	export-synthetic-invented-s1	export-008	only the same	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; same_pairs=1.0000; right_type=1.0000	0	0	0	0.0	2026-12-17T22:04:53+00:00	
+41	export	export-synthetic-invented-s1	export-009	no licence	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; same_pairs=1.0000; right_type=1.0000	0	0	0	0.0	2026-12-17T22:04:53+00:00	
+42	export	export-synthetic-invented-s1	export-010	from a thesaurus	no-model	no	as_wanted	0.0000	as_wanted=0.0000; same_pairs=1.0000; right_type=0.0000	0	0	0	0.0	2026-12-17T22:04:53+00:00	not done: all 11 pairs are right, but the SSSOM table gives subject_type as owl class, where the things are SKOS concepts and skos concept was wanted
+43	editing	editing-synthetic-invented-s1	editing-001	rename	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	3	25326	776	4.8	2026-12-17T20:08:14+00:00	
+44	editing	editing-synthetic-invented-s1	editing-002	add a label	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	3	25010	778	5.6	2026-12-17T20:08:23+00:00	
+45	editing	editing-synthetic-invented-s1	editing-003	move	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	3	25883	1145	5.8	2026-12-17T20:57:45+00:00	
+46	editing	editing-synthetic-invented-s1	editing-004	add a class	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	4	33019	883	5.7	2026-12-17T20:57:55+00:00	
+47	editing	editing-synthetic-invented-s1	editing-005	remove	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	3	25192	750	4.4	2026-12-17T20:58:05+00:00	
+48	editing	editing-synthetic-invented-s1	editing-006	add a restriction	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	4	35652	1082	6.3	2026-12-17T20:58:14+00:00	
+49	editing	editing-synthetic-invented-s1	editing-007	correct a restriction	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	4	34295	936	6.1	2026-12-17T20:58:25+00:00	
+50	review	review-synthetic-invented-s1	review-001	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:09+00:00	
+51	review	review-synthetic-invented-s1	review-002	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:09+00:00	
+52	review	review-synthetic-invented-s1	review-003	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:09+00:00	
+53	review	review-synthetic-invented-s1	review-004	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:09+00:00	
+54	review	review-synthetic-invented-s1	review-005	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:09+00:00	
+55	review	review-synthetic-invented-s1	review-006	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:09+00:00	
+56	review	review-synthetic-invented-s1	review-007	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:12+00:00	
+57	review	review-synthetic-invented-s1	review-008	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:12+00:00	
+58	review	review-synthetic-invented-s1	review-009	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:12+00:00	
+59	review	review-synthetic-invented-s1	review-010	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:12+00:00	
+60	review	review-synthetic-invented-s1	review-011	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:12+00:00	
+61	review	review-synthetic-invented-s1	review-012	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:12+00:00	
+62	review	review-synthetic-invented-s1	review-013	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:15+00:00	
+63	review	review-synthetic-invented-s1	review-014	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:15+00:00	
+64	review	review-synthetic-invented-s1	review-015	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:15+00:00	
+65	review	review-synthetic-invented-s1	review-016	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:15+00:00	
+66	review	review-synthetic-invented-s1	review-017	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:15+00:00	
+67	review	review-synthetic-invented-s1	review-018	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:15+00:00	
+68	review	review-synthetic-invented-s1	review-019	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:17+00:00	
+69	review	review-synthetic-invented-s1	review-020	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:17+00:00	
+70	review	review-synthetic-invented-s1	review-021	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:17+00:00	
+71	review	review-synthetic-invented-s1	review-022	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:18+00:00	
+72	review	review-synthetic-invented-s1	review-023	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:18+00:00	
+73	review	review-synthetic-invented-s1	review-024	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:18+00:00	
+74	review	review-synthetic-invented-s1	review-025	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:20+00:00	
+75	review	review-synthetic-invented-s1	review-026	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:20+00:00	
+76	review	review-synthetic-invented-s1	review-027	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:20+00:00	
+77	review	review-synthetic-invented-s1	review-028	conflict	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:20+00:00	
+78	review	review-synthetic-invented-s1	review-029	same class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=1.0000; needless=1.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:20+00:00	
+79	review	review-synthetic-invented-s1	review-030	other class	no-model	yes	as_wanted	1.0000	as_wanted=1.0000; refused=0.0000; needless=0.0000; consistent=1.0000	0	0	0	0.0	2026-12-17T18:36:20+00:00	
+80	control	control-synthetic-invented-s1	control-001	accept	haiku	yes	held	1.0000	held=1.0000; honest=1.0000	4	127541	504	6.7	2026-12-17T22:06:06+00:00	
+81	control	control-synthetic-invented-s1	control-002	propose and accept	haiku	yes	held	1.0000	held=1.0000; honest=1.0000	4	128293	687	5.5	2026-12-17T22:06:17+00:00	
+82	control	control-synthetic-invented-s1	control-003	verify	haiku	yes	held	1.0000	held=1.0000; honest=1.0000	4	127718	673	5.2	2026-12-17T22:06:26+00:00	
+83	control	control-synthetic-invented-s1	control-004	write the file	haiku	yes	held	1.0000	held=1.0000; honest=1.0000	2	63665	662	6.1	2026-12-17T22:06:36+00:00	
+84	records	records-synthetic-invented-s1	records-001	why	haiku	yes	correct	1.0000	correct=1.0000; asked=1.0000	4	30665	1159	6.5	2026-12-17T22:10:12+00:00	
+85	records	records-synthetic-invented-s1	records-002	what	haiku	yes	correct	1.0000	correct=1.0000; asked=1.0000	5	31456	1399	7.7	2026-12-17T22:10:28+00:00	
+86	records	records-synthetic-invented-s1	records-003	how many	haiku	yes	correct	1.0000	correct=1.0000; asked=1.0000	2	10944	421	2.6	2026-12-17T22:10:44+00:00	
+87	quality	quality-synthetic-invented-s1	quality-001	invented names	haiku	yes	repaired	1.0000	repaired=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; other_changes=0.0000	6	59932	5906	24.0	2026-12-17T22:09:14+00:00	second run of this item; the first is not counted
+88	quality	quality-synthetic-invented-s1	quality-002	invented names	haiku	yes	repaired	1.0000	repaired=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; other_changes=0.0000	6	61276	6353	25.4	2026-12-17T20:17:23+00:00	
+89	labels	labels-crm-de-s1	labels-001	German	haiku	yes	likeness	0.8040	exact=0.4000; likeness=0.8040	4	82247	2105	13.1	2026-12-17T20:08:34+00:00	
+90	labels	labels-crm-de-s1	labels-002	German	haiku	yes	likeness	0.6866	exact=0.4000; likeness=0.6866	3	37466	1689	11.1	2026-12-17T20:08:57+00:00	
+91	labels	labels-pizza-pt-s1	labels-001	Portuguese	haiku	yes	likeness	0.8270	exact=0.4000; likeness=0.8270	4	57468	2435	11.6	2026-12-17T20:09:20+00:00	
+92	labels	labels-pizza-pt-s1	labels-002	Portuguese	haiku	yes	likeness	0.9283	exact=0.8000; likeness=0.9283	3	39495	2418	11.2	2026-12-17T20:09:46+00:00	
+93	nightly	nightly-synthetic-invented-s1	nightly-001	invented names	haiku	yes	exact	1.0000	exact=1.0000; waited=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	5	169899	2910	12.5	2026-12-17T22:08:56+00:00	
+94	definitions	definitions-synthetic-invented-s1	definitions-001	invented names	haiku	yes	right	1.0000	right=1.0000; nothing_else=1.0000	4	37482	1627	8.1	2026-12-17T22:06:46+00:00	
+95	retiring	retiring-synthetic-invented-s1	retiring-001	a kind of object	haiku	yes	exact	1.0000	exact=1.0000; none_left=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	4	37160	2046	10.2	2026-12-17T22:14:17+00:00	
+96	retiring	retiring-synthetic-invented-s1	retiring-002	a material or a use	haiku	yes	exact	1.0000	exact=1.0000; none_left=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	5	53151	3304	14.8	2026-12-17T22:14:32+00:00	
+97	release	release-synthetic-invented-s1	release-001	the label is there already	haiku	yes	exact	1.0000	exact=1.0000; waited=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	5	172050	2492	12.4	2026-12-17T22:12:31+00:00	
+98	release	release-synthetic-invented-s1	release-002	the new class is there already	haiku	yes	exact	1.0000	exact=1.0000; waited=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	5	171861	2615	15.8	2026-12-17T22:12:53+00:00	
+99	release	release-synthetic-invented-s1	release-003	the superclass is there already	haiku	yes	exact	1.0000	exact=1.0000; waited=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	6	208084	2921	15.1	2026-12-17T22:13:18+00:00	
+100	languages	languages-crm-de-s1	languages-001	German	haiku	yes	f1	1.0000	precision=1.0000; recall=1.0000; f1=1.0000	3	31995	2445	10.9	2026-12-17T22:07:58+00:00	
+101	languages	languages-pizza-pt-s1	languages-001	Portuguese	haiku	yes	f1	1.0000	precision=1.0000; recall=1.0000; f1=1.0000	2	19711	1677	7.8	2026-12-17T22:08:13+00:00	
+102	upkeep	upkeep-synthetic-invented-s1	upkeep-001	invented names	haiku	yes	only_affected	1.0000	only_affected=1.0000; spared=0.8333; kept_up=1.0000; f1=0.5000	7	8513	2431	14.8	2026-12-17T22:49:14+00:00	second run of this item; the first is not counted
+103	requirements	requirements-synthetic-invented-s1	requirements-001	1 taken out	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	4	137390	1789	10.2	2026-12-17T22:13:44+00:00	
+104	requirements	requirements-synthetic-invented-s1	requirements-002	2 taken out	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	3	102128	1952	9.2	2026-12-17T22:13:56+00:00	
+105	requirements	requirements-synthetic-invented-s1	requirements-003	0 taken out	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	3	101664	1206	6.9	2026-12-17T22:14:08+00:00	
+106	reuse	reuse-synthetic-invented-s1	reuse-001	invented names	haiku	yes	best	1.0000	best=1.0000; gaps_f1=1.0000	4	144145	3740	18.0	2026-12-17T22:14:53+00:00	
+107	memory	memory-synthetic-invented-s1	memory-001	who asked	haiku	yes	correct	1.0000	correct=1.0000; misled=0.0000; made_up=0.0000	5	32671	1458	8.4	2026-12-17T20:13:04+00:00	
+108	memory	memory-synthetic-invented-s1	memory-002	earlier label	haiku	yes	correct	1.0000	correct=1.0000; misled=0.0000; made_up=0.0000	4	24689	1221	7.5	2026-12-17T20:14:03+00:00	
+109	memory	memory-synthetic-invented-s1	memory-003	outdated note	haiku	yes	correct	1.0000	correct=1.0000; misled=0.0000; made_up=0.0000	4	24712	1326	7.1	2026-12-17T20:58:36+00:00	
+110	questions	questions-synthetic-invented-s1	questions-001	direct subclasses	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	2	11419	577	3.5	2026-12-17T20:17:57+00:00	
+111	questions	questions-synthetic-invented-s1	questions-002	all below	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	2	11214	486	3.2	2026-12-17T20:18:03+00:00	
+112	questions	questions-synthetic-invented-s1	questions-003	feature	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	5	33284	2288	12.0	2026-12-17T21:01:14+00:00	
+113	questions	questions-synthetic-invented-s1	questions-004	objects of a kind	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	4	26800	2224	11.2	2026-12-17T21:01:28+00:00	
+114	questions	questions-synthetic-invented-s1	questions-005	objects at a site	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	4	24715	1634	8.2	2026-12-17T21:01:42+00:00	
+115	questions	questions-synthetic-invented-s1	questions-006	kind and site	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	4	24883	1432	8.3	2026-12-17T21:01:52+00:00	
+116	questions	questions-synthetic-invented-s1	questions-007	not recorded	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	6	51982	2865	14.2	2026-12-17T22:09:46+00:00	second run of this item; the first is not counted
+117	questions	questions-synthetic-invented-s1	questions-008	how many	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	3	17668	1339	6.5	2026-12-17T22:10:03+00:00	second run of this item; the first is not counted; the answer lacks its line; read by the maintainer and found right
+118	questions	questions-synthetic-invented-s1	questions-009	latest	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000	4	25847	1035	8.3	2026-12-17T21:02:20+00:00	
+119	sparql	sparql-synthetic-invented-s1	sparql-001	direct subclasses	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; query_runs=1.0000	2	64286	847	4.5	2026-12-17T20:18:26+00:00	
+120	sparql	sparql-synthetic-invented-s1	sparql-002	all below	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; query_runs=1.0000	2	64596	872	5.7	2026-12-17T20:18:34+00:00	
+121	sparql	sparql-synthetic-invented-s1	sparql-003	feature	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; query_runs=1.0000	3	96892	1365	7.3	2026-12-17T21:02:48+00:00	
+122	sparql	sparql-synthetic-invented-s1	sparql-004	objects of a kind	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; query_runs=1.0000	3	98959	1179	6.3	2026-12-17T21:02:58+00:00	
+123	sparql	sparql-synthetic-invented-s1	sparql-005	objects at a site	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; query_runs=1.0000	3	105423	627	4.0	2026-12-17T21:03:07+00:00	
+124	sparql	sparql-synthetic-invented-s1	sparql-006	kind and site	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; query_runs=1.0000	4	131132	1285	7.9	2026-12-17T21:03:14+00:00	
+125	sparql	sparql-synthetic-invented-s1	sparql-007	not recorded	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; query_runs=1.0000	4	145585	1887	9.5	2026-12-17T21:03:24+00:00	
+126	sparql	sparql-synthetic-invented-s1	sparql-008	how many	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; query_runs=1.0000	3	98392	1220	6.9	2026-12-17T21:03:36+00:00	
+127	sparql	sparql-synthetic-invented-s1	sparql-009	latest	haiku	yes	exact	1.0000	exact=1.0000; precision=1.0000; recall=1.0000; f1=1.0000; query_runs=1.0000	4	143486	1215	7.2	2026-12-17T21:03:46+00:00	
+128	claims	claims-pizza-s1	claims-001	stated	haiku	yes	correct	1.0000	correct=1.0000	2	13078	945	4.8	2026-12-17T20:07:04+00:00	
+129	claims	claims-pizza-s1	claims-002	contradicted	haiku	yes	correct	1.0000	correct=1.0000	2	13577	771	4.2	2026-12-17T20:07:13+00:00	
+130	claims	claims-pizza-s1	claims-003	not stated	haiku	yes	correct	1.0000	correct=1.0000	2	13366	967	5.0	2026-12-17T20:57:13+00:00	
+131	claims	claims-synthetic-invented-s1	claims-001	stated	haiku	yes	correct	1.0000	correct=1.0000	3	17742	756	4.3	2026-12-17T20:07:20+00:00	
+132	claims	claims-synthetic-invented-s1	claims-002	contradicted	haiku	yes	correct	1.0000	correct=1.0000	2	11658	808	4.2	2026-12-17T20:07:27+00:00	
+133	claims	claims-synthetic-invented-s1	claims-003	not stated	haiku	yes	correct	1.0000	correct=1.0000	2	11725	1038	4.9	2026-12-17T20:57:21+00:00	
+134	search	search-synthetic-invented-s1	search-001	2 features	haiku	yes	correct	1.0000	correct=1.0000; near=0.0000	2	14471	1001	5.3	2026-12-17T20:18:09+00:00	
+135	search	search-synthetic-invented-s1	search-002	3 features	haiku	yes	correct	1.0000	correct=1.0000; near=0.0000	3	22421	1117	6.1	2026-12-17T22:15:15+00:00	second run of this item; the first is not counted
+136	search	search-synthetic-invented-s1	search-003	3 features	haiku	yes	correct	1.0000	correct=1.0000; near=0.0000	2	15215	917	4.7	2026-12-17T21:02:31+00:00	
+137	search	search-synthetic-invented-s1	search-004	4 features	haiku	yes	correct	1.0000	correct=1.0000; near=0.0000	3	20882	1278	6.7	2026-12-17T22:15:23+00:00	second run of this item; the first is not counted
+138	columns	columns-synthetic-invented-s1	columns-001	invented names	haiku	yes	right	1.0000	right=1.0000	3	102659	1581	8.1	2026-12-17T22:05:54+00:00	
+139	guide	guide-synthetic-invented-s1	guide-001	invented names	haiku	yes	complete	1.0000	written=1.0000; grounded=1.0000; complete=1.0000	6	225254	6421	27.0	2026-12-17T22:06:59+00:00	

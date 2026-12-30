@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Gaguxgle a owl:Class ;
+    rdfs:label "gaguxgle"@en ;
+    rdfs:subClassOf :Nobris ;
+    skos:definition "Something worn on the body."@en .
+
+:Kukzas a owl:Class ;
+    rdfs:label "kukzas"@en ;
+    rdfs:subClassOf :Loxges ;
+    skos:definition "An object pressed into wax to leave a mark, carved from timber."@en .
+
+:Mukva a owl:Class ;
+    rdfs:label "mukva"@en ;
+    rdfs:subClassOf :Loxges ;
+    skos:definition "An object pressed into wax to leave a mark, woven from the fleece of sheep."@en .
+
+:Ninil a owl:Class ;
+    rdfs:label "ninil"@en ;
+    rdfs:subClassOf :Nobris ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Piszo a owl:Class ;
+    rdfs:label "piszo"@en ;
+    rdfs:subClassOf :Momrur ;
+    skos:definition "A hollow object for holding things, no larger than a fist."@en .
+
+:Plosbros a owl:Class ;
+    rdfs:label "plosbros"@en ;
+    rdfs:subClassOf :Nobris ;
+    skos:definition "An object for making music."@en .
+
+:Tikner a owl:Class ;
+    rdfs:label "tikner"@en ;
+    rdfs:subClassOf :Momrur ;
+    skos:definition "A hollow object for holding things, reaching the height of an adult."@en .
+
+:Tirpex a owl:Class ;
+    rdfs:label "tirpex"@en ;
+    rdfs:subClassOf :Nobris ;
+    skos:definition "An object that gives light."@en .
+
+:Vesli a owl:Class ;
+    rdfs:label "vesli"@en ;
+    rdfs:subClassOf :Loxges ;
+    skos:definition "An object pressed into wax to leave a mark, cast from copper and tin."@en .
+
+:Momrur a owl:Class ;
+    rdfs:label "momrur"@en ;
+    rdfs:subClassOf :Nobris ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Loxges a owl:Class ;
+    rdfs:label "loxges"@en ;
+    rdfs:subClassOf :Nobris ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Nobris a owl:Class ;
+    rdfs:label "nobris"@en ;
+    skos:definition "Any object in the collection."@en .
+

@@ -1,0 +1,542 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/artefacts> a owl:Ontology .
+
+:Beginkus a owl:Class ;
+    rdfs:label "beginkus"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Coast ],
+        :Budafux ;
+    skos:definition "A lamp, from the coast."@en .
+
+:Brunpir a owl:Class ;
+    rdfs:label "brunpir"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Trade ],
+        :Gisplar ;
+    skos:definition "A musical instrument, made of bronze, used in trade."@en .
+
+:Kaxden a owl:Class ;
+    rdfs:label "kaxden"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Burial ],
+        :Dorul ;
+    skos:definition "A vessel, from the coast, used in burial."@en .
+
+:Kenunves a owl:Class ;
+    rdfs:label "kenunves"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Burial ],
+        :Veplu ;
+    skos:definition "A seal, used in burial."@en .
+
+:Menon a owl:Class ;
+    rdfs:label "menon"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :SmallSize ],
+        :Pomplex ;
+    skos:definition "A blade, used in ritual, small enough for one hand."@en .
+
+:Mexkenme a owl:Class ;
+    rdfs:label "mexkenme"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :LargeSize ],
+        :Firba ;
+    skos:definition "A blade, used for storage, as tall as a person."@en .
+
+:Nukbas a owl:Class ;
+    rdfs:label "nukbas"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Engraving ],
+        :Drudax ;
+    skos:definition "A garment, from the coast, with engraved decoration."@en .
+
+:Object001 a :Gangan,
+        owl:NamedIndividual ;
+    rdfs:label "object 001"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 1902 .
+
+:Object002 a :Kribuk,
+        owl:NamedIndividual ;
+    rdfs:label "object 002"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 2020 .
+
+:Object003 a :Suspixrur,
+        owl:NamedIndividual ;
+    rdfs:label "object 003"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 1990 .
+
+:Object004 a :Gaxglor,
+        owl:NamedIndividual ;
+    rdfs:label "object 004"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 1995 .
+
+:Object005 a :Liszon,
+        owl:NamedIndividual ;
+    rdfs:label "object 005"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 1954 .
+
+:Object006 a :Firba,
+        owl:NamedIndividual ;
+    rdfs:label "object 006"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 1930 .
+
+:Object007 a :Firba,
+        owl:NamedIndividual ;
+    rdfs:label "object 007"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 2018 .
+
+:Object008 a :Nesris,
+        owl:NamedIndividual ;
+    rdfs:label "object 008"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 1932 .
+
+:Object009 a :Monplax,
+        owl:NamedIndividual ;
+    rdfs:label "object 009"@en ;
+    :yearFound 1943 .
+
+:Object010 a :Liszon,
+        owl:NamedIndividual ;
+    rdfs:label "object 010"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 1964 .
+
+:Object011 a :Plirta,
+        owl:NamedIndividual ;
+    rdfs:label "object 011"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 1997 .
+
+:Object012 a :Murfal,
+        owl:NamedIndividual ;
+    rdfs:label "object 012"@en ;
+    :foundAt :Gakkrex ;
+    :yearFound 1917 .
+
+:Object013 a :Kriskrek,
+        owl:NamedIndividual ;
+    rdfs:label "object 013"@en ;
+    :foundAt :Gakkrex ;
+    :yearFound 1894 .
+
+:Object014 a :Sirno,
+        owl:NamedIndividual ;
+    rdfs:label "object 014"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 1987 .
+
+:Object015 a :Liszon,
+        owl:NamedIndividual ;
+    rdfs:label "object 015"@en ;
+    :foundAt :Gakkrex ;
+    :yearFound 1995 .
+
+:Object016 a :Gaspil,
+        owl:NamedIndividual ;
+    rdfs:label "object 016"@en ;
+    :foundAt :Dripaskal ;
+    :yearFound 1977 .
+
+:Object017 a :Kriskrek,
+        owl:NamedIndividual ;
+    rdfs:label "object 017"@en ;
+    :foundAt :Dripaskal ;
+    :yearFound 2015 .
+
+:Object018 a :Budafux,
+        owl:NamedIndividual ;
+    rdfs:label "object 018"@en ;
+    :foundAt :Gakkrex ;
+    :yearFound 1943 .
+
+:Object019 a :Fimlulfan,
+        owl:NamedIndividual ;
+    rdfs:label "object 019"@en ;
+    :foundAt :Gakkrex ;
+    :yearFound 1998 .
+
+:Object020 a :Dorul,
+        owl:NamedIndividual ;
+    rdfs:label "object 020"@en ;
+    :foundAt :Pesbrin ;
+    :yearFound 2014 .
+
+:Object021 a :Gisplar,
+        owl:NamedIndividual ;
+    rdfs:label "object 021"@en ;
+    :foundAt :Dripaskal ;
+    :yearFound 1924 .
+
+:Object022 a :Gangan,
+        owl:NamedIndividual ;
+    rdfs:label "object 022"@en ;
+    :foundAt :Gakkrex ;
+    :yearFound 1901 .
+
+:Object023 a :Fimlulfan,
+        owl:NamedIndividual ;
+    rdfs:label "object 023"@en ;
+    :foundAt :Gakkrex ;
+    :yearFound 1985 .
+
+:Object024 a :Gisplar,
+        owl:NamedIndividual ;
+    rdfs:label "object 024"@en ;
+    :foundAt :Dripaskal ;
+    :yearFound 2002 .
+
+:Object025 a :Fimlulfan,
+        owl:NamedIndividual ;
+    rdfs:label "object 025"@en ;
+    :foundAt :Gakkrex ;
+    :yearFound 2010 .
+
+:Pakglabre a owl:Class ;
+    rdfs:label "pakglabre"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Painting ],
+        :Drudax ;
+    skos:definition "A garment, from the coast, with painted decoration."@en .
+
+:Plalix a owl:Class ;
+    rdfs:label "plalix"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Ritual ],
+        :Gisplar ;
+    skos:definition "A musical instrument, made of bronze, used in ritual."@en .
+
+:Plimvor a owl:Class ;
+    rdfs:label "plimvor"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Desert ],
+        :Budafux ;
+    skos:definition "A lamp, from the desert."@en .
+
+:Plupla a owl:Class ;
+    rdfs:label "plupla"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Storage ],
+        :Dorul ;
+    skos:definition "A vessel, from the coast, used for storage."@en .
+
+:Satrar a owl:Class ;
+    rdfs:label "satrar"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Trade ],
+        :Gonkrim ;
+    skos:definition "A blade, used in trade."@en .
+
+:Sostis a owl:Class ;
+    rdfs:label "sostis"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Glass ],
+        :Sirno ;
+    skos:definition "A musical instrument, made of glass."@en .
+
+:Tonnek a owl:Class ;
+    rdfs:label "tonnek"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :LargeSize ],
+        :Pomplex ;
+    skos:definition "A blade, used in ritual, as tall as a person."@en .
+
+:Tralglal a owl:Class ;
+    rdfs:label "tralglal"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Wood ],
+        :Liszon ;
+    skos:definition "A vessel, from the highlands, made of wood."@en .
+
+:Trervin a owl:Class ;
+    rdfs:label "trervin"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Bone ],
+        :Liszon ;
+    skos:definition "A vessel, from the highlands, made of bone."@en .
+
+:Volzerto a owl:Class ;
+    rdfs:label "volzerto"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Desert ],
+        :Paste ;
+    skos:definition "A garment, from the desert."@en .
+
+:foundAt a owl:ObjectProperty ;
+    rdfs:label "found at"@en .
+
+:yearFound a owl:DatatypeProperty ;
+    rdfs:label "year found"@en .
+
+:Bone a owl:Class ;
+    rdfs:label "bone"@en .
+
+:Bronze a owl:Class ;
+    rdfs:label "bronze"@en .
+
+:Clay a owl:Class ;
+    rdfs:label "clay"@en .
+
+:Engraving a owl:Class ;
+    rdfs:label "engraving"@en .
+
+:Gaspil a owl:Class ;
+    rdfs:label "gaspil"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Wood ],
+        :Sirno ;
+    skos:definition "A musical instrument, made of wood."@en .
+
+:Gaxglor a owl:Class ;
+    rdfs:label "gaxglor"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Clay ],
+        :Liszon ;
+    skos:definition "A vessel, from the highlands, made of clay."@en .
+
+:Gilding a owl:Class ;
+    rdfs:label "gilding"@en .
+
+:Kribuk a owl:Class ;
+    rdfs:label "kribuk"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Glass ],
+        :Liszon ;
+    skos:definition "A vessel, from the highlands, made of glass."@en .
+
+:Monplax a owl:Class ;
+    rdfs:label "monplax"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Storage ],
+        :Veplu ;
+    skos:definition "A seal, used for storage."@en .
+
+:Murfal a owl:Class ;
+    rdfs:label "murfal"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Burial ],
+        :Gonkrim ;
+    skos:definition "A blade, used in burial."@en .
+
+:Nesris a owl:Class ;
+    rdfs:label "nesris"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Trade ],
+        :Dorul ;
+    skos:definition "A vessel, from the coast, used in trade."@en .
+
+:Painting a owl:Class ;
+    rdfs:label "painting"@en .
+
+:Plirta a owl:Class ;
+    rdfs:label "plirta"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :ofSize ;
+            owl:someValuesFrom :SmallSize ],
+        :Firba ;
+    skos:definition "A blade, used for storage, small enough for one hand."@en .
+
+:Suspixrur a owl:Class ;
+    rdfs:label "suspixrur"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :decoratedBy ;
+            owl:someValuesFrom :Gilding ],
+        :Drudax ;
+    skos:definition "A garment, from the coast, with gilded decoration."@en .
+
+:Desert a owl:Class ;
+    rdfs:label "desert"@en .
+
+:Gangan a owl:Class ;
+    rdfs:label "gangan"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Highland ],
+        :Budafux ;
+    skos:definition "A lamp, from the highlands."@en .
+
+:Glass a owl:Class ;
+    rdfs:label "glass"@en .
+
+:Highland a owl:Class ;
+    rdfs:label "highland"@en .
+
+:LargeSize a owl:Class ;
+    rdfs:label "large size"@en .
+
+:Paste a owl:Class ;
+    rdfs:label "paste"@en ;
+    rdfs:subClassOf :Mumim ;
+    skos:definition "A garment."@en .
+
+:Pomplex a owl:Class ;
+    rdfs:label "pomplex"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Ritual ],
+        :Gonkrim ;
+    skos:definition "A blade, used in ritual."@en .
+
+:SmallSize a owl:Class ;
+    rdfs:label "small size"@en .
+
+:Veplu a owl:Class ;
+    rdfs:label "veplu"@en ;
+    rdfs:subClassOf :Mumim ;
+    skos:definition "A seal."@en .
+
+:Wood a owl:Class ;
+    rdfs:label "wood"@en .
+
+:Burial a owl:Class ;
+    rdfs:label "burial"@en .
+
+:Coast a owl:Class ;
+    rdfs:label "coast"@en .
+
+:Drudax a owl:Class ;
+    rdfs:label "drudax"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Coast ],
+        :Paste ;
+    skos:definition "A garment, from the coast."@en .
+
+:Fimlulfan a owl:Class ;
+    rdfs:label "fimlulfan"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Ritual ],
+        :Dorul ;
+    skos:definition "A vessel, from the coast, used in ritual."@en .
+
+:Ritual a owl:Class ;
+    rdfs:label "ritual"@en .
+
+:Site a owl:Class ;
+    rdfs:label "site"@en .
+
+:Storage a owl:Class ;
+    rdfs:label "storage"@en .
+
+:Trade a owl:Class ;
+    rdfs:label "trade"@en .
+
+:decoratedBy a owl:ObjectProperty ;
+    rdfs:label "decorated by"@en .
+
+:Budafux a owl:Class ;
+    rdfs:label "budafux"@en ;
+    rdfs:subClassOf :Mumim ;
+    skos:definition "A lamp."@en .
+
+:Dripaskal a :Site,
+        owl:NamedIndividual ;
+    rdfs:label "Dripaskal"@en .
+
+:Firba a owl:Class ;
+    rdfs:label "firba"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :usedIn ;
+            owl:someValuesFrom :Storage ],
+        :Gonkrim ;
+    skos:definition "A blade, used for storage."@en .
+
+:Gisplar a owl:Class ;
+    rdfs:label "gisplar"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :madeOf ;
+            owl:someValuesFrom :Bronze ],
+        :Sirno ;
+    skos:definition "A musical instrument, made of bronze."@en .
+
+:Gonkrim a owl:Class ;
+    rdfs:label "gonkrim"@en ;
+    rdfs:subClassOf :Mumim ;
+    skos:definition "A blade."@en .
+
+:Kriskrek a owl:Class ;
+    rdfs:label "kriskrek"@en ;
+    rdfs:subClassOf :Mumim ;
+    skos:definition "A vessel."@en .
+
+:Sirno a owl:Class ;
+    rdfs:label "sirno"@en ;
+    rdfs:subClassOf :Mumim ;
+    skos:definition "A musical instrument."@en .
+
+:ofSize a owl:ObjectProperty ;
+    rdfs:label "of size"@en .
+
+:Dorul a owl:Class ;
+    rdfs:label "dorul"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Coast ],
+        :Kriskrek ;
+    skos:definition "A vessel, from the coast."@en .
+
+:Mumim a owl:Class ;
+    rdfs:label "mumim"@en ;
+    skos:definition "Any object in the collection."@en .
+
+:Liszon a owl:Class ;
+    rdfs:label "liszon"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :producedIn ;
+            owl:someValuesFrom :Highland ],
+        :Kriskrek ;
+    skos:definition "A vessel, from the highlands."@en .
+
+:madeOf a owl:ObjectProperty ;
+    rdfs:label "made of"@en .
+
+:producedIn a owl:ObjectProperty ;
+    rdfs:label "produced in"@en .
+
+:Gakkrex a :Site,
+        owl:NamedIndividual ;
+    rdfs:label "Gakkrex"@en .
+
+:Pesbrin a :Site,
+        owl:NamedIndividual ;
+    rdfs:label "Pesbrin"@en .
+
+:usedIn a owl:ObjectProperty ;
+    rdfs:label "used in"@en .
+

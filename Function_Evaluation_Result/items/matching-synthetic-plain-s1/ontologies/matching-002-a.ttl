@@ -1,0 +1,166 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:BoneVessel a owl:Class ;
+    rdfs:label "bone vessel"@en ;
+    rdfs:subClassOf :Vessel ;
+    skos:definition "A vessel, made of bone."@en .
+
+:BurialSeal a owl:Class ;
+    rdfs:label "burial seal"@en ;
+    rdfs:subClassOf :Seal ;
+    skos:definition "A seal, used in burial."@en .
+
+:ClayVessel a owl:Class ;
+    rdfs:label "clay vessel"@en ;
+    rdfs:subClassOf :Vessel ;
+    skos:definition "A vessel, made of clay."@en .
+
+:DesertGildedBoneInstrument a owl:Class ;
+    rdfs:label "desert gilded bone instrument"@en ;
+    rdfs:subClassOf :DesertGildedInstrument ;
+    skos:definition "A musical instrument, with gilded decoration, from the desert, made of bone."@en .
+
+:DesertGildedGlassInstrument a owl:Class ;
+    rdfs:label "desert gilded glass instrument"@en ;
+    rdfs:subClassOf :DesertGildedInstrument ;
+    skos:definition "A musical instrument, with gilded decoration, from the desert, made of glass."@en .
+
+:DesertGildedWoodenInstrument a owl:Class ;
+    rdfs:label "desert gilded wooden instrument"@en ;
+    rdfs:subClassOf :DesertGildedInstrument ;
+    skos:definition "A musical instrument, with gilded decoration, from the desert, made of wood."@en .
+
+:EngravedGarment a owl:Class ;
+    rdfs:label "engraved garment"@en ;
+    rdfs:subClassOf :Garment ;
+    skos:definition "A garment, with engraved decoration."@en .
+
+:HighlandGildedInstrument a owl:Class ;
+    rdfs:label "highland gilded instrument"@en ;
+    rdfs:subClassOf :GildedInstrument ;
+    skos:definition "A musical instrument, with gilded decoration, from the highlands."@en .
+
+:LargeCoastalBlade a owl:Class ;
+    rdfs:label "large coastal blade"@en ;
+    rdfs:subClassOf :LargeBlade ;
+    skos:definition "A blade, as tall as a person, from the coast."@en .
+
+:LargeHighlandBlade a owl:Class ;
+    rdfs:label "large highland blade"@en ;
+    rdfs:subClassOf :LargeBlade ;
+    skos:definition "A blade, as tall as a person, from the highlands."@en .
+
+:LargeLamp a owl:Class ;
+    rdfs:label "large lamp"@en ;
+    rdfs:subClassOf :Lamp ;
+    skos:definition "A lamp, as tall as a person."@en .
+
+:LargePaintedBronzeInstrument a owl:Class ;
+    rdfs:label "large painted bronze instrument"@en ;
+    rdfs:subClassOf :PaintedBronzeInstrument ;
+    skos:definition "A musical instrument, with painted decoration, made of bronze, as tall as a person."@en .
+
+:PaintedBoneRitualInstrument a owl:Class ;
+    rdfs:label "painted bone ritual instrument"@en ;
+    rdfs:subClassOf :PaintedBoneInstrument ;
+    skos:definition "A musical instrument, with painted decoration, made of bone, used in ritual."@en .
+
+:PaintedBoneStorageInstrument a owl:Class ;
+    rdfs:label "painted bone storage instrument"@en ;
+    rdfs:subClassOf :PaintedBoneInstrument ;
+    skos:definition "A musical instrument, with painted decoration, made of bone, used for storage."@en .
+
+:PaintedGarment a owl:Class ;
+    rdfs:label "painted garment"@en ;
+    rdfs:subClassOf :Garment ;
+    skos:definition "A garment, with painted decoration."@en .
+
+:SmallLamp a owl:Class ;
+    rdfs:label "small lamp"@en ;
+    rdfs:subClassOf :Lamp ;
+    skos:definition "A lamp, small enough for one hand."@en .
+
+:TradeSeal a owl:Class ;
+    rdfs:label "trade seal"@en ;
+    rdfs:subClassOf :Seal ;
+    skos:definition "A seal, used in trade."@en .
+
+:WoodenVessel a owl:Class ;
+    rdfs:label "wooden vessel"@en ;
+    rdfs:subClassOf :Vessel ;
+    skos:definition "A vessel, made of wood."@en .
+
+:WoollenVessel a owl:Class ;
+    rdfs:label "woollen vessel"@en ;
+    rdfs:subClassOf :Vessel ;
+    skos:definition "A vessel, made of wool."@en .
+
+:Blade a owl:Class ;
+    rdfs:label "blade"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "A blade."@en .
+
+:PaintedBronzeInstrument a owl:Class ;
+    rdfs:label "painted bronze instrument"@en ;
+    rdfs:subClassOf :PaintedInstrument ;
+    skos:definition "A musical instrument, with painted decoration, made of bronze."@en .
+
+:Garment a owl:Class ;
+    rdfs:label "garment"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "A garment."@en .
+
+:GildedInstrument a owl:Class ;
+    rdfs:label "gilded instrument"@en ;
+    rdfs:subClassOf :Instrument ;
+    skos:definition "A musical instrument, with gilded decoration."@en .
+
+:Instrument a owl:Class ;
+    rdfs:label "instrument"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "A musical instrument."@en .
+
+:Lamp a owl:Class ;
+    rdfs:label "lamp"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "A lamp."@en .
+
+:LargeBlade a owl:Class ;
+    rdfs:label "large blade"@en ;
+    rdfs:subClassOf :Blade ;
+    skos:definition "A blade, as tall as a person."@en .
+
+:PaintedBoneInstrument a owl:Class ;
+    rdfs:label "painted bone instrument"@en ;
+    rdfs:subClassOf :PaintedInstrument ;
+    skos:definition "A musical instrument, with painted decoration, made of bone."@en .
+
+:PaintedInstrument a owl:Class ;
+    rdfs:label "painted instrument"@en ;
+    rdfs:subClassOf :Instrument ;
+    skos:definition "A musical instrument, with painted decoration."@en .
+
+:Seal a owl:Class ;
+    rdfs:label "seal"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "A seal."@en .
+
+:DesertGildedInstrument a owl:Class ;
+    rdfs:label "desert gilded instrument"@en ;
+    rdfs:subClassOf :GildedInstrument ;
+    skos:definition "A musical instrument, with gilded decoration, from the desert."@en .
+
+:Vessel a owl:Class ;
+    rdfs:label "vessel"@en ;
+    rdfs:subClassOf :Artefact ;
+    skos:definition "A vessel."@en .
+
+:Artefact a owl:Class ;
+    rdfs:label "artefact"@en ;
+    skos:definition "Any object in the collection."@en .
+

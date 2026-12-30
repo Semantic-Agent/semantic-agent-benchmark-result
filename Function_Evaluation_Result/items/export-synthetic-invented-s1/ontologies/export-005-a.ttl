@@ -1,0 +1,77 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+:Bamgax a skos:Concept ;
+    skos:broader :Dapikkre ;
+    skos:definition "A lamp."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "bamgax"@en .
+
+:Fubriskis a skos:Concept ;
+    skos:broader :Dapikkre ;
+    skos:definition "A seal."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "fubriskis"@en .
+
+:Glargen a skos:Concept ;
+    skos:broader :Tokkax ;
+    skos:definition "A vessel, used in trade."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "glargen"@en .
+
+:Glupe a skos:Concept ;
+    skos:broader :Dapikkre ;
+    skos:definition "A garment."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "glupe"@en .
+
+:Kenmekam a skos:Concept ;
+    skos:broader :Tokkax ;
+    skos:definition "A vessel, used in ritual."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "kenmekam"@en .
+
+:Mumikzon a skos:Concept ;
+    skos:broader :Lixkros ;
+    skos:definition "A musical instrument, from the coast."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "mumikzon"@en .
+
+:Sixpakres a skos:Concept ;
+    skos:broader :Lixkros ;
+    skos:definition "A musical instrument, from the desert."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "sixpakres"@en .
+
+:Suskis a skos:Concept ;
+    skos:broader :Dapikkre ;
+    skos:definition "A blade."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "suskis"@en .
+
+:Taplel a skos:Concept ;
+    skos:broader :Tokkax ;
+    skos:definition "A vessel, used for storage."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "taplel"@en .
+
+:Lixkros a skos:Concept ;
+    skos:broader :Dapikkre ;
+    skos:definition "A musical instrument."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "lixkros"@en .
+
+:Tokkax a skos:Concept ;
+    skos:broader :Dapikkre ;
+    skos:definition "A vessel."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "tokkax"@en .
+
+:Dapikkre a skos:Concept ;
+    skos:definition "Any object in the collection."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "dapikkre"@en ;
+    skos:topConceptOf <http://example.org/collection_a> .
+
+<http://example.org/collection_a> a skos:ConceptScheme .
+

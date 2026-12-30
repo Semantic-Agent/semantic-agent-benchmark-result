@@ -1,0 +1,77 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+:Ninil a skos:Concept ;
+    skos:broader :Nobris ;
+    skos:definition "A blade."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "ninil"@en .
+
+:Piszo a skos:Concept ;
+    skos:broader :Druve ;
+    skos:definition "A vessel, small enough for one hand."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "piszo"@en .
+
+:Plelmin a skos:Concept ;
+    skos:broader :Farser ;
+    skos:definition "A seal, made of wood."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "plelmin"@en .
+
+:Seplefak a skos:Concept ;
+    skos:broader :Nobris ;
+    skos:definition "A garment."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "seplefak"@en .
+
+:Susbak a skos:Concept ;
+    skos:broader :Nobris ;
+    skos:definition "A musical instrument."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "susbak"@en .
+
+:Taxsir a skos:Concept ;
+    skos:broader :Nobris ;
+    skos:definition "A lamp."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "taxsir"@en .
+
+:Tikner a skos:Concept ;
+    skos:broader :Druve ;
+    skos:definition "A vessel, as tall as a person."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "tikner"@en .
+
+:Traxtrom a skos:Concept ;
+    skos:broader :Farser ;
+    skos:definition "A seal, made of wool."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "traxtrom"@en .
+
+:Vesli a skos:Concept ;
+    skos:broader :Farser ;
+    skos:definition "A seal, made of bronze."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "vesli"@en .
+
+:Druve a skos:Concept ;
+    skos:broader :Nobris ;
+    skos:definition "A vessel."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "druve"@en .
+
+:Farser a skos:Concept ;
+    skos:broader :Nobris ;
+    skos:definition "A seal."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "farser"@en .
+
+:Nobris a skos:Concept ;
+    skos:definition "Any object in the collection."@en ;
+    skos:inScheme <http://example.org/collection_a> ;
+    skos:prefLabel "nobris"@en ;
+    skos:topConceptOf <http://example.org/collection_a> .
+
+<http://example.org/collection_a> a skos:ConceptScheme .
+

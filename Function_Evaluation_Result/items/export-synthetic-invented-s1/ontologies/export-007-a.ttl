@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:Finsak a owl:Class ;
+    rdfs:label "finsak"@en ;
+    rdfs:subClassOf :Kaxrezum ;
+    skos:definition "A vessel, with painted decoration."@en .
+
+:Kibre a owl:Class ;
+    rdfs:label "kibre"@en ;
+    rdfs:subClassOf :Kaxrezum ;
+    skos:definition "A vessel, with engraved decoration."@en .
+
+:Kramruk a owl:Class ;
+    rdfs:label "kramruk"@en ;
+    rdfs:subClassOf :Sarglur ;
+    skos:definition "A garment, used in trade."@en .
+
+:Namtulzin a owl:Class ;
+    rdfs:label "namtulzin"@en ;
+    rdfs:subClassOf :Sarglur ;
+    skos:definition "A garment, used for storage."@en .
+
+:Plasbrax a owl:Class ;
+    rdfs:label "plasbrax"@en ;
+    rdfs:subClassOf :Trankran ;
+    skos:definition "A seal."@en .
+
+:Romol a owl:Class ;
+    rdfs:label "romol"@en ;
+    rdfs:subClassOf :Trankran ;
+    skos:definition "A lamp."@en .
+
+:Tanplik a owl:Class ;
+    rdfs:label "tanplik"@en ;
+    rdfs:subClassOf :Kaxrezum ;
+    skos:definition "A vessel, with gilded decoration."@en .
+
+:Zakplel a owl:Class ;
+    rdfs:label "zakplel"@en ;
+    rdfs:subClassOf :Trankran ;
+    skos:definition "A blade."@en .
+
+:Zurmi a owl:Class ;
+    rdfs:label "zurmi"@en ;
+    rdfs:subClassOf :Trankran ;
+    skos:definition "A musical instrument."@en .
+
+:Sarglur a owl:Class ;
+    rdfs:label "sarglur"@en ;
+    rdfs:subClassOf :Trankran ;
+    skos:definition "A garment."@en .
+
+:Kaxrezum a owl:Class ;
+    rdfs:label "kaxrezum"@en ;
+    rdfs:subClassOf :Trankran ;
+    skos:definition "A vessel."@en .
+
+:Trankran a owl:Class ;
+    rdfs:label "trankran"@en ;
+    skos:definition "Any object in the collection."@en .
+

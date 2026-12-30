@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Fubriskis a owl:Class ;
+    rdfs:label "fubriskis"@en ;
+    rdfs:subClassOf :Glebussus ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Guskal a owl:Class ;
+    rdfs:label "guskal"@en ;
+    rdfs:subClassOf :Glebussus ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Kenmekam a owl:Class ;
+    rdfs:label "kenmekam"@en ;
+    rdfs:subClassOf :Tumglol ;
+    skos:definition "A hollow object for holding things, meant for religious ceremonies."@en .
+
+:Kurlamma a owl:Class ;
+    rdfs:label "kurlamma"@en ;
+    rdfs:subClassOf :Tumglol ;
+    skos:definition "A hollow object for holding things, meant for buying and selling."@en .
+
+:Mumikzon a owl:Class ;
+    rdfs:label "mumikzon"@en ;
+    rdfs:subClassOf :Tadux ;
+    skos:definition "An object for making music, produced beside the sea."@en .
+
+:Pesbrin a owl:Class ;
+    rdfs:label "pesbrin"@en ;
+    rdfs:subClassOf :Glebussus ;
+    skos:definition "Something worn on the body."@en .
+
+:Taplel a owl:Class ;
+    rdfs:label "taplel"@en ;
+    rdfs:subClassOf :Tumglol ;
+    skos:definition "A hollow object for holding things, meant to keep supplies."@en .
+
+:Trokglor a owl:Class ;
+    rdfs:label "trokglor"@en ;
+    rdfs:subClassOf :Glebussus ;
+    skos:definition "An object that gives light."@en .
+
+:Tupelke a owl:Class ;
+    rdfs:label "tupelke"@en ;
+    rdfs:subClassOf :Tadux ;
+    skos:definition "An object for making music, produced in the arid lands."@en .
+
+:Tadux a owl:Class ;
+    rdfs:label "tadux"@en ;
+    rdfs:subClassOf :Glebussus ;
+    skos:definition "An object for making music."@en .
+
+:Tumglol a owl:Class ;
+    rdfs:label "tumglol"@en ;
+    rdfs:subClassOf :Glebussus ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Glebussus a owl:Class ;
+    rdfs:label "glebussus"@en ;
+    skos:definition "Any object in the collection."@en .
+

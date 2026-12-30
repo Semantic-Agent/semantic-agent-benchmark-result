@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_a#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_a> a owl:Ontology .
+
+:Bilmix a owl:Class ;
+    rdfs:label "bilmix"@en ;
+    rdfs:subClassOf :Plaplil ;
+    skos:definition "A garment."@en .
+
+:Binplis a owl:Class ;
+    rdfs:label "binplis"@en ;
+    rdfs:subClassOf :Kelgik ;
+    skos:definition "A seal, used in ritual."@en .
+
+:Drokkorto a owl:Class ;
+    rdfs:label "drokkorto"@en ;
+    rdfs:subClassOf :Plaplil ;
+    skos:definition "A blade."@en .
+
+:Farsik a owl:Class ;
+    rdfs:label "farsik"@en ;
+    rdfs:subClassOf :Plaplil ;
+    skos:definition "A musical instrument."@en .
+
+:Fekbinkuk a owl:Class ;
+    rdfs:label "fekbinkuk"@en ;
+    rdfs:subClassOf :Kruxkres ;
+    skos:definition "A vessel, used in ritual."@en .
+
+:Kedol a owl:Class ;
+    rdfs:label "kedol"@en ;
+    rdfs:subClassOf :Kelgik ;
+    skos:definition "A seal, used in trade."@en .
+
+:Lanfo a owl:Class ;
+    rdfs:label "lanfo"@en ;
+    rdfs:subClassOf :Kruxkres ;
+    skos:definition "A vessel, used for storage."@en .
+
+:Tenlak a owl:Class ;
+    rdfs:label "tenlak"@en ;
+    rdfs:subClassOf :Plaplil ;
+    skos:definition "A lamp."@en .
+
+:Trulis a owl:Class ;
+    rdfs:label "trulis"@en ;
+    rdfs:subClassOf :Kelgik ;
+    skos:definition "A seal, used for storage."@en .
+
+:Kruxkres a owl:Class ;
+    rdfs:label "kruxkres"@en ;
+    rdfs:subClassOf :Plaplil ;
+    skos:definition "A vessel."@en .
+
+:Kelgik a owl:Class ;
+    rdfs:label "kelgik"@en ;
+    rdfs:subClassOf :Plaplil ;
+    skos:definition "A seal."@en .
+
+:Plaplil a owl:Class ;
+    rdfs:label "plaplil"@en ;
+    skos:definition "Any object in the collection."@en .
+

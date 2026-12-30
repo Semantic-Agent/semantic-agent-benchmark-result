@@ -1,0 +1,91 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Desrus a owl:Class ;
+    rdfs:label "desrus"@en ;
+    rdfs:subClassOf :Kremlus ;
+    skos:definition "An object that gives light, produced in the mountains."@en .
+
+:Gaspil a owl:Class ;
+    rdfs:label "gaspil"@en ;
+    rdfs:subClassOf :Drudax ;
+    skos:definition "An object for making music, formed from fired earth."@en .
+
+:Gisplar a owl:Class ;
+    rdfs:label "gisplar"@en ;
+    rdfs:subClassOf :Vexbas ;
+    skos:definition "Something worn on the body, produced in the mountains."@en .
+
+:Glannin a owl:Class ;
+    rdfs:label "glannin"@en ;
+    rdfs:subClassOf :Dusfuk ;
+    skos:definition "An object with a cutting edge, reaching the height of an adult."@en .
+
+:Lekfex a owl:Class ;
+    rdfs:label "lekfex"@en ;
+    rdfs:subClassOf :Plasek ;
+    skos:definition "A hollow object for holding things, reaching the height of an adult, carved from timber."@en .
+
+:Moldrun a owl:Class ;
+    rdfs:label "moldrun"@en ;
+    rdfs:subClassOf :Kruxsom ;
+    skos:definition "An object pressed into wax to leave a mark, meant for buying and selling."@en .
+
+:Morplu a owl:Class ;
+    rdfs:label "morplu"@en ;
+    rdfs:subClassOf :Kruxsom ;
+    skos:definition "An object pressed into wax to leave a mark, meant to keep supplies."@en .
+
+:Sostis a owl:Class ;
+    rdfs:label "sostis"@en ;
+    rdfs:subClassOf :Plasek ;
+    skos:definition "A hollow object for holding things, reaching the height of an adult, cast from copper and tin."@en .
+
+:Volzerto a owl:Class ;
+    rdfs:label "volzerto"@en ;
+    rdfs:subClassOf :Dusfuk ;
+    skos:definition "An object with a cutting edge, no larger than a fist."@en .
+
+:Zumpam a owl:Class ;
+    rdfs:label "zumpam"@en ;
+    rdfs:subClassOf :Drudax ;
+    skos:definition "An object for making music, blown from molten sand."@en .
+
+:Kremlus a owl:Class ;
+    rdfs:label "kremlus"@en ;
+    rdfs:subClassOf :Bramsa ;
+    skos:definition "An object that gives light."@en .
+
+:Vexbas a owl:Class ;
+    rdfs:label "vexbas"@en ;
+    rdfs:subClassOf :Bramsa ;
+    skos:definition "Something worn on the body."@en .
+
+:Drudax a owl:Class ;
+    rdfs:label "drudax"@en ;
+    rdfs:subClassOf :Bramsa ;
+    skos:definition "An object for making music."@en .
+
+:Dusfuk a owl:Class ;
+    rdfs:label "dusfuk"@en ;
+    rdfs:subClassOf :Bramsa ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Kruxsom a owl:Class ;
+    rdfs:label "kruxsom"@en ;
+    rdfs:subClassOf :Bramsa ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Plasek a owl:Class ;
+    rdfs:label "plasek"@en ;
+    rdfs:subClassOf :Bramsa ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Bramsa a owl:Class ;
+    rdfs:label "bramsa"@en ;
+    skos:definition "Any object in the collection."@en .
+

@@ -1,0 +1,66 @@
+@prefix : <http://example.org/collection_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/collection_b> a owl:Ontology .
+
+:Bekuxron a owl:Class ;
+    rdfs:label "bekuxron"@en ;
+    rdfs:subClassOf :Nilgox ;
+    skos:definition "An object that gives light."@en .
+
+:Brelplu a owl:Class ;
+    rdfs:label "brelplu"@en ;
+    rdfs:subClassOf :Vundros ;
+    skos:definition "An object with a cutting edge, reaching the height of an adult."@en .
+
+:Gatrul a owl:Class ;
+    rdfs:label "gatrul"@en ;
+    rdfs:subClassOf :Nilgox ;
+    skos:definition "An object for making music."@en .
+
+:Pemdak a owl:Class ;
+    rdfs:label "pemdak"@en ;
+    rdfs:subClassOf :Vundros ;
+    skos:definition "An object with a cutting edge, no larger than a fist."@en .
+
+:Plefo a owl:Class ;
+    rdfs:label "plefo"@en ;
+    rdfs:subClassOf :Kegal ;
+    skos:definition "Something worn on the body, coloured on its surface."@en .
+
+:Tolfer a owl:Class ;
+    rdfs:label "tolfer"@en ;
+    rdfs:subClassOf :Nilgox ;
+    skos:definition "An object pressed into wax to leave a mark."@en .
+
+:Trumkan a owl:Class ;
+    rdfs:label "trumkan"@en ;
+    rdfs:subClassOf :Lommox ;
+    skos:definition "A hollow object for holding things, no larger than a fist."@en .
+
+:Vesmu a owl:Class ;
+    rdfs:label "vesmu"@en ;
+    rdfs:subClassOf :Lommox ;
+    skos:definition "A hollow object for holding things, reaching the height of an adult."@en .
+
+:Kegal a owl:Class ;
+    rdfs:label "kegal"@en ;
+    rdfs:subClassOf :Nilgox ;
+    skos:definition "Something worn on the body."@en .
+
+:Lommox a owl:Class ;
+    rdfs:label "lommox"@en ;
+    rdfs:subClassOf :Nilgox ;
+    skos:definition "A hollow object for holding things."@en .
+
+:Vundros a owl:Class ;
+    rdfs:label "vundros"@en ;
+    rdfs:subClassOf :Nilgox ;
+    skos:definition "An object with a cutting edge."@en .
+
+:Nilgox a owl:Class ;
+    rdfs:label "nilgox"@en ;
+    skos:definition "Any object in the collection."@en .
+

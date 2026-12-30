@@ -1,0 +1,179 @@
+@prefix : <http://example.org/artefacts#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+:Demgle a skos:Concept ;
+    skos:broader :Menur ;
+    skos:definition "A lamp, from the desert."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "demgle"@en .
+
+:Dirzu a skos:Concept ;
+    skos:broader :Disurru ;
+    skos:definition "A vessel, from the highlands, made of glass."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "dirzu"@en .
+
+:Drorkres a skos:Concept ;
+    skos:broader :Plumtor ;
+    skos:definition "A musical instrument, used in trade."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "drorkres"@en .
+
+:Gargo a skos:Concept ;
+    skos:broader :Bralnom ;
+    skos:definition "A vessel, from the desert, made of wool."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "gargo"@en .
+
+:Gemgak a skos:Concept ;
+    skos:broader :Vordu ;
+    skos:definition "A garment, with painted decoration."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "gemgak"@en .
+
+:Gemtrun a skos:Concept ;
+    skos:broader :Menur ;
+    skos:definition "A lamp, from the coast."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "gemtrun"@en .
+
+:Ludim a skos:Concept ;
+    skos:broader :Disurru ;
+    skos:definition "A vessel, from the highlands, made of wood."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "ludim"@en .
+
+:Lukgunnom a skos:Concept ;
+    skos:broader :Rensuval ;
+    skos:definition "A seal, as tall as a person, made of bronze."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "lukgunnom"@en .
+
+:Mevuk a skos:Concept ;
+    skos:broader :Rensuval ;
+    skos:definition "A seal, as tall as a person, made of wool."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "mevuk"@en .
+
+:Molnik a skos:Concept ;
+    skos:broader :Disurru ;
+    skos:definition "A vessel, from the highlands, made of bronze."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "molnik"@en .
+
+:Nindrak a skos:Concept ;
+    skos:broader :Bralnom ;
+    skos:definition "A vessel, from the desert, made of clay."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "nindrak"@en .
+
+:Paluk a skos:Concept ;
+    skos:broader :Bralnom ;
+    skos:definition "A vessel, from the desert, made of wood."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "paluk"@en .
+
+:Plinsum a skos:Concept ;
+    skos:broader :Rensuval ;
+    skos:definition "A seal, as tall as a person, made of clay."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "plinsum"@en .
+
+:Plunplir a skos:Concept ;
+    skos:broader :Nolko ;
+    skos:definition "A seal, small enough for one hand."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "plunplir"@en .
+
+:Rumnirzok a skos:Concept ;
+    skos:broader :Disurru ;
+    skos:definition "A vessel, from the highlands, made of clay."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "rumnirzok"@en .
+
+:Tutro a skos:Concept ;
+    skos:broader :Bralnom ;
+    skos:definition "A vessel, from the desert, made of bone."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "tutro"@en .
+
+:Tuxkon a skos:Concept ;
+    skos:broader :Zulol ;
+    skos:definition "A blade, with gilded decoration."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "tuxkon"@en .
+
+:Vugles a skos:Concept ;
+    skos:broader :Plumtor ;
+    skos:definition "A musical instrument, used in ritual."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "vugles"@en .
+
+:Vuxruro a skos:Concept ;
+    skos:broader :Vordu ;
+    skos:definition "A garment, with gilded decoration."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "vuxruro"@en .
+
+:Zulol a skos:Concept ;
+    skos:broader :Zullik ;
+    skos:definition "A blade."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "zulol"@en .
+
+:Dumlax a skos:Concept ;
+    skos:broader :Zullik ;
+    skos:definition "A vessel."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "dumlax"@en .
+
+:Menur a skos:Concept ;
+    skos:broader :Zullik ;
+    skos:definition "A lamp."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "menur"@en .
+
+:Nolko a skos:Concept ;
+    skos:broader :Zullik ;
+    skos:definition "A seal."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "nolko"@en .
+
+:Plumtor a skos:Concept ;
+    skos:broader :Zullik ;
+    skos:definition "A musical instrument."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "plumtor"@en .
+
+:Vordu a skos:Concept ;
+    skos:broader :Zullik ;
+    skos:definition "A garment."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "vordu"@en .
+
+:Rensuval a skos:Concept ;
+    skos:broader :Nolko ;
+    skos:definition "A seal, as tall as a person."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "rensuval"@en .
+
+:Bralnom a skos:Concept ;
+    skos:broader :Dumlax ;
+    skos:definition "A vessel, from the desert."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "bralnom"@en .
+
+:Disurru a skos:Concept ;
+    skos:broader :Dumlax ;
+    skos:definition "A vessel, from the highlands."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "disurru"@en .
+
+:Zullik a skos:Concept ;
+    skos:definition "Any object in the collection."@en ;
+    skos:inScheme <http://example.org/artefacts> ;
+    skos:prefLabel "zullik"@en ;
+    skos:topConceptOf <http://example.org/artefacts> .
+
+<http://example.org/artefacts> a skos:ConceptScheme .
+

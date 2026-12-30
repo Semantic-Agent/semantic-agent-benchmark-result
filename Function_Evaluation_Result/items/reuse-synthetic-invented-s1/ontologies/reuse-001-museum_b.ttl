@@ -1,0 +1,151 @@
+@prefix : <http://example.org/museum_b#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<http://example.org/museum_b> a owl:Ontology .
+
+:Desrus a owl:Class ;
+    rdfs:label "desrus"@en ;
+    rdfs:subClassOf :Krilvi ;
+    skos:definition "A blade, with engraved decoration."@en .
+
+:Dorul a owl:Class ;
+    rdfs:label "dorul"@en ;
+    rdfs:subClassOf :Budafux ;
+    skos:definition "A lamp, from the coast."@en .
+
+:Drudax a owl:Class ;
+    rdfs:label "drudax"@en ;
+    rdfs:subClassOf :Novok ;
+    skos:definition "A musical instrument, used in trade."@en .
+
+:Gaspil a owl:Class ;
+    rdfs:label "gaspil"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "A vessel, from the highlands, made of bronze."@en .
+
+:Gisplar a owl:Class ;
+    rdfs:label "gisplar"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "A vessel, from the highlands, made of clay."@en .
+
+:Gitrazol a owl:Class ;
+    rdfs:label "gitrazol"@en ;
+    rdfs:subClassOf :Tezin ;
+    skos:definition "A garment, with gilded decoration."@en .
+
+:Korrolvu a owl:Class ;
+    rdfs:label "korrolvu"@en ;
+    rdfs:subClassOf :Glannin ;
+    skos:definition "A seal, as tall as a person, made of wool."@en .
+
+:Lekfex a owl:Class ;
+    rdfs:label "lekfex"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "A vessel, from the highlands, made of glass."@en .
+
+:Liszon a owl:Class ;
+    rdfs:label "liszon"@en ;
+    rdfs:subClassOf :Budafux ;
+    skos:definition "A lamp, from the desert."@en .
+
+:Menon a owl:Class ;
+    rdfs:label "menon"@en ;
+    rdfs:subClassOf :Roxnar ;
+    skos:definition "A vessel, from the desert, made of clay."@en .
+
+:Moldrun a owl:Class ;
+    rdfs:label "moldrun"@en ;
+    rdfs:subClassOf :Glannin ;
+    skos:definition "A seal, as tall as a person, made of bronze."@en .
+
+:Morplu a owl:Class ;
+    rdfs:label "morplu"@en ;
+    rdfs:subClassOf :Glannin ;
+    skos:definition "A seal, as tall as a person, made of clay."@en .
+
+:Sostis a owl:Class ;
+    rdfs:label "sostis"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "A vessel, from the highlands, made of wood."@en .
+
+:Tamva a owl:Class ;
+    rdfs:label "tamva"@en ;
+    rdfs:subClassOf :Krilvi ;
+    skos:definition "A blade, with gilded decoration."@en .
+
+:Tispul a owl:Class ;
+    rdfs:label "tispul"@en ;
+    rdfs:subClassOf :Tezin ;
+    skos:definition "A garment, with painted decoration."@en .
+
+:Tonnek a owl:Class ;
+    rdfs:label "tonnek"@en ;
+    rdfs:subClassOf :Roxnar ;
+    skos:definition "A vessel, from the desert, made of wood."@en .
+
+:Trukbegin a owl:Class ;
+    rdfs:label "trukbegin"@en ;
+    rdfs:subClassOf :Roxnar ;
+    skos:definition "A vessel, from the desert, made of wool."@en .
+
+:Vamasfuk a owl:Class ;
+    rdfs:label "vamasfuk"@en ;
+    rdfs:subClassOf :Novok ;
+    skos:definition "A musical instrument, used in ritual."@en .
+
+:Vokru a owl:Class ;
+    rdfs:label "vokru"@en ;
+    rdfs:subClassOf :Roxnar ;
+    skos:definition "A vessel, from the desert, made of bone."@en .
+
+:Volzerto a owl:Class ;
+    rdfs:label "volzerto"@en ;
+    rdfs:subClassOf :Plutrux ;
+    skos:definition "A seal, small enough for one hand."@en .
+
+:Budafux a owl:Class ;
+    rdfs:label "budafux"@en ;
+    rdfs:subClassOf :Gassun ;
+    skos:definition "A lamp."@en .
+
+:Krilvi a owl:Class ;
+    rdfs:label "krilvi"@en ;
+    rdfs:subClassOf :Gassun ;
+    skos:definition "A blade."@en .
+
+:Novok a owl:Class ;
+    rdfs:label "novok"@en ;
+    rdfs:subClassOf :Gassun ;
+    skos:definition "A musical instrument."@en .
+
+:Plutrux a owl:Class ;
+    rdfs:label "plutrux"@en ;
+    rdfs:subClassOf :Gassun ;
+    skos:definition "A seal."@en .
+
+:Tezin a owl:Class ;
+    rdfs:label "tezin"@en ;
+    rdfs:subClassOf :Gassun ;
+    skos:definition "A garment."@en .
+
+:Glannin a owl:Class ;
+    rdfs:label "glannin"@en ;
+    rdfs:subClassOf :Plutrux ;
+    skos:definition "A seal, as tall as a person."@en .
+
+:Roxnar a owl:Class ;
+    rdfs:label "roxnar"@en ;
+    rdfs:subClassOf :Trimkros ;
+    skos:definition "A vessel, from the desert."@en .
+
+:Trimkros a owl:Class ;
+    rdfs:label "trimkros"@en ;
+    rdfs:subClassOf :Gassun ;
+    skos:definition "A vessel."@en .
+
+:Gassun a owl:Class ;
+    rdfs:label "gassun"@en ;
+    skos:definition "Any object in the collection."@en .
+

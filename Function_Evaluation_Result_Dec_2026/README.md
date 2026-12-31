@@ -251,20 +251,6 @@ nothing else.
   itself, from what the ontology states.
 - **40 runs ask no model at all:** the tasks `export` and `review` evaluate commands of the tool.
 
-## What is not here
-
-- **What the tool is compared with:** the 219 runs of the methods without a model, and the 6 runs
-  of `memory` without memory or with a summary. The paper gives them in the column *Base*.
-- **The eight first runs that were made again:** the six above, and two of the comparison runs of
-  `memory`.
-- **The projects of the runs,** in which Semantic-Agent keeps its own records of each run.
-- **The items that were not run.** The sets have 463 items; 139 were run. `set.json` says how
-  many the whole set has, and `scripts/make_sets.sh` of the evaluation makes them again.
-- **The ontology files of the eight runs on CIDOC-CRM.** They were left out because the file we used
-  states no licence itself, as `set.json` says. CIDOC-CRM is published under CC BY 4.0 (see "Licence and
-  attribution"). What was asked, the right answers and the answers are here. With CIDOC-CRM 7.1.3 from
-  <https://www.cidoc-crm.org/versions-of-the-cidoc-crm>, the evaluation makes the files again.
-
 ## Checking the numbers
 
 In the folder of the evaluation, with this folder in it as `release/`:
